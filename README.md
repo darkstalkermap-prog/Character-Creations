@@ -4,7 +4,7 @@ A reusable character library and a standalone playable testing ground.
 
 **[Play the testing ground in your browser](https://darkstalkermap-prog.github.io/Character-Creations/)**. Open it in a desktop browser with WebGL 2, then click inside the arena. Use WASD to move, Shift to run and Space to jump. Use the animation menu to inspect individual clips.
 
-[Download the character files and Windows testing ground](https://github.com/darkstalkermap-prog/Character-Creations/releases/tag/v0.2.0).
+[Download the character files and Windows testing ground](https://github.com/darkstalkermap-prog/Character-Creations/releases/tag/v0.2.1).
 
 ![The Wanderer](characters/giantborn-wanderer/previews/wanderer.png)
 
@@ -26,7 +26,7 @@ Derived from `darkstalkermap-prog/Giantborne-Age-of-Titans` at commit `bb73c37e6
 
 ### Use the character
 
-`characters/giantborn-wanderer/exports/wanderer.glb` is the portable game asset: 71 bones, 28 animation clips, six facial shape controls, embedded PBR textures and a dressed Wanderer appearance. The Wanderer stands 3.6576 metres tall. Version 0.2.0 restores the depth of the upper arm at its junction with the chest while preserving the original skeleton and animation clips. Skin albedo and normals were newly baked at 2048 x 2048 from the source procedural material, not upscaled from game maps.
+`characters/giantborn-wanderer/exports/wanderer.glb` is the portable game asset: 71 bones, 28 animation clips, six facial shape controls, embedded PBR textures and a dressed Wanderer appearance. The Wanderer stands 3.6576 metres tall. The upper arm retains its depth where it meets the chest. Version 0.2.1 adds eight degrees of elbow flexion to the giant idle animation. The hands sit slightly forward of the thighs as the character breathes. Skin albedo and normals were newly baked at 2048 x 2048 from the source procedural material, not upscaled from game maps.
 
 `characters/giantborn-wanderer/authoring/wanderer.blend` is the editable Blender 5.3 scene. It includes a unified quad body, non-destructive subdivision (level 1 in the viewport, level 2 in renders), facial controls, skin microdetail, rig, animations, clothing and a lit studio. Hidden original split body meshes remain available. The studio body uses linear skinning because dual-quaternion skinning deformed this imported rig incorrectly during verification.
 

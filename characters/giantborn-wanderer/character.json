@@ -1,7 +1,7 @@
 {
   "id": "giantborn-wanderer",
   "name": "The Wanderer",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "source_repository": "https://github.com/darkstalkermap-prog/Giantborne-Age-of-Titans",
   "source_commit": "bb73c37e635fb70d2d07dc310a3cbd9df37c4add",
   "height_metres": 3.6576,

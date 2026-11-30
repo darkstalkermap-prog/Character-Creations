@@ -8,6 +8,8 @@ from mathutils import Vector
 from PIL import Image
 import numpy as np
 import shutil
+from tempfile import TemporaryDirectory
+from relaxed_idle import write_relaxed_idle
 
 ROOT=Path(__file__).resolve().parents[1]
 CHAR=ROOT/'characters/giantborn-wanderer'
@@ -41,7 +43,10 @@ for part in parts:
         elif o.type!='ARMATURE':
             bpy.data.objects.remove(o,do_unlink=True)
     for o in armatures:bpy.data.objects.remove(o,do_unlink=True)
-new=imported(ASSET/'giant_clips.glb')
+with TemporaryDirectory() as scratch:
+    clips = Path(scratch)/'giant_clips.glb'
+    write_relaxed_idle(ASSET/'giant_clips.glb', clips)
+    new=imported(clips)
 actions=list(bpy.data.actions)
 for a in actions:a.use_fake_user=True
 for o in new:bpy.data.objects.remove(o,do_unlink=True)

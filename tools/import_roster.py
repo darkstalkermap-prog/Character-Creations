@@ -1,6 +1,7 @@
 """Import the character assets and catalogue from a Giantborn checkout."""
 from pathlib import Path
 import sys, shutil, json
+from relaxed_idle import write_relaxed_idle
 source = Path(sys.argv[1])
 lab = Path(__file__).resolve().parents[1]/'testing-ground'
 def copy(path):
@@ -9,6 +10,8 @@ def copy(path):
     shutil.copy2(source/path,target)
 for directory in ['assets/giant','assets/people','assets/creatures','assets/shaders']:
     shutil.copytree(source/directory,lab/directory,dirs_exist_ok=True)
+clips = Path('assets/giant/giant_clips.glb')
+write_relaxed_idle(source/clips, lab/clips)
 for path in ['scripts/progression/appearance.gd','scripts/presentation/giant_look.gd','scripts/presentation/giant_model.gd','scripts/presentation/person_model.gd','scripts/presentation/person_look.gd','tools/giant/part_import.gd','tools/giant/far_lods.gd','scenes/player/giant_model.tscn','scenes/people/person_model.tscn']:
     copy(path)
 model=lab/'scripts/presentation/person_model.gd'
