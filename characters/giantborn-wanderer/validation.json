@@ -34,7 +34,7 @@
   ],
   "materials": 5,
   "embedded_images": 7,
-  "sha256": "8a7e92e382df88b8a1429322df8cad76d4ed0d3ac54f89e7857c4350dea3000f",
+  "sha256": "01c0be1c2486389fe519d515efa487ccede1b93f1c28ab607f0ccb10b6eb1d64",
   "checks": [
     "GLB structure",
     "finite positions and animation values",

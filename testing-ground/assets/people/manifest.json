@@ -1,0 +1,10691 @@
+{
+ "bake": {
+  "expensive_key": "bb8b14f35bd3c14703e0ae268b6336c1",
+  "settings": {
+   "ao": "ray cast",
+   "rays": 24,
+   "reach_m": 0.22
+  }
+ },
+ "clips": {
+  "bones": [
+   "Root",
+   "pelvis",
+   "spine_01",
+   "spine_02",
+   "spine_03",
+   "neck_01",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "ball_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   "ball_r"
+  ],
+  "clips": {
+   "brace": {
+    "bones": 23,
+    "frames": 1,
+    "length_s": 0.033333,
+    "loop": false,
+    "partial": false
+   },
+   "cower": {
+    "bones": 23,
+    "frames": 30,
+    "length_s": 1.0,
+    "loop": true,
+    "partial": false
+   },
+   "death": {
+    "bones": 23,
+    "frames": 30,
+    "length_s": 1.0,
+    "loop": false,
+    "partial": false
+   },
+   "flee": {
+    "bones": 23,
+    "frames": 32,
+    "length_s": 1.066667,
+    "loop": true,
+    "partial": false
+   },
+   "grip_l": {
+    "bones": 1,
+    "frames": 1,
+    "length_s": 0.033333,
+    "loop": false,
+    "partial": true
+   },
+   "grip_r": {
+    "bones": 1,
+    "frames": 1,
+    "length_s": 0.033333,
+    "loop": false,
+    "partial": true
+   },
+   "held": {
+    "bones": 23,
+    "frames": 30,
+    "length_s": 1.0,
+    "loop": true,
+    "partial": false
+   },
+   "idle": {
+    "bones": 23,
+    "frames": 60,
+    "length_s": 2.0,
+    "loop": true,
+    "partial": false
+   },
+   "run": {
+    "bones": 23,
+    "frames": 32,
+    "length_s": 1.066667,
+    "loop": true,
+    "partial": false
+   },
+   "seated": {
+    "bones": 23,
+    "frames": 1,
+    "length_s": 0.033333,
+    "loop": false,
+    "partial": false
+   },
+   "tumble": {
+    "bones": 23,
+    "frames": 24,
+    "length_s": 0.8,
+    "loop": true,
+    "partial": false
+   },
+   "walk": {
+    "bones": 23,
+    "frames": 32,
+    "length_s": 1.066667,
+    "loop": true,
+    "partial": false
+   }
+  },
+  "conversion_error_m": 5e-06,
+  "cycle_m": 1.4,
+  "fps": 30,
+  "gaits": {
+   "flee": {
+    "contact_error_m": 0.0,
+    "duty": 0.29,
+    "ground_lift_m": 0.0,
+    "keys": 33,
+    "pelvis_drop_m": 0.137795,
+    "slide_m": 0.0,
+    "stride_error": 0.0,
+    "stride_m": 2.3
+   },
+   "run": {
+    "contact_error_m": 0.0,
+    "duty": 0.42,
+    "ground_lift_m": 0.0,
+    "keys": 33,
+    "pelvis_drop_m": 0.162402,
+    "slide_m": 0.0,
+    "stride_error": 0.0,
+    "stride_m": 2.2
+   },
+   "walk": {
+    "contact_error_m": 0.0,
+    "duty": 0.55,
+    "ground_lift_m": 0.0,
+    "keys": 33,
+    "pelvis_drop_m": 0.074126,
+    "slide_m": 0.0,
+    "stride_error": 0.0,
+    "stride_m": 1.4
+   }
+  },
+  "reference": {
+   "height_m": 1.8,
+   "pelvis_m": [
+    0.0,
+    -0.005268,
+    0.97479
+   ]
+  },
+  "run_cycle_m": 2.2,
+  "step_m": 0.7
+ },
+ "files": {
+  "assets/people/archer.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "1ad4f01d0d302df1aaef73f98b12f9a3e45427d29eee09bad50823e4e94d0d52",
+   "size": 726972,
+   "step": "humans"
+  },
+  "assets/people/archer_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "4d515e2163fc944c8a170b8c52db289b07edc78490df525d915105c26274deca",
+   "size": 124428,
+   "step": "humans"
+  },
+  "assets/people/archer_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "3d62a1f9d6e3da2cd29818f3538bd2644dd6959ffe2838c11642a5e1e60f5dce",
+   "size": 56182,
+   "step": "humans"
+  },
+  "assets/people/archer_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "c220ec9031de3a02563b503800d239305aeb98e8e8ef2b971e99955a01fc1126",
+   "size": 44177,
+   "step": "humans"
+  },
+  "assets/people/crew.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "0f4272d478244867fe30cbbaae50303c95aac68d0398a2a2a04a5f54d14dc930",
+   "size": 720772,
+   "step": "humans"
+  },
+  "assets/people/crew_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "983f1f52f3fe24ea2850bd13e1d3ff7991ddfc713820f483d1608bc6d395e9cb",
+   "size": 121469,
+   "step": "humans"
+  },
+  "assets/people/crew_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "f80768c12e5cac0503628b766482f4db64d2c1009f76b52c1ffdb1272dfbef70",
+   "size": 52994,
+   "step": "humans"
+  },
+  "assets/people/crew_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "adec20f9115f09ab5a7acc6766baccff3c4b68af4f4283fa07295c5ab0507c5a",
+   "size": 41439,
+   "step": "humans"
+  },
+  "assets/people/elder.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "777fbf60a85afd513ad3d0164880837bd5be17ac427a56c1cccc47b81c564fc6",
+   "size": 1208348,
+   "step": "humans"
+  },
+  "assets/people/elder_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "3ea7e6d9800d10144e143338341008bda921a6153afed84a5a5acdb7fab6a12b",
+   "size": 123961,
+   "step": "humans"
+  },
+  "assets/people/elder_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "dd27ef142fe72389301ca772efabca7d26f0a49c5f0f3967975bafc1c149ee6f",
+   "size": 56284,
+   "step": "humans"
+  },
+  "assets/people/elder_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "b7ddd2412d21ddb93bd26c777e3c054a81e9261242a188d4224b3c83e4357596",
+   "size": 41934,
+   "step": "humans"
+  },
+  "assets/people/gear.glb": {
+   "cycles": false,
+   "inputs": "6ad6f002aa827627dac572c5967d0358ea283cc89f75855e9f8f83867a0a8ca0",
+   "sha256": "98e119e87f45659e3ce77cc1a1bcce6b452587925c5517ef86ff15defeba8b2b",
+   "size": 54424,
+   "step": "gear"
+  },
+  "assets/people/mage.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "5e83d3d318d7a9fcde3f0b1bf32d184777e7820bdcd1891c10ba80b68b51c976",
+   "size": 719656,
+   "step": "humans"
+  },
+  "assets/people/mage_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "3bad6dc7c0d01e9cc04e135c1c0a54743c872506de18a9a5b15ccfd242c495ab",
+   "size": 114587,
+   "step": "humans"
+  },
+  "assets/people/mage_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "3fe6a1ae985905f52ded4699337a69a5c132e1b1a8086dbd0aab7f11b4836239",
+   "size": 50821,
+   "step": "humans"
+  },
+  "assets/people/mage_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "68f0f58043c61d0bd9f56804f31a60a3d84ac19b9df0d58fa57b58f870286995",
+   "size": 40640,
+   "step": "humans"
+  },
+  "assets/people/notable.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "73176119da90d7af2cbb8c73329c49a5c872023b6acd8a9e4e62a9dc26cd3785",
+   "size": 2134632,
+   "step": "humans"
+  },
+  "assets/people/notable_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "6d61e6dedf577ca73a88fef49d23519c7e9d30c2277fb6bf405a47b83bbaa743",
+   "size": 114064,
+   "step": "humans"
+  },
+  "assets/people/notable_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "2079c8afd93e357dae8bdc013b58754ab62fd3d8fecccb03d0eb3c9196052a5d",
+   "size": 52286,
+   "step": "humans"
+  },
+  "assets/people/notable_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "0102b2c7f002f394d7aea853dcbf9ba16298c5ff81be79bac45de07dc052a426",
+   "size": 39994,
+   "step": "humans"
+  },
+  "assets/people/people_clips.glb": {
+   "cycles": false,
+   "inputs": "8f08e2ff8dc0414d9d4b91d17b4ee7672ca5aa539c269b97c17b62faff3b4e9b",
+   "sha256": "b95eb958e971dc349db4c2239ceea97511e764464ed5b0f9659b6f264c092ea1",
+   "size": 416076,
+   "step": "clips"
+  },
+  "assets/people/rider.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "48cc68f3a4d35907f36062f5057fccdd27e626b9b60f10482ac4fa2ce40e701d",
+   "size": 707664,
+   "step": "humans"
+  },
+  "assets/people/rider_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "50e8d3f7148f36dfabd1aa96b781d5a7043c4692f59c23b445e6fe935cfd5914",
+   "size": 116677,
+   "step": "humans"
+  },
+  "assets/people/rider_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "7f7d1d4737eaeec0e3602fe2fa0a123727f1db718fc42498f4c1388d147b4ae9",
+   "size": 48188,
+   "step": "humans"
+  },
+  "assets/people/rider_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "1051db017d3ca8ddc6cdb00161b86eacee4ef9465771d638c1f90e8f9535f479",
+   "size": 38972,
+   "step": "humans"
+  },
+  "assets/people/soldier.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "dfd07ab15dbbf01d53514954125d3bf8b804a5c7b1e0632ce2a2ad3a177c1fcd",
+   "size": 1225776,
+   "step": "humans"
+  },
+  "assets/people/soldier_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "c82cf7e38b0e61db386151a53d8f634920b0de0f46243eec4a96cfa28e05f640",
+   "size": 118069,
+   "step": "humans"
+  },
+  "assets/people/soldier_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "acc96a43491265229d8f78f2da9be288bc29ca9178c9f753139cd9c1bcb81eaa",
+   "size": 49249,
+   "step": "humans"
+  },
+  "assets/people/soldier_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "34c917f1dd8597ffed8976f6980cc880b965977cf96fb79e5ead09dbac49bab6",
+   "size": 39952,
+   "step": "humans"
+  },
+  "assets/people/villager.glb": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "fc263ba2d57a187956e20d721ee16e5fd9792e1eff8c44dd48e62c8ad29c237d",
+   "size": 1353952,
+   "step": "humans"
+  },
+  "assets/people/villager_albedo.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "cbbe9b0ddeb37bb6ec0b68561a3c0c8f5a01c63acdb2552624d889bf6e5ad41f",
+   "size": 119565,
+   "step": "humans"
+  },
+  "assets/people/villager_normal.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "9591665a78782c268cebce7ce9bab481ad916ee360e54d22eea56fa2c961ce87",
+   "size": 52539,
+   "step": "humans"
+  },
+  "assets/people/villager_orm.png": {
+   "cycles": false,
+   "inputs": "b12afdd0e1ddb9f6dde73080cd01a108c32d73f30b609e213ccade11643819a7",
+   "sha256": "3d288db9aa3dffb905efaf673e2ce0fb908e681299a31f72bd7c550c15b2373f",
+   "size": 39370,
+   "step": "humans"
+  }
+ },
+ "gear": {
+  "pieces": {
+   "banner": {
+    "length_m": 2.7,
+    "node": "gear_banner",
+    "tinted": true,
+    "tris": 44
+   },
+   "bow": {
+    "length_m": 1.5,
+    "node": "gear_bow",
+    "tinted": false,
+    "tris": 132
+   },
+   "hammer": {
+    "length_m": 0.895,
+    "node": "gear_hammer",
+    "tinted": false,
+    "tris": 44
+   },
+   "quiver": {
+    "length_m": 0.72,
+    "node": "gear_quiver",
+    "tinted": false,
+    "tris": 64
+   },
+   "shield": {
+    "length_m": 0.68,
+    "node": "gear_shield",
+    "tinted": true,
+    "tris": 160
+   },
+   "spear": {
+    "length_m": 2.62,
+    "node": "gear_spear",
+    "tinted": false,
+    "tris": 48
+   },
+   "staff": {
+    "length_m": 1.915,
+    "node": "gear_staff",
+    "tinted": false,
+    "tris": 104
+   },
+   "sword": {
+    "length_m": 1.005,
+    "node": "gear_sword",
+    "tinted": false,
+    "tris": 132
+   }
+  }
+ },
+ "generated_by": "tools/giant/build_people.py",
+ "index": {
+  "band_decode": "int(B * 5.0)",
+  "bands": [
+   "none",
+   "skin",
+   "hair",
+   "cloth",
+   "faction"
+  ],
+  "bones": [
+   "Root",
+   "pelvis",
+   "spine_01",
+   "spine_02",
+   "spine_03",
+   "neck_01",
+   "head",
+   "clavicle_l",
+   "upperarm_l",
+   "lowerarm_l",
+   "hand_l",
+   "thigh_l",
+   "calf_l",
+   "foot_l",
+   "ball_l",
+   "clavicle_r",
+   "upperarm_r",
+   "lowerarm_r",
+   "hand_r",
+   "thigh_r",
+   "calf_r",
+   "foot_r",
+   "ball_r"
+  ],
+  "clips": "res://assets/people/people_clips.glb",
+  "far_tris_max": 150,
+  "gear": "res://assets/people/gear.glb",
+  "height_m": 1.8,
+  "pose_tris_max": 600,
+  "poses": [
+   "hold",
+   "brace",
+   "advance",
+   "flee",
+   "corpse"
+  ],
+  "role_order": [
+   "soldier",
+   "archer",
+   "mage",
+   "crew",
+   "villager",
+   "elder",
+   "notable",
+   "rider"
+  ],
+  "roles": {
+   "archer": {
+    "albedo": "res://assets/people/archer_albedo.png",
+    "far": "archer_far",
+    "gear": [
+     "bow",
+     "quiver"
+    ],
+    "normal": "res://assets/people/archer_normal.png",
+    "orm": "res://assets/people/archer_orm.png",
+    "poses": {
+     "advance": "archer_pose_advance",
+     "brace": "archer_pose_brace",
+     "corpse": "archer_pose_corpse",
+     "flee": "archer_pose_flee",
+     "hold": "archer_pose_hold"
+    },
+    "scene": "res://assets/people/archer.glb",
+    "used_by": [
+     "enemy.archer"
+    ],
+    "variants": [
+     "archer_a",
+     "archer_b"
+    ]
+   },
+   "crew": {
+    "albedo": "res://assets/people/crew_albedo.png",
+    "far": "crew_far",
+    "gear": [
+     "hammer"
+    ],
+    "normal": "res://assets/people/crew_normal.png",
+    "orm": "res://assets/people/crew_orm.png",
+    "poses": {
+     "advance": "crew_pose_advance",
+     "brace": "crew_pose_brace",
+     "corpse": "crew_pose_corpse",
+     "flee": "crew_pose_flee",
+     "hold": "crew_pose_hold"
+    },
+    "scene": "res://assets/people/crew.glb",
+    "used_by": [
+     "enemy.siege_crew"
+    ],
+    "variants": [
+     "crew_a",
+     "crew_b"
+    ]
+   },
+   "elder": {
+    "albedo": "res://assets/people/elder_albedo.png",
+    "far": "elder_far",
+    "gear": [
+     "staff"
+    ],
+    "normal": "res://assets/people/elder_normal.png",
+    "orm": "res://assets/people/elder_orm.png",
+    "poses": {
+     "advance": "elder_pose_advance",
+     "brace": "elder_pose_brace",
+     "corpse": "elder_pose_corpse",
+     "flee": "elder_pose_flee",
+     "hold": "elder_pose_hold"
+    },
+    "scene": "res://assets/people/elder.glb",
+    "used_by": [
+     "npc.elder",
+     "npc.sedge"
+    ],
+    "variants": [
+     "elder_a",
+     "elder_b",
+     "elder_c",
+     "elder_d"
+    ]
+   },
+   "mage": {
+    "albedo": "res://assets/people/mage_albedo.png",
+    "far": "mage_far",
+    "gear": [
+     "staff"
+    ],
+    "normal": "res://assets/people/mage_normal.png",
+    "orm": "res://assets/people/mage_orm.png",
+    "poses": {
+     "advance": "mage_pose_advance",
+     "brace": "mage_pose_brace",
+     "corpse": "mage_pose_corpse",
+     "flee": "mage_pose_flee",
+     "hold": "mage_pose_hold"
+    },
+    "scene": "res://assets/people/mage.glb",
+    "used_by": [
+     "enemy.mage"
+    ],
+    "variants": [
+     "mage_a",
+     "mage_b"
+    ]
+   },
+   "notable": {
+    "albedo": "res://assets/people/notable_albedo.png",
+    "far": "notable_far",
+    "gear": [
+     "sword",
+     "staff",
+     "banner"
+    ],
+    "normal": "res://assets/people/notable_normal.png",
+    "orm": "res://assets/people/notable_orm.png",
+    "poses": {
+     "advance": "notable_pose_advance",
+     "brace": "notable_pose_brace",
+     "corpse": "notable_pose_corpse",
+     "flee": "notable_pose_flee",
+     "hold": "notable_pose_hold"
+    },
+    "scene": "res://assets/people/notable.glb",
+    "used_by": [
+     "npc.edda",
+     "npc.reeve_tamsin",
+     "npc.sedge",
+     "npc.ferrywoman",
+     "npc.herald",
+     "npc.toll_captain",
+     "npc.deserter",
+     "enemy.corvane"
+    ],
+    "variants": [
+     "edda",
+     "reeve_tamsin",
+     "sedge",
+     "ferrywoman",
+     "herald",
+     "toll_captain",
+     "deserter",
+     "corvane"
+    ]
+   },
+   "rider": {
+    "albedo": "res://assets/people/rider_albedo.png",
+    "far": "rider_far",
+    "gear": [
+     "spear",
+     "sword",
+     "shield"
+    ],
+    "normal": "res://assets/people/rider_normal.png",
+    "orm": "res://assets/people/rider_orm.png",
+    "poses": {
+     "advance": "rider_pose_advance",
+     "brace": "rider_pose_brace",
+     "corpse": "rider_pose_corpse",
+     "flee": "rider_pose_flee",
+     "hold": "rider_pose_hold"
+    },
+    "scene": "res://assets/people/rider.glb",
+    "used_by": [
+     "enemy.cavalry"
+    ],
+    "variants": [
+     "rider_a",
+     "rider_b"
+    ]
+   },
+   "soldier": {
+    "albedo": "res://assets/people/soldier_albedo.png",
+    "far": "soldier_far",
+    "gear": [
+     "sword",
+     "spear",
+     "shield",
+     "banner"
+    ],
+    "normal": "res://assets/people/soldier_normal.png",
+    "orm": "res://assets/people/soldier_orm.png",
+    "poses": {
+     "advance": "soldier_pose_advance",
+     "brace": "soldier_pose_brace",
+     "corpse": "soldier_pose_corpse",
+     "flee": "soldier_pose_flee",
+     "hold": "soldier_pose_hold"
+    },
+    "scene": "res://assets/people/soldier.glb",
+    "used_by": [
+     "enemy.soldier",
+     "pikeman",
+     "shieldman",
+     "bannerman",
+     "iron_guard"
+    ],
+    "variants": [
+     "soldier_a",
+     "soldier_b",
+     "soldier_c",
+     "iron_guard"
+    ]
+   },
+   "villager": {
+    "albedo": "res://assets/people/villager_albedo.png",
+    "far": "villager_far",
+    "gear": [],
+    "normal": "res://assets/people/villager_normal.png",
+    "orm": "res://assets/people/villager_orm.png",
+    "poses": {
+     "advance": "villager_pose_advance",
+     "brace": "villager_pose_brace",
+     "corpse": "villager_pose_corpse",
+     "flee": "villager_pose_flee",
+     "hold": "villager_pose_hold"
+    },
+    "scene": "res://assets/people/villager.glb",
+    "used_by": [
+     "npc.villager",
+     "npc.deserter",
+     "npc.ferrywoman"
+    ],
+    "variants": [
+     "villager_a",
+     "villager_b",
+     "villager_c",
+     "villager_d",
+     "villager_e"
+    ]
+   }
+  },
+  "run_cycle_m": 2.2,
+  "seat": {
+   "clip": "seated",
+   "horse": "res://assets/creatures/horse.glb (horse_tacked: saddle_seat, the stirrup irons)",
+   "origin": "the seat between the sitting bones (place it on the saddle's seat)",
+   "seat_drop_m": 0.09,
+   "stirrup_m": [
+    0.255,
+    -0.04,
+    -0.693
+   ]
+  },
+  "step_m": 0.9,
+  "tris_max": 5000,
+  "walk_cycle_m": 1.4
+ },
+ "inputs": {
+  "kit": {
+   "clips.py": "b03159790e6ea27d1ff34aece3a23f57828289c8c6a12dd97d5b07e03b4d97d1",
+   "giant_body.py": "ec9156126e09827a244587b6f734d6cf0ee963d8a74ea7ecaecd94f7a5420065",
+   "giant_garment.py": "f859feafc408ef3d57d289918e7747cd2048b047c5e7f3a1d9b230aa9bfcbe12",
+   "giant_hair.py": "be7f0c019074b4a2e81cf48a3ef81b3f4b289c384c5eb92509bf063783208201",
+   "giant_parts.py": "4beec5b3395b26beb1b8f0c47a0814ded50c12e08a100e47f3ac95b4b24cf4ad",
+   "mh_data.py": "d034ac15a2f50d19d93e658eb762ba4659e3a9d1ca98c7d6502a299b0d8a5160",
+   "people_bake.py": "2c03ad2954d7094d37a3dccefd9d96af071bf4b73e38a00d29e39b30d54fae3e",
+   "people_body.py": "1cc49389f096d5b1be7a77ca4fc1dfb424b98e733bf84a583767719fea569069",
+   "people_outfit.py": "f019edb471f66d8666790bc38762f26fe8f23d7768ebc43d88253cb5121d8a9f",
+   "people_roles.py": "f00c4d5b044f18be63c761af457ea29fb30836cb178579a605a423f3293bf730",
+   "split.py": "7072f3aa4ada6831f3080595e8aa5e66a42ac8d39d600cdbc7a2c6da78a8f1ce"
+  },
+  "mpfb2": "172183944a564accdc21307df9c9cc3a937678c572deb8aa5965842103cc1b08"
+ },
+ "roles": {
+  "archer": {
+   "bake": {
+    "band_texels": {
+     "cloth": 5975,
+     "faction": 12368,
+     "hair": 1028,
+     "none": 23141,
+     "skin": 23024
+    },
+    "coverage": {
+     "256": 0.5855,
+     "512": 0.5436
+    },
+    "files": {
+     "albedo": "archer_albedo.png",
+     "normal": "archer_normal.png",
+     "orm": "archer_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "archer_far",
+    "tris": 150
+   },
+   "glb_bytes": 726972,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.138171,
+       -0.504906,
+       0.056854
+      ],
+      "ball_r": [
+       -0.138923,
+       0.182809,
+       0.006029
+      ],
+      "calf_l": [
+       0.124219,
+       -0.253736,
+       0.530224
+      ],
+      "calf_r": [
+       -0.168465,
+       -0.046935,
+       0.461982
+      ],
+      "clavicle_l": [
+       0.032589,
+       -0.045455,
+       1.395194
+      ],
+      "clavicle_r": [
+       -0.014501,
+       -0.052064,
+       1.395074
+      ],
+      "foot_l": [
+       0.13468,
+       -0.360486,
+       0.084042
+      ],
+      "foot_r": [
+       -0.135432,
+       0.265507,
+       0.127509
+      ],
+      "hand_l": [
+       0.287698,
+       0.050488,
+       0.847153
+      ],
+      "hand_r": [
+       -0.240234,
+       -0.338804,
+       0.920022
+      ],
+      "head": [
+       0.010572,
+       -0.079379,
+       1.572033
+      ],
+      "lowerarm_l": [
+       0.24731,
+       0.059232,
+       1.118269
+      ],
+      "lowerarm_r": [
+       -0.228749,
+       -0.150113,
+       1.118704
+      ],
+      "neck_01": [
+       0.007794,
+       -0.041265,
+       1.473216
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.000536,
+       0.024561,
+       0.991346
+      ],
+      "spine_02": [
+       0.000664,
+       0.012308,
+       1.056351
+      ],
+      "spine_03": [
+       0.000357,
+       0.018134,
+       1.118926
+      ],
+      "thigh_l": [
+       0.110936,
+       -0.003965,
+       0.894511
+      ],
+      "thigh_r": [
+       -0.114446,
+       0.015753,
+       0.896055
+      ],
+      "upperarm_l": [
+       0.221455,
+       -0.012681,
+       1.365151
+      ],
+      "upperarm_r": [
+       -0.20494,
+       -0.072522,
+       1.364068
+      ]
+     },
+     "key": 8,
+     "node": "archer_pose_advance",
+     "tris": 600
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.231568,
+       -0.297735,
+       0.00887
+      ],
+      "ball_r": [
+       -0.299593,
+       -0.005205,
+       0.008131
+      ],
+      "calf_l": [
+       0.18866,
+       -0.259988,
+       0.52355
+      ],
+      "calf_r": [
+       -0.235721,
+       -0.105818,
+       0.479518
+      ],
+      "clavicle_l": [
+       0.019594,
+       -0.13816,
+       1.366453
+      ],
+      "clavicle_r": [
+       -0.027938,
+       -0.138892,
+       1.365289
+      ],
+      "foot_l": [
+       0.214369,
+       -0.167488,
+       0.074813
+      ],
+      "foot_r": [
+       -0.234854,
+       0.109116,
+       0.074073
+      ],
+      "hand_l": [
+       0.353002,
+       -0.284071,
+       0.888688
+      ],
+      "hand_r": [
+       -0.316413,
+       -0.117601,
+       0.826529
+      ],
+      "head": [
+       -0.005417,
+       -0.200442,
+       1.535414
+      ],
+      "lowerarm_l": [
+       0.279124,
+       -0.116929,
+       1.09318
+      ],
+      "lowerarm_r": [
+       -0.266826,
+       -0.055634,
+       1.089041
+      ],
+      "neck_01": [
+       -0.005947,
+       -0.14719,
+       1.443821
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.003284,
+       0.008258,
+       0.983684
+      ],
+      "spine_02": [
+       0.001219,
+       -0.011315,
+       1.046839
+      ],
+      "spine_03": [
+       0.00021,
+       -0.015596,
+       1.109531
+      ],
+      "thigh_l": [
+       0.11363,
+       -0.019417,
+       0.886542
+      ],
+      "thigh_r": [
+       -0.110416,
+       0.01207,
+       0.886542
+      ],
+      "upperarm_l": [
+       0.211535,
+       -0.122845,
+       1.342554
+      ],
+      "upperarm_r": [
+       -0.21886,
+       -0.129476,
+       1.332017
+      ]
+     },
+     "key": 0,
+     "node": "archer_pose_brace",
+     "tris": 599
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.207568,
+       -0.836702,
+       0.262974
+      ],
+      "ball_r": [
+       -0.207568,
+       -0.836702,
+       0.262974
+      ],
+      "calf_l": [
+       0.153924,
+       -0.27956,
+       0.27654
+      ],
+      "calf_r": [
+       -0.153925,
+       -0.27956,
+       0.27654
+      ],
+      "clavicle_l": [
+       0.023774,
+       0.661127,
+       0.273672
+      ],
+      "clavicle_r": [
+       -0.023778,
+       0.661127,
+       0.273672
+      ],
+      "foot_l": [
+       0.204077,
+       -0.723043,
+       0.169817
+      ],
+      "foot_r": [
+       -0.204078,
+       -0.723043,
+       0.169818
+      ],
+      "hand_l": [
+       0.542123,
+       0.227332,
+       0.341951
+      ],
+      "hand_r": [
+       -0.622122,
+       0.35834,
+       0.44262
+      ],
+      "head": [
+       -2e-06,
+       0.832839,
+       0.310565
+      ],
+      "lowerarm_l": [
+       0.373492,
+       0.426306,
+       0.257192
+      ],
+      "lowerarm_r": [
+       -0.412382,
+       0.466624,
+       0.302995
+      ],
+      "neck_01": [
+       -2e-06,
+       0.738697,
+       0.261958
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.25461,
+       0.213415
+      ],
+      "spine_02": [
+       -2e-06,
+       0.319238,
+       0.227524
+      ],
+      "spine_03": [
+       -2e-06,
+       0.381737,
+       0.220925
+      ],
+      "thigh_l": [
+       0.113123,
+       0.157468,
+       0.225464
+      ],
+      "thigh_r": [
+       -0.113126,
+       0.157468,
+       0.225464
+      ],
+      "upperarm_l": [
+       0.215285,
+       0.630317,
+       0.269088
+      ],
+      "upperarm_r": [
+       -0.21529,
+       0.630317,
+       0.269088
+      ]
+     },
+     "key": -1,
+     "node": "archer_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.103333,
+       -0.501204,
+       0.021346
+      ],
+      "ball_r": [
+       -0.105339,
+       0.15324,
+       0.377817
+      ],
+      "calf_l": [
+       0.10608,
+       -0.26629,
+       0.525943
+      ],
+      "calf_r": [
+       -0.222746,
+       -0.220214,
+       0.529225
+      ],
+      "clavicle_l": [
+       0.014785,
+       -0.141603,
+       1.360397
+      ],
+      "clavicle_r": [
+       -0.031556,
+       -0.150877,
+       1.355136
+      ],
+      "foot_l": [
+       0.099843,
+       -0.365593,
+       0.077966
+      ],
+      "foot_r": [
+       -0.101849,
+       0.221946,
+       0.507724
+      ],
+      "hand_l": [
+       0.511486,
+       -0.083212,
+       1.018468
+      ],
+      "hand_r": [
+       -0.400562,
+       -0.587542,
+       1.23911
+      ],
+      "head": [
+       -0.017637,
+       -0.208484,
+       1.52786
+      ],
+      "lowerarm_l": [
+       0.340095,
+       0.049671,
+       1.186332
+      ],
+      "lowerarm_r": [
+       -0.31122,
+       -0.348585,
+       1.138468
+      ],
+      "neck_01": [
+       -0.014968,
+       -0.15725,
+       1.435161
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.003722,
+       0.012156,
+       0.980066
+      ],
+      "spine_02": [
+       -0.000753,
+       -0.010664,
+       1.041994
+      ],
+      "spine_03": [
+       -0.005387,
+       -0.017448,
+       1.104301
+      ],
+      "thigh_l": [
+       0.118169,
+       -0.011279,
+       0.886624
+      ],
+      "thigh_r": [
+       -0.105137,
+       0.02409,
+       0.878155
+      ],
+      "upperarm_l": [
+       0.20202,
+       -0.091205,
+       1.353305
+      ],
+      "upperarm_r": [
+       -0.217591,
+       -0.175183,
+       1.305669
+      ]
+     },
+     "key": 8,
+     "node": "archer_pose_flee",
+     "tris": 600
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.207747,
+       -0.149902,
+       0.008418
+      ],
+      "ball_r": [
+       -0.207747,
+       -0.149902,
+       0.008418
+      ],
+      "calf_l": [
+       0.166981,
+       -0.088399,
+       0.526375
+      ],
+      "calf_r": [
+       -0.166981,
+       -0.088399,
+       0.526375
+      ],
+      "clavicle_l": [
+       0.023776,
+       -0.025662,
+       1.457176
+      ],
+      "clavicle_r": [
+       -0.023776,
+       -0.025662,
+       1.457176
+      ],
+      "foot_l": [
+       0.204256,
+       -0.018571,
+       0.07436
+      ],
+      "foot_r": [
+       -0.204257,
+       -0.018571,
+       0.07436
+      ],
+      "hand_l": [
+       0.288364,
+       -0.121814,
+       0.912614
+      ],
+      "hand_r": [
+       -0.288365,
+       -0.121815,
+       0.912614
+      ],
+      "head": [
+       -0.0,
+       -0.048979,
+       1.634737
+      ],
+      "lowerarm_l": [
+       0.250265,
+       -0.037688,
+       1.170844
+      ],
+      "lowerarm_r": [
+       -0.250266,
+       -0.037689,
+       1.170844
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013947,
+       1.534746
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.027875,
+       1.050101
+      ],
+      "spine_02": [
+       -0.0,
+       0.018309,
+       1.115555
+      ],
+      "spine_03": [
+       -0.0,
+       0.027085,
+       1.177786
+      ],
+      "thigh_l": [
+       0.113124,
+       0.005739,
+       0.95475
+      ],
+      "thigh_r": [
+       -0.113124,
+       0.005739,
+       0.95475
+      ],
+      "upperarm_l": [
+       0.215288,
+       -0.021077,
+       1.426366
+      ],
+      "upperarm_r": [
+       -0.215288,
+       -0.021077,
+       1.426366
+      ]
+     },
+     "key": 0,
+     "node": "archer_pose_hold",
+     "tris": 600
+    }
+   },
+   "role": "archer",
+   "shared": {
+    "budget": 4244,
+    "culled_cloth": 3322,
+    "culled_skin": 10457,
+    "outfit": [
+     "trousers",
+     "tunic",
+     "bracers",
+     "jerkin",
+     "belt",
+     "boots"
+    ],
+    "src_tris": 23863,
+    "tris": 4243
+   },
+   "tris_max": 5000,
+   "variants": {
+    "archer_a": {
+     "grip_axis_l": [
+      -0.646001,
+      0.290266,
+      0.705994
+     ],
+     "grip_axis_r": [
+      0.646002,
+      0.290266,
+      0.705995
+     ],
+     "grip_local_l": [
+      0.024686,
+      0.093959,
+      0.007225
+     ],
+     "grip_local_r": [
+      -0.024686,
+      0.093959,
+      0.007225
+     ],
+     "height_m": 1.841033,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.207568,
+       -0.149201,
+       0.008553
+      ],
+      "ball_r": [
+       -0.207568,
+       -0.149201,
+       0.008553
+      ],
+      "calf_l": [
+       0.153924,
+       -0.030054,
+       0.530477
+      ],
+      "calf_r": [
+       -0.153924,
+       -0.030054,
+       0.530477
+      ],
+      "clavicle_l": [
+       0.023776,
+       -0.025662,
+       1.471448
+      ],
+      "clavicle_r": [
+       -0.023776,
+       -0.025662,
+       1.471447
+      ],
+      "foot_l": [
+       0.204078,
+       -0.017869,
+       0.074495
+      ],
+      "foot_r": [
+       -0.204078,
+       -0.017869,
+       0.074495
+      ],
+      "hand_l": [
+       0.521946,
+       -0.214642,
+       1.112276
+      ],
+      "hand_r": [
+       -0.521946,
+       -0.214642,
+       1.112276
+      ],
+      "head": [
+       0.0,
+       -0.048979,
+       1.649009
+      ],
+      "lowerarm_l": [
+       0.383418,
+       -0.018254,
+       1.244385
+      ],
+      "lowerarm_r": [
+       -0.383418,
+       -0.018254,
+       1.244385
+      ],
+      "neck_01": [
+       0.0,
+       -0.013947,
+       1.549018
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.027875,
+       1.064372
+      ],
+      "spine_02": [
+       0.0,
+       0.018309,
+       1.129827
+      ],
+      "spine_03": [
+       0.0,
+       0.027085,
+       1.192057
+      ],
+      "thigh_l": [
+       0.113124,
+       0.005739,
+       0.969022
+      ],
+      "thigh_r": [
+       -0.113124,
+       0.005739,
+       0.969022
+      ],
+      "upperarm_l": [
+       0.215288,
+       -0.021077,
+       1.440637
+      ],
+      "upperarm_r": [
+       -0.215288,
+       -0.021077,
+       1.440637
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#3f5a2e",
+      "hair": "#4a3424",
+      "skin": "#d6a77f"
+     },
+     "pieces": [
+      "hood",
+      "hair_crop",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 682,
+     "tris": 4297,
+     "verts": 2591
+    },
+    "archer_b": {
+     "grip_axis_l": [
+      -0.643503,
+      0.295682,
+      0.706029
+     ],
+     "grip_axis_r": [
+      0.643503,
+      0.295682,
+      0.706029
+     ],
+     "grip_local_l": [
+      0.024784,
+      0.093701,
+      0.007264
+     ],
+     "grip_local_r": [
+      -0.024784,
+      0.093701,
+      0.007264
+     ],
+     "height_m": 1.823893,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.204899,
+       -0.146938,
+       0.008392
+      ],
+      "ball_r": [
+       -0.204899,
+       -0.146938,
+       0.008393
+      ],
+      "calf_l": [
+       0.154821,
+       -0.029868,
+       0.529192
+      ],
+      "calf_r": [
+       -0.154821,
+       -0.029869,
+       0.529192
+      ],
+      "clavicle_l": [
+       0.023805,
+       -0.024926,
+       1.471975
+      ],
+      "clavicle_r": [
+       -0.023805,
+       -0.024926,
+       1.471975
+      ],
+      "foot_l": [
+       0.201385,
+       -0.01631,
+       0.07384
+      ],
+      "foot_r": [
+       -0.201385,
+       -0.01631,
+       0.073841
+      ],
+      "hand_l": [
+       0.522583,
+       -0.213287,
+       1.114367
+      ],
+      "hand_r": [
+       -0.522583,
+       -0.213287,
+       1.114367
+      ],
+      "head": [
+       0.0,
+       -0.052147,
+       1.649937
+      ],
+      "lowerarm_l": [
+       0.385057,
+       -0.018888,
+       1.244998
+      ],
+      "lowerarm_r": [
+       -0.385057,
+       -0.018888,
+       1.244998
+      ],
+      "neck_01": [
+       0.0,
+       -0.013705,
+       1.550331
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.028213,
+       1.065384
+      ],
+      "spine_02": [
+       0.0,
+       0.01935,
+       1.130438
+      ],
+      "spine_03": [
+       0.0,
+       0.030677,
+       1.191593
+      ],
+      "thigh_l": [
+       0.114447,
+       0.005992,
+       0.966624
+      ],
+      "thigh_r": [
+       -0.114447,
+       0.005992,
+       0.966624
+      ],
+      "upperarm_l": [
+       0.214834,
+       -0.019978,
+       1.440848
+      ],
+      "upperarm_r": [
+       -0.214834,
+       -0.019978,
+       1.440848
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#3f5a2e",
+      "hair": "#15110e",
+      "skin": "#c58d68"
+     },
+     "pieces": [
+      "leather_cap",
+      "hair_crop",
+      "beard_short",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 810,
+     "tris": 4049,
+     "verts": 2499
+    }
+   }
+  },
+  "crew": {
+   "bake": {
+    "band_texels": {
+     "cloth": 9932,
+     "faction": 10944,
+     "hair": 1026,
+     "none": 21580,
+     "skin": 22054
+    },
+    "coverage": {
+     "256": 0.5868,
+     "512": 0.5508
+    },
+    "files": {
+     "albedo": "crew_albedo.png",
+     "normal": "crew_normal.png",
+     "orm": "crew_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "crew_far",
+    "tris": 149
+   },
+   "glb_bytes": 720772,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.135133,
+       -0.499402,
+       0.05541
+      ],
+      "ball_r": [
+       -0.134686,
+       0.18653,
+       0.008213
+      ],
+      "calf_l": [
+       0.123907,
+       -0.250148,
+       0.531242
+      ],
+      "calf_r": [
+       -0.167616,
+       -0.045843,
+       0.463971
+      ],
+      "clavicle_l": [
+       0.032845,
+       -0.045255,
+       1.391541
+      ],
+      "clavicle_r": [
+       -0.014231,
+       -0.051862,
+       1.391422
+      ],
+      "foot_l": [
+       0.131776,
+       -0.355041,
+       0.081863
+      ],
+      "foot_r": [
+       -0.131329,
+       0.269706,
+       0.129133
+      ],
+      "hand_l": [
+       0.285862,
+       0.050271,
+       0.848964
+      ],
+      "hand_r": [
+       -0.238301,
+       -0.335337,
+       0.921917
+      ],
+      "head": [
+       0.010648,
+       -0.077373,
+       1.567103
+      ],
+      "lowerarm_l": [
+       0.246082,
+       0.058811,
+       1.115195
+      ],
+      "lowerarm_r": [
+       -0.226894,
+       -0.150048,
+       1.117037
+      ],
+      "neck_01": [
+       0.00794,
+       -0.040241,
+       1.469963
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.000533,
+       0.024574,
+       0.990668
+      ],
+      "spine_02": [
+       0.000664,
+       0.012877,
+       1.054798
+      ],
+      "spine_03": [
+       0.00018,
+       0.02145,
+       1.116548
+      ],
+      "thigh_l": [
+       0.111871,
+       -0.00391,
+       0.890788
+      ],
+      "thigh_r": [
+       -0.115408,
+       0.015974,
+       0.892346
+      ],
+      "upperarm_l": [
+       0.216423,
+       -0.011146,
+       1.362677
+      ],
+      "upperarm_r": [
+       -0.19996,
+       -0.069583,
+       1.361619
+      ]
+     },
+     "key": 8,
+     "node": "crew_pose_advance",
+     "tris": 600
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.227505,
+       -0.291752,
+       0.008238
+      ],
+      "ball_r": [
+       -0.29429,
+       -0.000974,
+       0.008697
+      ],
+      "calf_l": [
+       0.187582,
+       -0.256468,
+       0.524497
+      ],
+      "calf_r": [
+       -0.233876,
+       -0.103853,
+       0.481014
+      ],
+      "clavicle_l": [
+       0.019853,
+       -0.137418,
+       1.362706
+      ],
+      "clavicle_r": [
+       -0.027664,
+       -0.13815,
+       1.361543
+      ],
+      "foot_l": [
+       0.210423,
+       -0.161346,
+       0.073458
+      ],
+      "foot_r": [
+       -0.229601,
+       0.113538,
+       0.073917
+      ],
+      "hand_l": [
+       0.350433,
+       -0.28111,
+       0.890559
+      ],
+      "hand_r": [
+       -0.313817,
+       -0.116452,
+       0.828685
+      ],
+      "head": [
+       -0.005214,
+       -0.197734,
+       1.530728
+      ],
+      "lowerarm_l": [
+       0.27776,
+       -0.117003,
+       1.09136
+      ],
+      "lowerarm_r": [
+       -0.264995,
+       -0.055624,
+       1.086464
+      ],
+      "neck_01": [
+       -0.005705,
+       -0.145716,
+       1.440637
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.003292,
+       0.008317,
+       0.983009
+      ],
+      "spine_02": [
+       0.001289,
+       -0.010606,
+       1.045358
+      ],
+      "spine_03": [
+       0.000387,
+       -0.012038,
+       1.107679
+      ],
+      "thigh_l": [
+       0.114629,
+       -0.019158,
+       0.882845
+      ],
+      "thigh_r": [
+       -0.111304,
+       0.012594,
+       0.882845
+      ],
+      "upperarm_l": [
+       0.206683,
+       -0.120414,
+       1.340272
+      ],
+      "upperarm_r": [
+       -0.213607,
+       -0.126889,
+       1.329983
+      ]
+     },
+     "key": 0,
+     "node": "crew_pose_brace",
+     "tris": 600
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.204182,
+       -0.836335,
+       0.259288
+      ],
+      "ball_r": [
+       -0.204182,
+       -0.836335,
+       0.259288
+      ],
+      "calf_l": [
+       0.153246,
+       -0.277495,
+       0.275338
+      ],
+      "calf_r": [
+       -0.153247,
+       -0.277495,
+       0.275338
+      ],
+      "clavicle_l": [
+       0.023766,
+       0.657627,
+       0.273498
+      ],
+      "clavicle_r": [
+       -0.023771,
+       0.657627,
+       0.273498
+      ],
+      "foot_l": [
+       0.200825,
+       -0.723278,
+       0.165704
+      ],
+      "foot_r": [
+       -0.200825,
+       -0.723277,
+       0.165705
+      ],
+      "hand_l": [
+       0.537086,
+       0.230168,
+       0.340827
+      ],
+      "hand_r": [
+       -0.615863,
+       0.360743,
+       0.439931
+      ],
+      "head": [
+       -2e-06,
+       0.828133,
+       0.30838
+      ],
+      "lowerarm_l": [
+       0.371382,
+       0.425495,
+       0.25762
+      ],
+      "lowerarm_r": [
+       -0.409811,
+       0.466997,
+       0.302869
+      ],
+      "neck_01": [
+       -2e-06,
+       0.735553,
+       0.260932
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.253935,
+       0.213355
+      ],
+      "spine_02": [
+       -2e-06,
+       0.317704,
+       0.226884
+      ],
+      "spine_03": [
+       -2e-06,
+       0.379344,
+       0.217542
+      ],
+      "thigh_l": [
+       0.114075,
+       0.153771,
+       0.225068
+      ],
+      "thigh_r": [
+       -0.114078,
+       0.153771,
+       0.225068
+      ],
+      "upperarm_l": [
+       0.210231,
+       0.627898,
+       0.266797
+      ],
+      "upperarm_r": [
+       -0.210235,
+       0.627898,
+       0.266797
+      ]
+     },
+     "key": -1,
+     "node": "crew_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.100961,
+       -0.495061,
+       0.020057
+      ],
+      "ball_r": [
+       -0.099763,
+       0.15853,
+       0.381169
+      ],
+      "calf_l": [
+       0.106363,
+       -0.26214,
+       0.527032
+      ],
+      "calf_r": [
+       -0.220815,
+       -0.216245,
+       0.529932
+      ],
+      "clavicle_l": [
+       0.015443,
+       -0.140656,
+       1.356769
+      ],
+      "clavicle_r": [
+       -0.030884,
+       -0.149928,
+       1.35151
+      ],
+      "foot_l": [
+       0.097604,
+       -0.359355,
+       0.075947
+      ],
+      "foot_r": [
+       -0.096405,
+       0.227773,
+       0.510573
+      ],
+      "hand_l": [
+       0.507307,
+       -0.081553,
+       1.019288
+      ],
+      "hand_r": [
+       -0.397155,
+       -0.580999,
+       1.23843
+      ],
+      "head": [
+       -0.017168,
+       -0.205637,
+       1.52327
+      ],
+      "lowerarm_l": [
+       0.338898,
+       0.048923,
+       1.184055
+      ],
+      "lowerarm_r": [
+       -0.309298,
+       -0.34638,
+       1.139593
+      ],
+      "neck_01": [
+       -0.014507,
+       -0.155603,
+       1.4321
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.003764,
+       0.012258,
+       0.979398
+      ],
+      "spine_02": [
+       -0.00064,
+       -0.009871,
+       1.040557
+      ],
+      "spine_03": [
+       -0.005479,
+       -0.0138,
+       1.102588
+      ],
+      "thigh_l": [
+       0.119347,
+       -0.010805,
+       0.883001
+      ],
+      "thigh_r": [
+       -0.10584,
+       0.024861,
+       0.87446
+      ],
+      "upperarm_l": [
+       0.197241,
+       -0.089562,
+       1.350717
+      ],
+      "upperarm_r": [
+       -0.212518,
+       -0.171569,
+       1.304199
+      ]
+     },
+     "key": 8,
+     "node": "crew_pose_flee",
+     "tris": 599
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.204085,
+       -0.145987,
+       0.008556
+      ],
+      "ball_r": [
+       -0.204086,
+       -0.145988,
+       0.008556
+      ],
+      "calf_l": [
+       0.166134,
+       -0.087007,
+       0.528256
+      ],
+      "calf_r": [
+       -0.166134,
+       -0.087007,
+       0.528256
+      ],
+      "clavicle_l": [
+       0.023769,
+       -0.025652,
+       1.45354
+      ],
+      "clavicle_r": [
+       -0.023769,
+       -0.025652,
+       1.45354
+      ],
+      "foot_l": [
+       0.200728,
+       -0.01451,
+       0.073775
+      ],
+      "foot_r": [
+       -0.200728,
+       -0.014511,
+       0.073775
+      ],
+      "hand_l": [
+       0.286241,
+       -0.12067,
+       0.914932
+      ],
+      "hand_r": [
+       -0.286242,
+       -0.120671,
+       0.914933
+      ],
+      "head": [
+       -0.0,
+       -0.047187,
+       1.629749
+      ],
+      "lowerarm_l": [
+       0.248704,
+       -0.038091,
+       1.168517
+      ],
+      "lowerarm_r": [
+       -0.248704,
+       -0.038091,
+       1.168518
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013085,
+       1.531466
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.027864,
+       1.049423
+      ],
+      "spine_02": [
+       -0.0,
+       0.018817,
+       1.11398
+      ],
+      "spine_03": [
+       -0.0,
+       0.030305,
+       1.175256
+      ],
+      "thigh_l": [
+       0.114076,
+       0.005746,
+       0.951031
+      ],
+      "thigh_r": [
+       -0.114077,
+       0.005746,
+       0.951031
+      ],
+      "upperarm_l": [
+       0.210233,
+       -0.018951,
+       1.423811
+      ],
+      "upperarm_r": [
+       -0.210233,
+       -0.018951,
+       1.423811
+      ]
+     },
+     "key": 0,
+     "node": "crew_pose_hold",
+     "tris": 600
+    }
+   },
+   "role": "crew",
+   "shared": {
+    "budget": 4362,
+    "culled_cloth": 2243,
+    "culled_skin": 11151,
+    "outfit": [
+     "trousers",
+     "shirt",
+     "sleeveless_vest",
+     "belt",
+     "boots"
+    ],
+    "src_tris": 23886,
+    "tris": 4361
+   },
+   "tris_max": 5000,
+   "variants": {
+    "crew_a": {
+     "grip_axis_l": [
+      -0.646948,
+      0.292084,
+      0.704375
+     ],
+     "grip_axis_r": [
+      0.646949,
+      0.292084,
+      0.704376
+     ],
+     "grip_local_l": [
+      0.024258,
+      0.092367,
+      0.007108
+     ],
+     "grip_local_r": [
+      -0.024258,
+      0.092367,
+      0.007108
+     ],
+     "height_m": 1.809014,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.204182,
+       -0.146365,
+       0.00849
+      ],
+      "ball_r": [
+       -0.204182,
+       -0.146365,
+       0.00849
+      ],
+      "calf_l": [
+       0.153246,
+       -0.029442,
+       0.532545
+      ],
+      "calf_r": [
+       -0.153246,
+       -0.029442,
+       0.532545
+      ],
+      "clavicle_l": [
+       0.023769,
+       -0.025652,
+       1.467812
+      ],
+      "clavicle_r": [
+       -0.023769,
+       -0.025652,
+       1.467812
+      ],
+      "foot_l": [
+       0.200825,
+       -0.014888,
+       0.07371
+      ],
+      "foot_r": [
+       -0.200825,
+       -0.014888,
+       0.07371
+      ],
+      "hand_l": [
+       0.517472,
+       -0.21141,
+       1.114148
+      ],
+      "hand_r": [
+       -0.517472,
+       -0.21141,
+       1.114148
+      ],
+      "head": [
+       -0.0,
+       -0.047187,
+       1.644021
+      ],
+      "lowerarm_l": [
+       0.381334,
+       -0.018563,
+       1.243801
+      ],
+      "lowerarm_r": [
+       -0.381334,
+       -0.018563,
+       1.243801
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013085,
+       1.545738
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.027864,
+       1.063695
+      ],
+      "spine_02": [
+       -0.0,
+       0.018817,
+       1.128252
+      ],
+      "spine_03": [
+       -0.0,
+       0.030305,
+       1.189528
+      ],
+      "thigh_l": [
+       0.114077,
+       0.005746,
+       0.965303
+      ],
+      "thigh_r": [
+       -0.114076,
+       0.005746,
+       0.965303
+      ],
+      "upperarm_l": [
+       0.210233,
+       -0.018951,
+       1.438082
+      ],
+      "upperarm_r": [
+       -0.210233,
+       -0.018951,
+       1.438082
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#6b6152",
+      "faction": "#6a5a32",
+      "hair": "#4a3424",
+      "skin": "#d6a77f"
+     },
+     "pieces": [
+      "leather_cap",
+      "hair_crop",
+      "beard_short",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 905,
+     "tris": 4074,
+     "verts": 2482
+    },
+    "crew_b": {
+     "grip_axis_l": [
+      -0.641082,
+      0.297487,
+      0.707471
+     ],
+     "grip_axis_r": [
+      0.641083,
+      0.297487,
+      0.707471
+     ],
+     "grip_local_l": [
+      0.025059,
+      0.093641,
+      0.007419
+     ],
+     "grip_local_r": [
+      -0.025059,
+      0.093641,
+      0.007419
+     ],
+     "height_m": 1.810664,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.21358,
+       -0.14864,
+       0.008151
+      ],
+      "ball_r": [
+       -0.21358,
+       -0.14864,
+       0.008151
+      ],
+      "calf_l": [
+       0.152927,
+       -0.029843,
+       0.541461
+      ],
+      "calf_r": [
+       -0.152927,
+       -0.029843,
+       0.541462
+      ],
+      "clavicle_l": [
+       0.023796,
+       -0.026286,
+       1.469581
+      ],
+      "clavicle_r": [
+       -0.023796,
+       -0.026286,
+       1.469581
+      ],
+      "foot_l": [
+       0.208771,
+       -0.016429,
+       0.074139
+      ],
+      "foot_r": [
+       -0.208771,
+       -0.016429,
+       0.074139
+      ],
+      "hand_l": [
+       0.523176,
+       -0.221313,
+       1.107746
+      ],
+      "hand_r": [
+       -0.523176,
+       -0.221313,
+       1.107746
+      ],
+      "head": [
+       -0.0,
+       -0.047801,
+       1.647577
+      ],
+      "lowerarm_l": [
+       0.381948,
+       -0.018228,
+       1.243677
+      ],
+      "lowerarm_r": [
+       -0.381948,
+       -0.018228,
+       1.243677
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013644,
+       1.547126
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.027802,
+       1.06356
+      ],
+      "spine_02": [
+       -0.0,
+       0.018326,
+       1.128894
+      ],
+      "spine_03": [
+       -0.0,
+       0.027696,
+       1.190978
+      ],
+      "thigh_l": [
+       0.113229,
+       0.005717,
+       0.968075
+      ],
+      "thigh_r": [
+       -0.113229,
+       0.005717,
+       0.968075
+      ],
+      "upperarm_l": [
+       0.212467,
+       -0.020387,
+       1.439319
+      ],
+      "upperarm_r": [
+       -0.212467,
+       -0.020387,
+       1.439319
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#6a5a32",
+      "hair": "#15110e",
+      "skin": "#c58d68"
+     },
+     "pieces": [
+      "hair_crop",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 235,
+     "tris": 4486,
+     "verts": 2587
+    }
+   }
+  },
+  "elder": {
+   "bake": {
+    "band_texels": {
+     "cloth": 25689,
+     "faction": 1045,
+     "hair": 1037,
+     "none": 11317,
+     "skin": 26448
+    },
+    "coverage": {
+     "256": 0.6125,
+     "512": 0.5757
+    },
+    "files": {
+     "albedo": "elder_albedo.png",
+     "normal": "elder_normal.png",
+     "orm": "elder_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "elder_far",
+    "tris": 150
+   },
+   "glb_bytes": 1208348,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.121192,
+       -0.475466,
+       0.04954
+      ],
+      "ball_r": [
+       -0.115234,
+       0.203452,
+       0.019115
+      ],
+      "calf_l": [
+       0.126664,
+       -0.23485,
+       0.538289
+      ],
+      "calf_r": [
+       -0.16804,
+       -0.041369,
+       0.475212
+      ],
+      "clavicle_l": [
+       0.034156,
+       -0.045211,
+       1.376992
+      ],
+      "clavicle_r": [
+       -0.012929,
+       -0.051819,
+       1.376872
+      ],
+      "foot_l": [
+       0.118446,
+       -0.331145,
+       0.072639
+      ],
+      "foot_r": [
+       -0.112488,
+       0.288976,
+       0.137638
+      ],
+      "hand_l": [
+       0.28159,
+       0.046962,
+       0.866542
+      ],
+      "hand_r": [
+       -0.233549,
+       -0.317925,
+       0.939139
+      ],
+      "head": [
+       0.011092,
+       -0.069027,
+       1.546935
+      ],
+      "lowerarm_l": [
+       0.244646,
+       0.054534,
+       1.110699
+      ],
+      "lowerarm_r": [
+       -0.222576,
+       -0.148068,
+       1.1182
+      ],
+      "neck_01": [
+       0.008705,
+       -0.036374,
+       1.45739
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.000538,
+       0.02461,
+       0.991003
+      ],
+      "spine_02": [
+       0.000687,
+       0.015178,
+       1.053032
+      ],
+      "spine_03": [
+       -0.000588,
+       0.036079,
+       1.11266
+      ],
+      "thigh_l": [
+       0.117119,
+       -0.003807,
+       0.875522
+      ],
+      "thigh_r": [
+       -0.120765,
+       0.017005,
+       0.877152
+      ],
+      "upperarm_l": [
+       0.20844,
+       -0.003681,
+       1.35158
+      ],
+      "upperarm_r": [
+       -0.191783,
+       -0.059849,
+       1.350564
+      ]
+     },
+     "key": 8,
+     "node": "elder_pose_advance",
+     "tris": 600
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.208934,
+       -0.265278,
+       0.006181
+      ],
+      "ball_r": [
+       -0.270272,
+       0.017834,
+       0.012034
+      ],
+      "calf_l": [
+       0.186842,
+       -0.241203,
+       0.531449
+      ],
+      "calf_r": [
+       -0.229721,
+       -0.094925,
+       0.490497
+      ],
+      "clavicle_l": [
+       0.021056,
+       -0.134614,
+       1.347651
+      ],
+      "clavicle_r": [
+       -0.026471,
+       -0.135346,
+       1.346487
+      ],
+      "foot_l": [
+       0.192368,
+       -0.133927,
+       0.068166
+      ],
+      "foot_r": [
+       -0.205708,
+       0.133415,
+       0.074019
+      ],
+      "hand_l": [
+       0.341428,
+       -0.26745,
+       0.907108
+      ],
+      "hand_r": [
+       -0.305286,
+       -0.113495,
+       0.846747
+      ],
+      "head": [
+       -0.004313,
+       -0.185938,
+       1.511601
+      ],
+      "lowerarm_l": [
+       0.274272,
+       -0.117099,
+       1.09128
+      ],
+      "lowerarm_r": [
+       -0.260006,
+       -0.057868,
+       1.083158
+      ],
+      "neck_01": [
+       -0.004626,
+       -0.139541,
+       1.428309
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.003294,
+       0.008331,
+       0.983346
+      ],
+      "spine_02": [
+       0.001519,
+       -0.008111,
+       1.04387
+      ],
+      "spine_03": [
+       0.001067,
+       0.002982,
+       1.106085
+      ],
+      "thigh_l": [
+       0.120125,
+       -0.018294,
+       0.867691
+      ],
+      "thigh_r": [
+       -0.11635,
+       0.014941,
+       0.867691
+      ],
+      "upperarm_l": [
+       0.199479,
+       -0.109997,
+       1.330193
+      ],
+      "upperarm_r": [
+       -0.204499,
+       -0.116221,
+       1.320303
+      ]
+     },
+     "key": 0,
+     "node": "elder_pose_brace",
+     "tris": 599
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.188858,
+       -0.834642,
+       0.243069
+      ],
+      "ball_r": [
+       -0.188857,
+       -0.834642,
+       0.243069
+      ],
+      "calf_l": [
+       0.154415,
+       -0.266013,
+       0.270846
+      ],
+      "calf_r": [
+       -0.154417,
+       -0.266013,
+       0.270846
+      ],
+      "clavicle_l": [
+       0.023771,
+       0.643789,
+       0.27411
+      ],
+      "clavicle_r": [
+       -0.023776,
+       0.643789,
+       0.27411
+      ],
+      "foot_l": [
+       0.186112,
+       -0.72418,
+       0.147361
+      ],
+      "foot_r": [
+       -0.186112,
+       -0.72418,
+       0.147361
+      ],
+      "hand_l": [
+       0.514831,
+       0.245786,
+       0.336656
+      ],
+      "hand_r": [
+       -0.587876,
+       0.37104,
+       0.42846
+      ],
+      "head": [
+       -2e-06,
+       0.808995,
+       0.299751
+      ],
+      "lowerarm_l": [
+       0.362417,
+       0.424693,
+       0.260517
+      ],
+      "lowerarm_r": [
+       -0.398525,
+       0.468212,
+       0.303007
+      ],
+      "neck_01": [
+       -2e-06,
+       0.723484,
+       0.257583
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.254272,
+       0.213342
+      ],
+      "spine_02": [
+       -2e-06,
+       0.316006,
+       0.224546
+      ],
+      "spine_03": [
+       -2e-06,
+       0.375373,
+       0.202878
+      ],
+      "thigh_l": [
+       0.119398,
+       0.138617,
+       0.223448
+      ],
+      "thigh_r": [
+       -0.119401,
+       0.138617,
+       0.223448
+      ],
+      "upperarm_l": [
+       0.202071,
+       0.617071,
+       0.258597
+      ],
+      "upperarm_r": [
+       -0.202076,
+       0.617071,
+       0.258597
+      ]
+     },
+     "key": -1,
+     "node": "elder_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.089858,
+       -0.468381,
+       0.014906
+      ],
+      "ball_r": [
+       -0.074036,
+       0.182584,
+       0.399049
+      ],
+      "calf_l": [
+       0.111651,
+       -0.244786,
+       0.534367
+      ],
+      "calf_r": [
+       -0.216302,
+       -0.198399,
+       0.535917
+      ],
+      "clavicle_l": [
+       0.01845,
+       -0.137137,
+       1.342209
+      ],
+      "clavicle_r": [
+       -0.027887,
+       -0.146411,
+       1.336949
+      ],
+      "foot_l": [
+       0.087112,
+       -0.332017,
+       0.067506
+      ],
+      "foot_r": [
+       -0.071291,
+       0.254426,
+       0.526332
+      ],
+      "hand_l": [
+       0.489136,
+       -0.075592,
+       1.026664
+      ],
+      "hand_r": [
+       -0.383088,
+       -0.549125,
+       1.23667
+      ],
+      "head": [
+       -0.015086,
+       -0.193434,
+       1.504535
+      ],
+      "lowerarm_l": [
+       0.334245,
+       0.043947,
+       1.177508
+      ],
+      "lowerarm_r": [
+       -0.301999,
+       -0.33407,
+       1.146059
+      ],
+      "neck_01": [
+       -0.012461,
+       -0.148869,
+       1.420289
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.00375,
+       0.01225,
+       0.979734
+      ],
+      "spine_02": [
+       -0.000457,
+       -0.007299,
+       1.039205
+      ],
+      "spine_03": [
+       -0.006322,
+       0.001259,
+       1.101545
+      ],
+      "thigh_l": [
+       0.125573,
+       -0.009083,
+       0.868206
+      ],
+      "thigh_r": [
+       -0.11012,
+       0.028247,
+       0.859268
+      ],
+      "upperarm_l": [
+       0.190212,
+       -0.080217,
+       1.340485
+      ],
+      "upperarm_r": [
+       -0.203644,
+       -0.15904,
+       1.295773
+      ]
+     },
+     "key": 8,
+     "node": "elder_pose_flee",
+     "tris": 600
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.187427,
+       -0.128806,
+       0.009551
+      ],
+      "ball_r": [
+       -0.187427,
+       -0.128806,
+       0.009551
+      ],
+      "calf_l": [
+       0.166505,
+       -0.081466,
+       0.539094
+      ],
+      "calf_r": [
+       -0.166505,
+       -0.081466,
+       0.539094
+      ],
+      "clavicle_l": [
+       0.023774,
+       -0.026463,
+       1.439112
+      ],
+      "clavicle_r": [
+       -0.023774,
+       -0.026463,
+       1.439112
+      ],
+      "foot_l": [
+       0.184682,
+       0.003557,
+       0.071535
+      ],
+      "foot_r": [
+       -0.184682,
+       0.003557,
+       0.071535
+      ],
+      "hand_l": [
+       0.28033,
+       -0.115336,
+       0.934804
+      ],
+      "hand_r": [
+       -0.280331,
+       -0.115337,
+       0.934805
+      ],
+      "head": [
+       -0.0,
+       -0.039793,
+       1.609355
+      ],
+      "lowerarm_l": [
+       0.245412,
+       -0.039794,
+       1.167418
+      ],
+      "lowerarm_r": [
+       -0.245413,
+       -0.039794,
+       1.167418
+      ],
+      "neck_01": [
+       -0.0,
+       -0.009936,
+       1.518807
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.027913,
+       1.049756
+      ],
+      "spine_02": [
+       -0.0,
+       0.021042,
+       1.112121
+      ],
+      "spine_03": [
+       -0.0,
+       0.044769,
+       1.170696
+      ],
+      "thigh_l": [
+       0.119399,
+       0.005774,
+       0.935791
+      ],
+      "thigh_r": [
+       -0.1194,
+       0.005774,
+       0.935791
+      ],
+      "upperarm_l": [
+       0.202073,
+       -0.010949,
+       1.412394
+      ],
+      "upperarm_r": [
+       -0.202073,
+       -0.010949,
+       1.412394
+      ]
+     },
+     "key": 0,
+     "node": "elder_pose_hold",
+     "tris": 600
+    }
+   },
+   "role": "elder",
+   "shared": {
+    "budget": 3685,
+    "culled_cloth": 1747,
+    "culled_skin": 9843,
+    "outfit": [
+     "trousers",
+     "kilt",
+     "tunic",
+     "belt",
+     "shoes"
+    ],
+    "src_tris": 24996,
+    "tris": 3684
+   },
+   "tris_max": 5000,
+   "variants": {
+    "elder_a": {
+     "grip_axis_l": [
+      -0.651756,
+      0.30105,
+      0.69612
+     ],
+     "grip_axis_r": [
+      0.651753,
+      0.30105,
+      0.696124
+     ],
+     "grip_local_l": [
+      0.022316,
+      0.085149,
+      0.006578
+     ],
+     "grip_local_r": [
+      -0.022316,
+      0.085149,
+      0.006577
+     ],
+     "height_m": 1.790546,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.188858,
+       -0.134309,
+       0.008211
+      ],
+      "ball_r": [
+       -0.188858,
+       -0.134309,
+       0.008211
+      ],
+      "calf_l": [
+       0.154416,
+       -0.027474,
+       0.544025
+      ],
+      "calf_r": [
+       -0.154416,
+       -0.027474,
+       0.544025
+      ],
+      "clavicle_l": [
+       0.023774,
+       -0.026463,
+       1.453384
+      ],
+      "clavicle_r": [
+       -0.023774,
+       -0.026463,
+       1.453384
+      ],
+      "foot_l": [
+       0.186112,
+       -0.001946,
+       0.070196
+      ],
+      "foot_r": [
+       -0.186112,
+       -0.001946,
+       0.070196
+      ],
+      "hand_l": [
+       0.497627,
+       -0.197634,
+       1.12461
+      ],
+      "hand_r": [
+       -0.497627,
+       -0.197634,
+       1.12461
+      ],
+      "head": [
+       -0.0,
+       -0.039793,
+       1.623627
+      ],
+      "lowerarm_l": [
+       0.372321,
+       -0.020835,
+       1.243249
+      ],
+      "lowerarm_r": [
+       -0.372321,
+       -0.020835,
+       1.243249
+      ],
+      "neck_01": [
+       -0.0,
+       -0.009936,
+       1.533079
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.027913,
+       1.064028
+      ],
+      "spine_02": [
+       -0.0,
+       0.021042,
+       1.126393
+      ],
+      "spine_03": [
+       -0.0,
+       0.044769,
+       1.184968
+      ],
+      "thigh_l": [
+       0.1194,
+       0.005774,
+       0.950063
+      ],
+      "thigh_r": [
+       -0.1194,
+       0.005774,
+       0.950063
+      ],
+      "upperarm_l": [
+       0.202073,
+       -0.010949,
+       1.426666
+      ],
+      "upperarm_r": [
+       -0.202073,
+       -0.010949,
+       1.426666
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#5b4a3a",
+      "hair": "#a7a39c",
+      "skin": "#d6a77f"
+     },
+     "pieces": [
+      "hair_crop",
+      "beard_full",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 531,
+     "tris": 3751,
+     "verts": 2271
+    },
+    "elder_b": {
+     "grip_axis_l": [
+      -0.647209,
+      0.297606,
+      0.70182
+     ],
+     "grip_axis_r": [
+      0.64721,
+      0.297605,
+      0.701821
+     ],
+     "grip_local_l": [
+      0.022307,
+      0.084807,
+      0.006363
+     ],
+     "grip_local_r": [
+      -0.022307,
+      0.084807,
+      0.006363
+     ],
+     "height_m": 1.820795,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.188443,
+       -0.13204,
+       0.008051
+      ],
+      "ball_r": [
+       -0.188443,
+       -0.13204,
+       0.008051
+      ],
+      "calf_l": [
+       0.15494,
+       -0.026597,
+       0.548692
+      ],
+      "calf_r": [
+       -0.15494,
+       -0.026597,
+       0.548692
+      ],
+      "clavicle_l": [
+       0.023829,
+       -0.025821,
+       1.454232
+      ],
+      "clavicle_r": [
+       -0.023829,
+       -0.025821,
+       1.454232
+      ],
+      "foot_l": [
+       0.185446,
+       0.00022,
+       0.069883
+      ],
+      "foot_r": [
+       -0.185446,
+       0.00022,
+       0.069883
+      ],
+      "hand_l": [
+       0.499409,
+       -0.199609,
+       1.124782
+      ],
+      "hand_r": [
+       -0.499409,
+       -0.199609,
+       1.124782
+      ],
+      "head": [
+       -0.0,
+       -0.038594,
+       1.624402
+      ],
+      "lowerarm_l": [
+       0.372825,
+       -0.020511,
+       1.244563
+      ],
+      "lowerarm_r": [
+       -0.372825,
+       -0.020511,
+       1.244563
+      ],
+      "neck_01": [
+       -0.0,
+       -0.009147,
+       1.534452
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.028999,
+       1.06402
+      ],
+      "spine_02": [
+       -0.0,
+       0.021814,
+       1.126254
+      ],
+      "spine_03": [
+       -0.0,
+       0.046259,
+       1.186197
+      ],
+      "thigh_l": [
+       0.120024,
+       0.005713,
+       0.947923
+      ],
+      "thigh_r": [
+       -0.120024,
+       0.005713,
+       0.947923
+      ],
+      "upperarm_l": [
+       0.202101,
+       -0.009497,
+       1.427382
+      ],
+      "upperarm_r": [
+       -0.202101,
+       -0.009497,
+       1.427382
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#5b4a3a",
+      "hair": "#d0ccc4",
+      "skin": "#c58d68"
+     },
+     "pieces": [
+      "hood",
+      "hair_crop",
+      "beard_full",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 873,
+     "tris": 3788,
+     "verts": 2306
+    },
+    "elder_c": {
+     "grip_axis_l": [
+      -0.635145,
+      0.306871,
+      0.708816
+     ],
+     "grip_axis_r": [
+      0.635146,
+      0.306871,
+      0.708817
+     ],
+     "grip_local_l": [
+      0.024331,
+      0.085388,
+      0.006158
+     ],
+     "grip_local_r": [
+      -0.024331,
+      0.085388,
+      0.006158
+     ],
+     "height_m": 1.872384,
+     "index": 2,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.203632,
+       -0.119563,
+       0.010321
+      ],
+      "ball_r": [
+       -0.203632,
+       -0.119563,
+       0.010321
+      ],
+      "calf_l": [
+       0.14828,
+       -0.029562,
+       0.540881
+      ],
+      "calf_r": [
+       -0.14828,
+       -0.029562,
+       0.540881
+      ],
+      "clavicle_l": [
+       0.027563,
+       -0.0296,
+       1.46515
+      ],
+      "clavicle_r": [
+       -0.027563,
+       -0.0296,
+       1.46515
+      ],
+      "foot_l": [
+       0.208068,
+       0.000608,
+       0.083554
+      ],
+      "foot_r": [
+       -0.208068,
+       0.000608,
+       0.083554
+      ],
+      "hand_l": [
+       0.494934,
+       -0.218645,
+       1.132042
+      ],
+      "hand_r": [
+       -0.494934,
+       -0.218645,
+       1.132042
+      ],
+      "head": [
+       -0.0,
+       -0.052735,
+       1.663128
+      ],
+      "lowerarm_l": [
+       0.363544,
+       -0.048029,
+       1.265212
+      ],
+      "lowerarm_r": [
+       -0.363544,
+       -0.048029,
+       1.265212
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013253,
+       1.551131
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.047408,
+       1.054783
+      ],
+      "spine_02": [
+       -0.0,
+       0.025913,
+       1.123643
+      ],
+      "spine_03": [
+       -0.0,
+       0.011381,
+       1.223851
+      ],
+      "thigh_l": [
+       0.114032,
+       0.003405,
+       0.956101
+      ],
+      "thigh_r": [
+       -0.114032,
+       0.003405,
+       0.956101
+      ],
+      "upperarm_l": [
+       0.18118,
+       -0.033136,
+       1.44989
+      ],
+      "upperarm_r": [
+       -0.18118,
+       -0.033136,
+       1.44989
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#4f5662",
+      "faction": "#5b4a3a",
+      "hair": "#a7a39c",
+      "skin": "#f0c8ac"
+     },
+     "pieces": [
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 280,
+     "tris": 4321,
+     "verts": 2551
+    },
+    "elder_d": {
+     "grip_axis_l": [
+      -0.630733,
+      0.31219,
+      0.710431
+     ],
+     "grip_axis_r": [
+      0.630734,
+      0.31219,
+      0.710432
+     ],
+     "grip_local_l": [
+      0.024769,
+      0.084521,
+      0.006202
+     ],
+     "grip_local_r": [
+      -0.024769,
+      0.084521,
+      0.006202
+     ],
+     "height_m": 1.880495,
+     "index": 3,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.20266,
+       -0.120771,
+       0.010668
+      ],
+      "ball_r": [
+       -0.20266,
+       -0.120771,
+       0.010668
+      ],
+      "calf_l": [
+       0.148771,
+       -0.030218,
+       0.540867
+      ],
+      "calf_r": [
+       -0.148771,
+       -0.030218,
+       0.540867
+      ],
+      "clavicle_l": [
+       0.027415,
+       -0.027338,
+       1.464522
+      ],
+      "clavicle_r": [
+       -0.027415,
+       -0.027338,
+       1.464522
+      ],
+      "foot_l": [
+       0.206044,
+       -0.000515,
+       0.083078
+      ],
+      "foot_r": [
+       -0.206044,
+       -0.000515,
+       0.083078
+      ],
+      "hand_l": [
+       0.492428,
+       -0.213136,
+       1.130668
+      ],
+      "hand_r": [
+       -0.492429,
+       -0.213136,
+       1.130668
+      ],
+      "head": [
+       0.0,
+       -0.049453,
+       1.661965
+      ],
+      "lowerarm_l": [
+       0.361897,
+       -0.044258,
+       1.263918
+      ],
+      "lowerarm_r": [
+       -0.361897,
+       -0.044258,
+       1.263918
+      ],
+      "neck_01": [
+       0.0,
+       -0.01015,
+       1.549707
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.047373,
+       1.054597
+      ],
+      "spine_02": [
+       0.0,
+       0.02558,
+       1.123518
+      ],
+      "spine_03": [
+       0.0,
+       0.010994,
+       1.223536
+      ],
+      "thigh_l": [
+       0.114142,
+       0.002998,
+       0.956342
+      ],
+      "thigh_r": [
+       -0.114142,
+       0.002998,
+       0.956342
+      ],
+      "upperarm_l": [
+       0.181533,
+       -0.03042,
+       1.449817
+      ],
+      "upperarm_r": [
+       -0.181533,
+       -0.03042,
+       1.449817
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#8a7c63",
+      "faction": "#5b4a3a",
+      "hair": "#d0ccc4",
+      "skin": "#6e4630"
+     },
+     "pieces": [
+      "hood",
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 588,
+     "tris": 4391,
+     "verts": 2620
+    }
+   }
+  },
+  "mage": {
+   "bake": {
+    "band_texels": {
+     "cloth": 16567,
+     "faction": 12895,
+     "hair": 1039,
+     "none": 7315,
+     "skin": 27720
+    },
+    "coverage": {
+     "256": 0.525,
+     "512": 0.4896
+    },
+    "files": {
+     "albedo": "mage_albedo.png",
+     "normal": "mage_normal.png",
+     "orm": "mage_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "mage_far",
+    "tris": 149
+   },
+   "glb_bytes": 719656,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.130418,
+       -0.490679,
+       0.053105
+      ],
+      "ball_r": [
+       -0.127884,
+       0.193128,
+       0.012118
+      ],
+      "calf_l": [
+       0.125217,
+       -0.244247,
+       0.533974
+      ],
+      "calf_r": [
+       -0.168001,
+       -0.043861,
+       0.468446
+      ],
+      "clavicle_l": [
+       0.033287,
+       -0.044942,
+       1.387637
+      ],
+      "clavicle_r": [
+       -0.013831,
+       -0.051555,
+       1.387517
+      ],
+      "foot_l": [
+       0.127273,
+       -0.346215,
+       0.0784
+      ],
+      "foot_r": [
+       -0.124739,
+       0.277198,
+       0.132293
+      ],
+      "hand_l": [
+       0.284674,
+       0.049427,
+       0.856204
+      ],
+      "hand_r": [
+       -0.237005,
+       -0.329053,
+       0.929061
+      ],
+      "head": [
+       0.010767,
+       -0.074167,
+       1.561365
+      ],
+      "lowerarm_l": [
+       0.245869,
+       0.057629,
+       1.114898
+      ],
+      "lowerarm_r": [
+       -0.225751,
+       -0.14904,
+       1.118703
+      ],
+      "neck_01": [
+       0.00817,
+       -0.038579,
+       1.466817
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.000587,
+       0.025164,
+       0.991015
+      ],
+      "spine_02": [
+       0.000719,
+       0.013767,
+       1.054616
+      ],
+      "spine_03": [
+       8e-06,
+       0.025908,
+       1.117011
+      ],
+      "thigh_l": [
+       0.113657,
+       -0.003981,
+       0.885427
+      ],
+      "thigh_r": [
+       -0.117251,
+       0.016221,
+       0.887009
+      ],
+      "upperarm_l": [
+       0.214293,
+       -0.008148,
+       1.359903
+      ],
+      "upperarm_r": [
+       -0.197832,
+       -0.065987,
+       1.358857
+      ]
+     },
+     "key": 8,
+     "node": "mage_pose_advance",
+     "tris": 600
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.221072,
+       -0.281891,
+       0.007259
+      ],
+      "ball_r": [
+       -0.285834,
+       0.006239,
+       0.009823
+      ],
+      "calf_l": [
+       0.187545,
+       -0.250529,
+       0.527219
+      ],
+      "calf_r": [
+       -0.232513,
+       -0.100204,
+       0.484801
+      ],
+      "clavicle_l": [
+       0.020269,
+       -0.136275,
+       1.358681
+      ],
+      "clavicle_r": [
+       -0.027291,
+       -0.137008,
+       1.357516
+      ],
+      "foot_l": [
+       0.204158,
+       -0.151046,
+       0.071394
+      ],
+      "foot_r": [
+       -0.221136,
+       0.12122,
+       0.073958
+      ],
+      "hand_l": [
+       0.347607,
+       -0.27624,
+       0.897501
+      ],
+      "hand_r": [
+       -0.311197,
+       -0.115303,
+       0.83612
+      ],
+      "head": [
+       -0.004925,
+       -0.193478,
+       1.525407
+      ],
+      "lowerarm_l": [
+       0.276823,
+       -0.116836,
+       1.09263
+      ],
+      "lowerarm_r": [
+       -0.263591,
+       -0.056259,
+       1.086605
+      ],
+      "neck_01": [
+       -0.005354,
+       -0.143395,
+       1.437634
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.003371,
+       0.008879,
+       0.983397
+      ],
+      "spine_02": [
+       0.001402,
+       -0.009687,
+       1.045254
+      ],
+      "spine_03": [
+       0.000606,
+       -0.007696,
+       1.108788
+      ],
+      "thigh_l": [
+       0.116496,
+       -0.018958,
+       0.877515
+      ],
+      "thigh_r": [
+       -0.113044,
+       0.013301,
+       0.877515
+      ],
+      "upperarm_l": [
+       0.204843,
+       -0.116588,
+       1.337926
+      ],
+      "upperarm_r": [
+       -0.211148,
+       -0.122996,
+       1.327742
+      ]
+     },
+     "key": 0,
+     "node": "mage_pose_brace",
+     "tris": 600
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.198959,
+       -0.835787,
+       0.253177
+      ],
+      "ball_r": [
+       -0.198959,
+       -0.835787,
+       0.253177
+      ],
+      "calf_l": [
+       0.153934,
+       -0.272931,
+       0.273389
+      ],
+      "calf_r": [
+       -0.153936,
+       -0.272931,
+       0.273389
+      ],
+      "clavicle_l": [
+       0.023787,
+       0.653956,
+       0.273449
+      ],
+      "clavicle_r": [
+       -0.023792,
+       0.653956,
+       0.273449
+      ],
+      "foot_l": [
+       0.195814,
+       -0.72355,
+       0.15877
+      ],
+      "foot_r": [
+       -0.195815,
+       -0.72355,
+       0.15877
+      ],
+      "hand_l": [
+       0.529701,
+       0.236539,
+       0.33913
+      ],
+      "hand_r": [
+       -0.606521,
+       0.36522,
+       0.435743
+      ],
+      "head": [
+       -2e-06,
+       0.822737,
+       0.305109
+      ],
+      "lowerarm_l": [
+       0.368538,
+       0.426265,
+       0.258344
+      ],
+      "lowerarm_r": [
+       -0.406174,
+       0.468381,
+       0.30265
+      ],
+      "neck_01": [
+       -2e-06,
+       0.732567,
+       0.25948
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.254322,
+       0.212789
+      ],
+      "spine_02": [
+       -2e-06,
+       0.317571,
+       0.226002
+      ],
+      "spine_03": [
+       -2e-06,
+       0.379813,
+       0.213077
+      ],
+      "thigh_l": [
+       0.115896,
+       0.148441,
+       0.224611
+      ],
+      "thigh_r": [
+       -0.115899,
+       0.148441,
+       0.224611
+      ],
+      "upperarm_l": [
+       0.20808,
+       0.625202,
+       0.263676
+      ],
+      "upperarm_r": [
+       -0.208084,
+       0.625202,
+       0.263676
+      ]
+     },
+     "key": -1,
+     "node": "mage_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.097269,
+       -0.485369,
+       0.017947
+      ],
+      "ball_r": [
+       -0.090604,
+       0.167943,
+       0.387584
+      ],
+      "calf_l": [
+       0.108604,
+       -0.255537,
+       0.52983
+      ],
+      "calf_r": [
+       -0.219401,
+       -0.209378,
+       0.532295
+      ],
+      "clavicle_l": [
+       0.016373,
+       -0.139342,
+       1.352907
+      ],
+      "clavicle_r": [
+       -0.029995,
+       -0.148622,
+       1.347643
+      ],
+      "foot_l": [
+       0.094124,
+       -0.349321,
+       0.072725
+      ],
+      "foot_r": [
+       -0.08746,
+       0.238156,
+       0.516347
+      ],
+      "hand_l": [
+       0.501203,
+       -0.079367,
+       1.022935
+      ],
+      "hand_r": [
+       -0.392704,
+       -0.569967,
+       1.23896
+      ],
+      "head": [
+       -0.01659,
+       -0.201322,
+       1.518076
+      ],
+      "lowerarm_l": [
+       0.337411,
+       0.047367,
+       1.182954
+      ],
+      "lowerarm_r": [
+       -0.307161,
+       -0.342024,
+       1.14294
+      ],
+      "neck_01": [
+       -0.013939,
+       -0.15317,
+       1.429266
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.003832,
+       0.012792,
+       0.979823
+      ],
+      "spine_02": [
+       -0.00053,
+       -0.008953,
+       1.040512
+      ],
+      "spine_03": [
+       -0.005748,
+       -0.009519,
+       1.103864
+      ],
+      "thigh_l": [
+       0.121469,
+       -0.010302,
+       0.877788
+      ],
+      "thigh_r": [
+       -0.107312,
+       0.025933,
+       0.869111
+      ],
+      "upperarm_l": [
+       0.195334,
+       -0.086064,
+       1.348367
+      ],
+      "upperarm_r": [
+       -0.210234,
+       -0.167231,
+       1.302326
+      ]
+     },
+     "key": 8,
+     "node": "mage_pose_flee",
+     "tris": 600
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.198369,
+       -0.139565,
+       0.008865
+      ],
+      "ball_r": [
+       -0.198369,
+       -0.139565,
+       0.008865
+      ],
+      "calf_l": [
+       0.166531,
+       -0.084643,
+       0.532567
+      ],
+      "calf_r": [
+       -0.166531,
+       -0.084643,
+       0.532567
+      ],
+      "clavicle_l": [
+       0.02379,
+       -0.025583,
+       1.449661
+      ],
+      "clavicle_r": [
+       -0.02379,
+       -0.025583,
+       1.449661
+      ],
+      "foot_l": [
+       0.195225,
+       -0.007669,
+       0.073
+      ],
+      "foot_r": [
+       -0.195225,
+       -0.007669,
+       0.073
+      ],
+      "hand_l": [
+       0.284514,
+       -0.118478,
+       0.922962
+      ],
+      "hand_r": [
+       -0.284515,
+       -0.118478,
+       0.922963
+      ],
+      "head": [
+       -0.0,
+       -0.04425,
+       1.623915
+      ],
+      "lowerarm_l": [
+       0.247877,
+       -0.038308,
+       1.169389
+      ],
+      "lowerarm_r": [
+       -0.247878,
+       -0.038308,
+       1.169389
+      ],
+      "neck_01": [
+       -0.0,
+       -0.011614,
+       1.528272
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.028469,
+       1.049749
+      ],
+      "spine_02": [
+       -0.0,
+       0.019699,
+       1.113765
+      ],
+      "spine_03": [
+       -0.0,
+       0.034789,
+       1.175518
+      ],
+      "thigh_l": [
+       0.115897,
+       0.005644,
+       0.945683
+      ],
+      "thigh_r": [
+       -0.115898,
+       0.005644,
+       0.945683
+      ],
+      "upperarm_l": [
+       0.208082,
+       -0.01581,
+       1.420907
+      ],
+      "upperarm_r": [
+       -0.208082,
+       -0.01581,
+       1.420907
+      ]
+     },
+     "key": 0,
+     "node": "mage_pose_hold",
+     "tris": 600
+    }
+   },
+   "role": "mage",
+   "shared": {
+    "budget": 4001,
+    "culled_cloth": 1783,
+    "culled_skin": 9885,
+    "outfit": [
+     "trousers",
+     "kilt",
+     "tunic",
+     "sash",
+     "shoes"
+    ],
+    "src_tris": 25000,
+    "tris": 3999
+   },
+   "tris_max": 5000,
+   "variants": {
+    "mage_a": {
+     "grip_axis_l": [
+      -0.648554,
+      0.295125,
+      0.701626
+     ],
+     "grip_axis_r": [
+      0.648554,
+      0.295125,
+      0.701627
+     ],
+     "grip_local_l": [
+      0.023596,
+      0.089905,
+      0.006927
+     ],
+     "grip_local_r": [
+      -0.023596,
+      0.089905,
+      0.006927
+     ],
+     "height_m": 1.831237,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.198959,
+       -0.14187,
+       0.008399
+      ],
+      "ball_r": [
+       -0.198959,
+       -0.14187,
+       0.008399
+      ],
+      "calf_l": [
+       0.153935,
+       -0.028399,
+       0.537137
+      ],
+      "calf_r": [
+       -0.153935,
+       -0.028399,
+       0.537137
+      ],
+      "clavicle_l": [
+       0.02379,
+       -0.025583,
+       1.463933
+      ],
+      "clavicle_r": [
+       -0.02379,
+       -0.025583,
+       1.463933
+      ],
+      "foot_l": [
+       0.195815,
+       -0.009974,
+       0.072534
+      ],
+      "foot_r": [
+       -0.195815,
+       -0.009974,
+       0.072534
+      ],
+      "hand_l": [
+       0.510915,
+       -0.206364,
+       1.118734
+      ],
+      "hand_r": [
+       -0.510914,
+       -0.206364,
+       1.118734
+      ],
+      "head": [
+       0.0,
+       -0.04425,
+       1.638187
+      ],
+      "lowerarm_l": [
+       0.378475,
+       -0.019002,
+       1.244634
+      ],
+      "lowerarm_r": [
+       -0.378475,
+       -0.019002,
+       1.244634
+      ],
+      "neck_01": [
+       0.0,
+       -0.011614,
+       1.542544
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.028469,
+       1.06402
+      ],
+      "spine_02": [
+       0.0,
+       0.019699,
+       1.128037
+      ],
+      "spine_03": [
+       0.0,
+       0.034789,
+       1.189789
+      ],
+      "thigh_l": [
+       0.115898,
+       0.005644,
+       0.959955
+      ],
+      "thigh_r": [
+       -0.115898,
+       0.005644,
+       0.959955
+      ],
+      "upperarm_l": [
+       0.208082,
+       -0.01581,
+       1.435179
+      ],
+      "upperarm_r": [
+       -0.208082,
+       -0.01581,
+       1.435179
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#3b3f70",
+      "hair": "#15110e",
+      "skin": "#e3b89a"
+     },
+     "pieces": [
+      "hood",
+      "hair_crop",
+      "beard_full",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 967,
+     "tris": 4011,
+     "verts": 2448
+    },
+    "mage_b": {
+     "grip_axis_l": [
+      -0.644697,
+      0.297399,
+      0.704216
+     ],
+     "grip_axis_r": [
+      0.644698,
+      0.297399,
+      0.704216
+     ],
+     "grip_local_l": [
+      0.023539,
+      0.088701,
+      0.006861
+     ],
+     "grip_local_r": [
+      -0.023539,
+      0.088701,
+      0.006861
+     ],
+     "height_m": 1.812164,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.2,
+       -0.140318,
+       0.008161
+      ],
+      "ball_r": [
+       -0.2,
+       -0.140318,
+       0.008161
+      ],
+      "calf_l": [
+       0.153796,
+       -0.028457,
+       0.546126
+      ],
+      "calf_r": [
+       -0.153796,
+       -0.028457,
+       0.546126
+      ],
+      "clavicle_l": [
+       0.023792,
+       -0.026751,
+       1.459708
+      ],
+      "clavicle_r": [
+       -0.023792,
+       -0.026751,
+       1.459708
+      ],
+      "foot_l": [
+       0.196261,
+       -0.007931,
+       0.071941
+      ],
+      "foot_r": [
+       -0.196261,
+       -0.007931,
+       0.071941
+      ],
+      "hand_l": [
+       0.509417,
+       -0.210175,
+       1.115803
+      ],
+      "hand_r": [
+       -0.509417,
+       -0.210175,
+       1.115803
+      ],
+      "head": [
+       -0.0,
+       -0.042287,
+       1.63256
+      ],
+      "lowerarm_l": [
+       0.375872,
+       -0.019692,
+       1.24316
+      ],
+      "lowerarm_r": [
+       -0.375872,
+       -0.019692,
+       1.24316
+      ],
+      "neck_01": [
+       -0.0,
+       -0.011624,
+       1.538439
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.027828,
+       1.063511
+      ],
+      "spine_02": [
+       -0.0,
+       0.019825,
+       1.127194
+      ],
+      "spine_03": [
+       -0.0,
+       0.037463,
+       1.187291
+      ],
+      "thigh_l": [
+       0.116735,
+       0.00572,
+       0.957633
+      ],
+      "thigh_r": [
+       -0.116735,
+       0.00572,
+       0.957633
+      ],
+      "upperarm_l": [
+       0.205586,
+       -0.01495,
+       1.431658
+      ],
+      "upperarm_r": [
+       -0.205586,
+       -0.01495,
+       1.431658
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#4f5662",
+      "faction": "#3b3f70",
+      "hair": "#7a5a3a",
+      "skin": "#8d5a3b"
+     },
+     "pieces": [
+      "hair_long",
+      "beard_full",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 638,
+     "tris": 4180,
+     "verts": 2536
+    }
+   }
+  },
+  "notable": {
+   "bake": {
+    "band_texels": {
+     "cloth": 6830,
+     "faction": 16796,
+     "hair": 1024,
+     "none": 13102,
+     "skin": 27784
+    },
+    "coverage": {
+     "256": 0.538,
+     "512": 0.5055
+    },
+    "files": {
+     "albedo": "notable_albedo.png",
+     "normal": "notable_normal.png",
+     "orm": "notable_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "notable_far",
+    "tris": 150
+   },
+   "glb_bytes": 2134632,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.127705,
+       -0.476671,
+       0.051927
+      ],
+      "ball_r": [
+       -0.124743,
+       0.201158,
+       0.02593
+      ],
+      "calf_l": [
+       0.123279,
+       -0.248242,
+       0.537626
+      ],
+      "calf_r": [
+       -0.166854,
+       -0.049975,
+       0.472059
+      ],
+      "clavicle_l": [
+       0.035011,
+       -0.032236,
+       1.402596
+      ],
+      "clavicle_r": [
+       -0.019666,
+       -0.03991,
+       1.402458
+      ],
+      "foot_l": [
+       0.123397,
+       -0.341457,
+       0.082806
+      ],
+      "foot_r": [
+       -0.120436,
+       0.274742,
+       0.143496
+      ],
+      "hand_l": [
+       0.246711,
+       0.065812,
+       0.880388
+      ],
+      "hand_r": [
+       -0.205569,
+       -0.307111,
+       0.93946
+      ],
+      "head": [
+       0.008477,
+       -0.067346,
+       1.608831
+      ],
+      "lowerarm_l": [
+       0.226682,
+       0.054633,
+       1.129195
+      ],
+      "lowerarm_r": [
+       -0.206376,
+       -0.152354,
+       1.135624
+      ],
+      "neck_01": [
+       0.004849,
+       -0.017473,
+       1.486208
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.002159,
+       0.043801,
+       0.982458
+      ],
+      "spine_02": [
+       0.002141,
+       0.017865,
+       1.050747
+      ],
+      "spine_03": [
+       0.003494,
+       -0.001699,
+       1.148008
+      ],
+      "thigh_l": [
+       0.103798,
+       -0.007982,
+       0.884634
+      ],
+      "thigh_r": [
+       -0.108249,
+       0.01057,
+       0.886087
+      ],
+      "upperarm_l": [
+       0.186801,
+       -0.010722,
+       1.385338
+      ],
+      "upperarm_r": [
+       -0.171427,
+       -0.060997,
+       1.384428
+      ]
+     },
+     "key": 8,
+     "node": "notable_pose_advance",
+     "tris": 599
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.215281,
+       -0.266514,
+       0.012459
+      ],
+      "ball_r": [
+       -0.275543,
+       0.01619,
+       0.017139
+      ],
+      "calf_l": [
+       0.184996,
+       -0.252895,
+       0.531056
+      ],
+      "calf_r": [
+       -0.230891,
+       -0.104931,
+       0.48913
+      ],
+      "clavicle_l": [
+       0.023239,
+       -0.126399,
+       1.376379
+      ],
+      "clavicle_r": [
+       -0.031951,
+       -0.127249,
+       1.375028
+      ],
+      "foot_l": [
+       0.1983,
+       -0.146166,
+       0.079412
+      ],
+      "foot_r": [
+       -0.214715,
+       0.121415,
+       0.084092
+      ],
+      "hand_l": [
+       0.314513,
+       -0.260217,
+       0.906145
+      ],
+      "hand_r": [
+       -0.278666,
+       -0.095494,
+       0.856854
+      ],
+      "head": [
+       -0.005587,
+       -0.19429,
+       1.574696
+      ],
+      "lowerarm_l": [
+       0.258235,
+       -0.124601,
+       1.108313
+      ],
+      "lowerarm_r": [
+       -0.245775,
+       -0.060565,
+       1.102066
+      ],
+      "neck_01": [
+       -0.006473,
+       -0.125667,
+       1.461439
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.006051,
+       0.027945,
+       0.976165
+      ],
+      "spine_02": [
+       0.002755,
+       -0.005545,
+       1.041
+      ],
+      "spine_03": [
+       0.000235,
+       -0.040486,
+       1.133828
+      ],
+      "thigh_l": [
+       0.106457,
+       -0.022368,
+       0.876321
+      ],
+      "thigh_r": [
+       -0.104334,
+       0.007257,
+       0.876321
+      ],
+      "upperarm_l": [
+       0.1768,
+       -0.120197,
+       1.362912
+      ],
+      "upperarm_r": [
+       -0.184788,
+       -0.125767,
+       1.354059
+      ]
+     },
+     "key": 0,
+     "node": "notable_pose_brace",
+     "tris": 600
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.195595,
+       -0.826623,
+       0.241221
+      ],
+      "ball_r": [
+       -0.195595,
+       -0.826623,
+       0.241221
+      ],
+      "calf_l": [
+       0.152341,
+       -0.269775,
+       0.279423
+      ],
+      "calf_r": [
+       -0.152342,
+       -0.269775,
+       0.279423
+      ],
+      "clavicle_l": [
+       0.027604,
+       0.668097,
+       0.260944
+      ],
+      "clavicle_r": [
+       -0.027609,
+       0.668097,
+       0.260944
+      ],
+      "foot_l": [
+       0.191287,
+       -0.716054,
+       0.15749
+      ],
+      "foot_r": [
+       -0.191288,
+       -0.716054,
+       0.15749
+      ],
+      "hand_l": [
+       0.499748,
+       0.25183,
+       0.317318
+      ],
+      "hand_r": [
+       -0.580597,
+       0.373088,
+       0.417978
+      ],
+      "head": [
+       -3e-06,
+       0.86721,
+       0.300617
+      ],
+      "lowerarm_l": [
+       0.353459,
+       0.446304,
+       0.260659
+      ],
+      "lowerarm_r": [
+       -0.391801,
+       0.492245,
+       0.305779
+      ],
+      "neck_01": [
+       -2e-06,
+       0.750666,
+       0.237732
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.247091,
+       0.193534
+      ],
+      "spine_02": [
+       -2e-06,
+       0.314609,
+       0.221416
+      ],
+      "spine_03": [
+       -2e-06,
+       0.412103,
+       0.239834
+      ],
+      "thigh_l": [
+       0.10643,
+       0.147247,
+       0.229384
+      ],
+      "thigh_r": [
+       -0.106433,
+       0.147247,
+       0.229384
+      ],
+      "upperarm_l": [
+       0.180867,
+       0.650467,
+       0.261668
+      ],
+      "upperarm_r": [
+       -0.180872,
+       0.650467,
+       0.261668
+      ]
+     },
+     "key": -1,
+     "node": "notable_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.095104,
+       -0.469945,
+       0.017747
+      ],
+      "ball_r": [
+       -0.088195,
+       0.170867,
+       0.403751
+      ],
+      "calf_l": [
+       0.106582,
+       -0.259175,
+       0.532231
+      ],
+      "calf_r": [
+       -0.217804,
+       -0.213524,
+       0.536478
+      ],
+      "clavicle_l": [
+       0.015784,
+       -0.130241,
+       1.370683
+      ],
+      "clavicle_r": [
+       -0.038023,
+       -0.14101,
+       1.364574
+      ],
+      "foot_l": [
+       0.090796,
+       -0.344106,
+       0.076065
+      ],
+      "foot_r": [
+       -0.083887,
+       0.230949,
+       0.528757
+      ],
+      "hand_l": [
+       0.474674,
+       -0.062293,
+       1.030344
+      ],
+      "hand_r": [
+       -0.369908,
+       -0.578527,
+       1.237678
+      ],
+      "head": [
+       -0.023502,
+       -0.203382,
+       1.567569
+      ],
+      "lowerarm_l": [
+       0.320736,
+       0.038911,
+       1.199139
+      ],
+      "lowerarm_r": [
+       -0.293153,
+       -0.350876,
+       1.169019
+      ],
+      "neck_01": [
+       -0.02047,
+       -0.137259,
+       1.452871
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.007133,
+       0.032227,
+       0.973956
+      ],
+      "spine_02": [
+       0.002066,
+       -0.004622,
+       1.036826
+      ],
+      "spine_03": [
+       -0.002434,
+       -0.043174,
+       1.128138
+      ],
+      "thigh_l": [
+       0.11145,
+       -0.013452,
+       0.87591
+      ],
+      "thigh_r": [
+       -0.098644,
+       0.019824,
+       0.867942
+      ],
+      "upperarm_l": [
+       0.166218,
+       -0.096027,
+       1.370565
+      ],
+      "upperarm_r": [
+       -0.18631,
+       -0.166579,
+       1.330545
+      ]
+     },
+     "key": 8,
+     "node": "notable_pose_flee",
+     "tris": 599
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.194833,
+       -0.127302,
+       0.013854
+      ],
+      "ball_r": [
+       -0.194833,
+       -0.127302,
+       0.013854
+      ],
+      "calf_l": [
+       0.16478,
+       -0.09042,
+       0.536584
+      ],
+      "calf_r": [
+       -0.16478,
+       -0.09042,
+       0.536584
+      ],
+      "clavicle_l": [
+       0.027606,
+       -0.012357,
+       1.463915
+      ],
+      "clavicle_r": [
+       -0.027606,
+       -0.012357,
+       1.463915
+      ],
+      "foot_l": [
+       0.190525,
+       -0.005838,
+       0.080807
+      ],
+      "foot_r": [
+       -0.190525,
+       -0.005838,
+       0.080807
+      ],
+      "hand_l": [
+       0.249343,
+       -0.097396,
+       0.942253
+      ],
+      "hand_r": [
+       -0.249344,
+       -0.097396,
+       0.942254
+      ],
+      "head": [
+       -0.0,
+       -0.035197,
+       1.670645
+      ],
+      "lowerarm_l": [
+       0.228802,
+       -0.040704,
+       1.18473
+      ],
+      "lowerarm_r": [
+       -0.228803,
+       -0.040704,
+       1.18473
+      ],
+      "neck_01": [
+       -0.0,
+       0.010856,
+       1.546484
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.046862,
+       1.040544
+      ],
+      "spine_02": [
+       -0.0,
+       0.023758,
+       1.109842
+      ],
+      "spine_03": [
+       -0.0,
+       0.008754,
+       1.20792
+      ],
+      "thigh_l": [
+       0.106431,
+       0.000772,
+       0.944994
+      ],
+      "thigh_r": [
+       -0.106431,
+       0.000772,
+       0.944994
+      ],
+      "upperarm_l": [
+       0.18087,
+       -0.013081,
+       1.446284
+      ],
+      "upperarm_r": [
+       -0.18087,
+       -0.013081,
+       1.446284
+      ]
+     },
+     "key": 0,
+     "node": "notable_pose_hold",
+     "tris": 599
+    }
+   },
+   "role": "notable",
+   "shared": {
+    "budget": 3681,
+    "culled_cloth": 1097,
+    "culled_skin": 9854,
+    "outfit": [
+     "trousers",
+     "tunic",
+     "belt",
+     "boots"
+    ],
+    "src_tris": 24091,
+    "tris": 3678
+   },
+   "tris_max": 5000,
+   "variants": {
+    "corvane": {
+     "grip_axis_l": [
+      -0.649062,
+      0.296084,
+      0.700751
+     ],
+     "grip_axis_r": [
+      0.649063,
+      0.296084,
+      0.700752
+     ],
+     "grip_local_l": [
+      0.023334,
+      0.08894,
+      0.006857
+     ],
+     "grip_local_r": [
+      -0.023334,
+      0.08894,
+      0.006857
+     ],
+     "height_m": 1.818609,
+     "index": 7,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.196886,
+       -0.139996,
+       0.008351
+      ],
+      "ball_r": [
+       -0.196886,
+       -0.139996,
+       0.008351
+      ],
+      "calf_l": [
+       0.152388,
+       -0.027853,
+       0.536287
+      ],
+      "calf_r": [
+       -0.152388,
+       -0.027853,
+       0.536287
+      ],
+      "clavicle_l": [
+       0.02374,
+       -0.025343,
+       1.459297
+      ],
+      "clavicle_r": [
+       -0.02374,
+       -0.025343,
+       1.459297
+      ],
+      "foot_l": [
+       0.193814,
+       -0.008282,
+       0.072002
+      ],
+      "foot_r": [
+       -0.193814,
+       -0.008282,
+       0.072002
+      ],
+      "hand_l": [
+       0.507698,
+       -0.204164,
+       1.117511
+      ],
+      "hand_r": [
+       -0.507698,
+       -0.204164,
+       1.117511
+      ],
+      "head": [
+       0.0,
+       -0.043085,
+       1.63254
+      ],
+      "lowerarm_l": [
+       0.376706,
+       -0.018933,
+       1.241841
+      ],
+      "lowerarm_r": [
+       -0.376706,
+       -0.018933,
+       1.241841
+      ],
+      "neck_01": [
+       0.0,
+       -0.010975,
+       1.537934
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.027808,
+       1.061089
+      ],
+      "spine_02": [
+       0.0,
+       0.019935,
+       1.123083
+      ],
+      "spine_03": [
+       0.0,
+       0.037276,
+       1.181759
+      ],
+      "thigh_l": [
+       0.115787,
+       0.00576,
+       0.956756
+      ],
+      "thigh_r": [
+       -0.115787,
+       0.00576,
+       0.956756
+      ],
+      "upperarm_l": [
+       0.205693,
+       -0.014612,
+       1.430939
+      ],
+      "upperarm_r": [
+       -0.205693,
+       -0.014612,
+       1.430939
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#6b6152",
+      "faction": "#2f4f6e",
+      "hair": "#15110e",
+      "skin": "#8d5a3b"
+     },
+     "pieces": [
+      "iron_helm_guard",
+      "hair_crop",
+      "beard_short",
+      "tabard",
+      "iron_pauldrons",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 905,
+     "tris": 3881,
+     "verts": 2395
+    },
+    "deserter": {
+     "grip_axis_l": [
+      -0.642745,
+      0.29686,
+      0.706224
+     ],
+     "grip_axis_r": [
+      0.642746,
+      0.29686,
+      0.706224
+     ],
+     "grip_local_l": [
+      0.024445,
+      0.09169,
+      0.007197
+     ],
+     "grip_local_r": [
+      -0.024445,
+      0.09169,
+      0.007197
+     ],
+     "height_m": 1.803218,
+     "index": 6,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.20866,
+       -0.145429,
+       0.008168
+      ],
+      "ball_r": [
+       -0.20866,
+       -0.145429,
+       0.008169
+      ],
+      "calf_l": [
+       0.152778,
+       -0.029105,
+       0.543239
+      ],
+      "calf_r": [
+       -0.152778,
+       -0.029105,
+       0.543239
+      ],
+      "clavicle_l": [
+       0.023781,
+       -0.026382,
+       1.464971
+      ],
+      "clavicle_r": [
+       -0.023781,
+       -0.026382,
+       1.464971
+      ],
+      "foot_l": [
+       0.204254,
+       -0.013077,
+       0.073335
+      ],
+      "foot_r": [
+       -0.204254,
+       -0.013077,
+       0.073335
+      ],
+      "hand_l": [
+       0.517466,
+       -0.216968,
+       1.110066
+      ],
+      "hand_r": [
+       -0.517466,
+       -0.216968,
+       1.110066
+      ],
+      "head": [
+       0.0,
+       -0.044919,
+       1.640799
+      ],
+      "lowerarm_l": [
+       0.379114,
+       -0.018497,
+       1.242829
+      ],
+      "lowerarm_r": [
+       -0.379114,
+       -0.018497,
+       1.242829
+      ],
+      "neck_01": [
+       0.0,
+       -0.01267,
+       1.542831
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.027734,
+       1.062504
+      ],
+      "spine_02": [
+       -0.0,
+       0.018788,
+       1.126756
+      ],
+      "spine_03": [
+       -0.0,
+       0.031116,
+       1.187792
+      ],
+      "thigh_l": [
+       0.114182,
+       0.005679,
+       0.963816
+      ],
+      "thigh_r": [
+       -0.114182,
+       0.005679,
+       0.963816
+      ],
+      "upperarm_l": [
+       0.209932,
+       -0.018217,
+       1.43558
+      ],
+      "upperarm_r": [
+       -0.209932,
+       -0.018217,
+       1.43558
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#2f4f6e",
+      "hair": "#15110e",
+      "skin": "#8d5a3b"
+     },
+     "pieces": [
+      "hair_crop",
+      "beard_full",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 581,
+     "tris": 3695,
+     "verts": 2168
+    },
+    "edda": {
+     "grip_axis_l": [
+      -0.610703,
+      0.338612,
+      0.71581
+     ],
+     "grip_axis_r": [
+      0.610703,
+      0.338612,
+      0.71581
+     ],
+     "grip_local_l": [
+      0.027237,
+      0.08225,
+      0.005437
+     ],
+     "grip_local_r": [
+      -0.027237,
+      0.08225,
+      0.005436
+     ],
+     "height_m": 1.883663,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.195595,
+       -0.129665,
+       0.01192
+      ],
+      "ball_r": [
+       -0.195595,
+       -0.129665,
+       0.01192
+      ],
+      "calf_l": [
+       0.152341,
+       -0.034683,
+       0.540751
+      ],
+      "calf_r": [
+       -0.152341,
+       -0.034683,
+       0.540751
+      ],
+      "clavicle_l": [
+       0.027606,
+       -0.012357,
+       1.478186
+      ],
+      "clavicle_r": [
+       -0.027606,
+       -0.012357,
+       1.478186
+      ],
+      "foot_l": [
+       0.191287,
+       -0.008201,
+       0.078873
+      ],
+      "foot_r": [
+       -0.191287,
+       -0.008201,
+       0.078873
+      ],
+      "hand_l": [
+       0.492838,
+       -0.182695,
+       1.126282
+      ],
+      "hand_r": [
+       -0.492838,
+       -0.182695,
+       1.126282
+      ],
+      "head": [
+       0.0,
+       -0.035197,
+       1.684917
+      ],
+      "lowerarm_l": [
+       0.363832,
+       -0.020424,
+       1.265768
+      ],
+      "lowerarm_r": [
+       -0.363832,
+       -0.020424,
+       1.265768
+      ],
+      "neck_01": [
+       0.0,
+       0.010856,
+       1.560755
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.046862,
+       1.054816
+      ],
+      "spine_02": [
+       0.0,
+       0.023758,
+       1.124114
+      ],
+      "spine_03": [
+       0.0,
+       0.008754,
+       1.222192
+      ],
+      "thigh_l": [
+       0.106431,
+       0.000772,
+       0.959266
+      ],
+      "thigh_r": [
+       -0.106431,
+       0.000772,
+       0.959266
+      ],
+      "upperarm_l": [
+       0.18087,
+       -0.013081,
+       1.460556
+      ],
+      "upperarm_r": [
+       -0.18087,
+       -0.013081,
+       1.460556
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#4f5662",
+      "faction": "#2f4f6e",
+      "hair": "#15110e",
+      "skin": "#b98361"
+     },
+     "pieces": [
+      "hair_long",
+      "tabard",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 312,
+     "tris": 4185,
+     "verts": 2422
+    },
+    "ferrywoman": {
+     "grip_axis_l": [
+      -0.608359,
+      0.34393,
+      0.71527
+     ],
+     "grip_axis_r": [
+      0.60836,
+      0.34393,
+      0.71527
+     ],
+     "grip_local_l": [
+      0.027629,
+      0.081418,
+      0.005427
+     ],
+     "grip_local_r": [
+      -0.027629,
+      0.081418,
+      0.005426
+     ],
+     "height_m": 1.883668,
+     "index": 3,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.193527,
+       -0.130904,
+       0.013085
+      ],
+      "ball_r": [
+       -0.193527,
+       -0.130904,
+       0.013085
+      ],
+      "calf_l": [
+       0.152292,
+       -0.035411,
+       0.542304
+      ],
+      "calf_r": [
+       -0.152292,
+       -0.035411,
+       0.542304
+      ],
+      "clavicle_l": [
+       0.02745,
+       -0.008913,
+       1.478423
+      ],
+      "clavicle_r": [
+       -0.02745,
+       -0.008913,
+       1.478423
+      ],
+      "foot_l": [
+       0.188119,
+       -0.009634,
+       0.079166
+      ],
+      "foot_r": [
+       -0.188119,
+       -0.009634,
+       0.079166
+      ],
+      "hand_l": [
+       0.491333,
+       -0.177548,
+       1.124514
+      ],
+      "hand_r": [
+       -0.491333,
+       -0.177548,
+       1.124514
+      ],
+      "head": [
+       -0.0,
+       -0.034072,
+       1.685167
+      ],
+      "lowerarm_l": [
+       0.362983,
+       -0.017181,
+       1.264651
+      ],
+      "lowerarm_r": [
+       -0.362983,
+       -0.017181,
+       1.264651
+      ],
+      "neck_01": [
+       -0.0,
+       0.014054,
+       1.560356
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.047384,
+       1.055457
+      ],
+      "spine_02": [
+       -0.0,
+       0.024088,
+       1.124629
+      ],
+      "spine_03": [
+       -0.0,
+       0.008982,
+       1.222339
+      ],
+      "thigh_l": [
+       0.106011,
+       0.00059,
+       0.959889
+      ],
+      "thigh_r": [
+       -0.106011,
+       0.00059,
+       0.959889
+      ],
+      "upperarm_l": [
+       0.180204,
+       -0.010591,
+       1.460483
+      ],
+      "upperarm_r": [
+       -0.180204,
+       -0.010591,
+       1.460483
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#4f5662",
+      "faction": "#2f4f6e",
+      "hair": "#15110e",
+      "skin": "#b98361"
+     },
+     "pieces": [
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 295,
+     "tris": 4302,
+     "verts": 2471
+    },
+    "herald": {
+     "grip_axis_l": [
+      -0.604632,
+      0.346101,
+      0.717379
+     ],
+     "grip_axis_r": [
+      0.604637,
+      0.3461,
+      0.717377
+     ],
+     "grip_local_l": [
+      0.027934,
+      0.081561,
+      0.005279
+     ],
+     "grip_local_r": [
+      -0.027934,
+      0.081561,
+      0.005279
+     ],
+     "height_m": 1.887629,
+     "index": 4,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.193822,
+       -0.132197,
+       0.012304
+      ],
+      "ball_r": [
+       -0.193822,
+       -0.132197,
+       0.012304
+      ],
+      "calf_l": [
+       0.153393,
+       -0.035929,
+       0.541056
+      ],
+      "calf_r": [
+       -0.153393,
+       -0.035929,
+       0.541056
+      ],
+      "clavicle_l": [
+       0.027511,
+       -0.00837,
+       1.482175
+      ],
+      "clavicle_r": [
+       -0.027511,
+       -0.00837,
+       1.482175
+      ],
+      "foot_l": [
+       0.187451,
+       -0.010353,
+       0.077819
+      ],
+      "foot_r": [
+       -0.187451,
+       -0.010353,
+       0.077819
+      ],
+      "hand_l": [
+       0.492649,
+       -0.174405,
+       1.125623
+      ],
+      "hand_r": [
+       -0.492649,
+       -0.174405,
+       1.125623
+      ],
+      "head": [
+       0.0,
+       -0.031156,
+       1.691097
+      ],
+      "lowerarm_l": [
+       0.363974,
+       -0.013996,
+       1.266403
+      ],
+      "lowerarm_r": [
+       -0.363974,
+       -0.013996,
+       1.266403
+      ],
+      "neck_01": [
+       0.0,
+       0.016474,
+       1.563991
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.047239,
+       1.054799
+      ],
+      "spine_02": [
+       0.0,
+       0.023195,
+       1.124212
+      ],
+      "spine_03": [
+       0.0,
+       0.00807,
+       1.222297
+      ],
+      "thigh_l": [
+       0.110537,
+       8.2e-05,
+       0.959721
+      ],
+      "thigh_r": [
+       -0.110537,
+       8.2e-05,
+       0.959721
+      ],
+      "upperarm_l": [
+       0.180451,
+       -0.008432,
+       1.464065
+      ],
+      "upperarm_r": [
+       -0.180451,
+       -0.008432,
+       1.464065
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#8a7c63",
+      "faction": "#2f4f6e",
+      "hair": "#2b1f17",
+      "skin": "#8d5a3b"
+     },
+     "pieces": [
+      "hair_long",
+      "tabard",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 319,
+     "tris": 4176,
+     "verts": 2425
+    },
+    "reeve_tamsin": {
+     "grip_axis_l": [
+      -0.616682,
+      0.330805,
+      0.714333
+     ],
+     "grip_axis_r": [
+      0.616682,
+      0.330805,
+      0.714333
+     ],
+     "grip_local_l": [
+      0.026563,
+      0.08313,
+      0.005591
+     ],
+     "grip_local_r": [
+      -0.026563,
+      0.08313,
+      0.005591
+     ],
+     "height_m": 1.885844,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.197672,
+       -0.127325,
+       0.011418
+      ],
+      "ball_r": [
+       -0.197672,
+       -0.127325,
+       0.011418
+      ],
+      "calf_l": [
+       0.151489,
+       -0.03347,
+       0.540659
+      ],
+      "calf_r": [
+       -0.151489,
+       -0.03347,
+       0.540659
+      ],
+      "clavicle_l": [
+       0.027605,
+       -0.016638,
+       1.475891
+      ],
+      "clavicle_r": [
+       -0.027605,
+       -0.016638,
+       1.475891
+      ],
+      "foot_l": [
+       0.195425,
+       -0.006093,
+       0.079876
+      ],
+      "foot_r": [
+       -0.195425,
+       -0.006093,
+       0.079876
+      ],
+      "hand_l": [
+       0.493921,
+       -0.191483,
+       1.128093
+      ],
+      "hand_r": [
+       -0.493921,
+       -0.191483,
+       1.128093
+      ],
+      "head": [
+       -0.0,
+       -0.039301,
+       1.680883
+      ],
+      "lowerarm_l": [
+       0.364151,
+       -0.026979,
+       1.266145
+      ],
+      "lowerarm_r": [
+       -0.364151,
+       -0.026979,
+       1.266145
+      ],
+      "neck_01": [
+       -0.0,
+       0.005099,
+       1.559362
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.047042,
+       1.054725
+      ],
+      "spine_02": [
+       -0.0,
+       0.024168,
+       1.123948
+      ],
+      "spine_03": [
+       -0.0,
+       0.009278,
+       1.222675
+      ],
+      "thigh_l": [
+       0.109708,
+       0.001359,
+       0.958419
+      ],
+      "thigh_r": [
+       -0.109708,
+       0.001359,
+       0.958419
+      ],
+      "upperarm_l": [
+       0.181006,
+       -0.017871,
+       1.458735
+      ],
+      "upperarm_r": [
+       -0.181006,
+       -0.017871,
+       1.458735
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#2f4f6e",
+      "hair": "#15110e",
+      "skin": "#8d5a3b"
+     },
+     "pieces": [
+      "hood",
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 594,
+     "tris": 4383,
+     "verts": 2537
+    },
+    "sedge": {
+     "grip_axis_l": [
+      -0.630732,
+      0.312187,
+      0.710434
+     ],
+     "grip_axis_r": [
+      0.630733,
+      0.312187,
+      0.710434
+     ],
+     "grip_local_l": [
+      0.024771,
+      0.084529,
+      0.006203
+     ],
+     "grip_local_r": [
+      -0.024771,
+      0.084529,
+      0.006202
+     ],
+     "height_m": 1.87656,
+     "index": 2,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.202677,
+       -0.120791,
+       0.010669
+      ],
+      "ball_r": [
+       -0.202677,
+       -0.120791,
+       0.010669
+      ],
+      "calf_l": [
+       0.148784,
+       -0.030223,
+       0.540914
+      ],
+      "calf_r": [
+       -0.148784,
+       -0.030223,
+       0.540914
+      ],
+      "clavicle_l": [
+       0.0274,
+       -0.02735,
+       1.46465
+      ],
+      "clavicle_r": [
+       -0.0274,
+       -0.02735,
+       1.46465
+      ],
+      "foot_l": [
+       0.206062,
+       -0.000525,
+       0.083085
+      ],
+      "foot_r": [
+       -0.206062,
+       -0.000525,
+       0.083085
+      ],
+      "hand_l": [
+       0.492471,
+       -0.213164,
+       1.130767
+      ],
+      "hand_r": [
+       -0.492472,
+       -0.213164,
+       1.130767
+      ],
+      "head": [
+       -0.0,
+       -0.049467,
+       1.66211
+      ],
+      "lowerarm_l": [
+       0.361907,
+       -0.044286,
+       1.263989
+      ],
+      "lowerarm_r": [
+       -0.361907,
+       -0.044286,
+       1.263989
+      ],
+      "neck_01": [
+       -0.0,
+       -0.01016,
+       1.549842
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.047445,
+       1.054593
+      ],
+      "spine_02": [
+       -0.0,
+       0.025572,
+       1.123516
+      ],
+      "spine_03": [
+       -0.0,
+       0.010985,
+       1.223606
+      ],
+      "thigh_l": [
+       0.114974,
+       0.002988,
+       0.956301
+      ],
+      "thigh_r": [
+       -0.114974,
+       0.002988,
+       0.956301
+      ],
+      "upperarm_l": [
+       0.181484,
+       -0.030432,
+       1.449957
+      ],
+      "upperarm_r": [
+       -0.181484,
+       -0.030432,
+       1.449957
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#6b6152",
+      "faction": "#2f4f6e",
+      "hair": "#a7a39c",
+      "skin": "#d6a77f"
+     },
+     "pieces": [
+      "hood",
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 572,
+     "tris": 4401,
+     "verts": 2553
+    },
+    "toll_captain": {
+     "grip_axis_l": [
+      -0.64801,
+      0.294138,
+      0.702542
+     ],
+     "grip_axis_r": [
+      0.64801,
+      0.294138,
+      0.702543
+     ],
+     "grip_local_l": [
+      0.023762,
+      0.090459,
+      0.006978
+     ],
+     "grip_local_r": [
+      -0.023762,
+      0.090459,
+      0.006977
+     ],
+     "height_m": 1.801917,
+     "index": 5,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.20089,
+       -0.143217,
+       0.00841
+      ],
+      "ball_r": [
+       -0.20089,
+       -0.143217,
+       0.00841
+      ],
+      "calf_l": [
+       0.152884,
+       -0.02871,
+       0.536138
+      ],
+      "calf_r": [
+       -0.152884,
+       -0.02871,
+       0.536138
+      ],
+      "clavicle_l": [
+       0.023757,
+       -0.025807,
+       1.463171
+      ],
+      "clavicle_r": [
+       -0.023757,
+       -0.025807,
+       1.463171
+      ],
+      "foot_l": [
+       0.197607,
+       -0.011403,
+       0.072836
+      ],
+      "foot_r": [
+       -0.197607,
+       -0.011403,
+       0.072836
+      ],
+      "hand_l": [
+       0.512115,
+       -0.208288,
+       1.115707
+      ],
+      "hand_r": [
+       -0.512115,
+       -0.208288,
+       1.115707
+      ],
+      "head": [
+       0.0,
+       -0.044489,
+       1.637639
+      ],
+      "lowerarm_l": [
+       0.378445,
+       -0.018836,
+       1.242933
+      ],
+      "lowerarm_r": [
+       -0.378445,
+       -0.018836,
+       1.242933
+      ],
+      "neck_01": [
+       0.0,
+       -0.012063,
+       1.541408
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.027795,
+       1.062639
+      ],
+      "spine_02": [
+       0.0,
+       0.019278,
+       1.126155
+      ],
+      "spine_03": [
+       0.0,
+       0.033715,
+       1.186417
+      ],
+      "thigh_l": [
+       0.115036,
+       0.005713,
+       0.961078
+      ],
+      "thigh_r": [
+       -0.115036,
+       0.005713,
+       0.961078
+      ],
+      "upperarm_l": [
+       0.208069,
+       -0.016779,
+       1.43426
+      ],
+      "upperarm_r": [
+       -0.208069,
+       -0.016779,
+       1.43426
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#8a7c63",
+      "faction": "#2f4f6e",
+      "hair": "#15110e",
+      "skin": "#e3b89a"
+     },
+     "pieces": [
+      "leather_cap",
+      "hair_crop",
+      "beard_short",
+      "iron_pauldrons",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 725,
+     "tris": 3741,
+     "verts": 2232
+    }
+   }
+  },
+  "rider": {
+   "bake": {
+    "band_texels": {
+     "cloth": 7876,
+     "faction": 4617,
+     "hair": 1035,
+     "none": 23905,
+     "skin": 28103
+    },
+    "coverage": {
+     "256": 0.4969,
+     "512": 0.4607
+    },
+    "files": {
+     "albedo": "rider_albedo.png",
+     "normal": "rider_normal.png",
+     "orm": "rider_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "rider_far",
+    "tris": 149
+   },
+   "glb_bytes": 707664,
+   "poses": {
+    "advance": {
+     "clip": "seated",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.258812,
+       -0.108142,
+       -0.664702
+      ],
+      "ball_r": [
+       -0.258815,
+       -0.108143,
+       -0.664702
+      ],
+      "calf_l": [
+       0.330472,
+       -0.207131,
+       -0.229846
+      ],
+      "calf_r": [
+       -0.330475,
+       -0.207132,
+       -0.229847
+      ],
+      "clavicle_l": [
+       0.023768,
+       -0.033171,
+       0.586642
+      ],
+      "clavicle_r": [
+       -0.023772,
+       -0.033171,
+       0.586642
+      ],
+      "foot_l": [
+       0.255281,
+       0.031312,
+       -0.618059
+      ],
+      "foot_r": [
+       -0.255284,
+       0.031311,
+       -0.618059
+      ],
+      "hand_l": [
+       0.305062,
+       -0.371911,
+       0.343229
+      ],
+      "hand_r": [
+       -0.305066,
+       -0.371911,
+       0.343229
+      ],
+      "head": [
+       -2e-06,
+       -0.060841,
+       0.762538
+      ],
+      "lowerarm_l": [
+       0.257894,
+       -0.105028,
+       0.314745
+      ],
+      "lowerarm_r": [
+       -0.257898,
+       -0.105027,
+       0.314746
+      ],
+      "neck_01": [
+       -2e-06,
+       -0.023514,
+       0.664691
+      ],
+      "pelvis": [
+       -2e-06,
+       -0.011012,
+       0.097874
+      ],
+      "spine_01": [
+       -2e-06,
+       0.031196,
+       0.182951
+      ],
+      "spine_02": [
+       -2e-06,
+       0.022972,
+       0.248116
+      ],
+      "spine_03": [
+       -2e-06,
+       0.030853,
+       0.310274
+      ],
+      "thigh_l": [
+       0.113515,
+       -0.0009,
+       0.089115
+      ],
+      "thigh_r": [
+       -0.113519,
+       -0.0009,
+       0.089115
+      ],
+      "upperarm_l": [
+       0.212017,
+       -0.026219,
+       0.556806
+      ],
+      "upperarm_r": [
+       -0.21202,
+       -0.026219,
+       0.556806
+      ]
+     },
+     "key": 0,
+     "node": "rider_pose_advance",
+     "tris": 600
+    },
+    "brace": {
+     "clip": "seated",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.258812,
+       -0.108142,
+       -0.664702
+      ],
+      "ball_r": [
+       -0.258815,
+       -0.108143,
+       -0.664702
+      ],
+      "calf_l": [
+       0.330472,
+       -0.207131,
+       -0.229846
+      ],
+      "calf_r": [
+       -0.330475,
+       -0.207132,
+       -0.229847
+      ],
+      "clavicle_l": [
+       0.023768,
+       -0.033171,
+       0.586642
+      ],
+      "clavicle_r": [
+       -0.023772,
+       -0.033171,
+       0.586642
+      ],
+      "foot_l": [
+       0.255281,
+       0.031312,
+       -0.618059
+      ],
+      "foot_r": [
+       -0.255284,
+       0.031311,
+       -0.618059
+      ],
+      "hand_l": [
+       0.305062,
+       -0.371911,
+       0.343229
+      ],
+      "hand_r": [
+       -0.305066,
+       -0.371911,
+       0.343229
+      ],
+      "head": [
+       -2e-06,
+       -0.060841,
+       0.762538
+      ],
+      "lowerarm_l": [
+       0.257894,
+       -0.105028,
+       0.314745
+      ],
+      "lowerarm_r": [
+       -0.257898,
+       -0.105027,
+       0.314746
+      ],
+      "neck_01": [
+       -2e-06,
+       -0.023514,
+       0.664691
+      ],
+      "pelvis": [
+       -2e-06,
+       -0.011012,
+       0.097874
+      ],
+      "spine_01": [
+       -2e-06,
+       0.031196,
+       0.182951
+      ],
+      "spine_02": [
+       -2e-06,
+       0.022972,
+       0.248116
+      ],
+      "spine_03": [
+       -2e-06,
+       0.030853,
+       0.310274
+      ],
+      "thigh_l": [
+       0.113515,
+       -0.0009,
+       0.089115
+      ],
+      "thigh_r": [
+       -0.113519,
+       -0.0009,
+       0.089115
+      ],
+      "upperarm_l": [
+       0.212017,
+       -0.026219,
+       0.556806
+      ],
+      "upperarm_r": [
+       -0.21202,
+       -0.026219,
+       0.556806
+      ]
+     },
+     "key": 0,
+     "node": "rider_pose_brace",
+     "tris": 600
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.206536,
+       -0.836569,
+       0.260805
+      ],
+      "ball_r": [
+       -0.206536,
+       -0.836569,
+       0.260805
+      ],
+      "calf_l": [
+       0.153102,
+       -0.277095,
+       0.275855
+      ],
+      "calf_r": [
+       -0.153104,
+       -0.277094,
+       0.275855
+      ],
+      "clavicle_l": [
+       0.023768,
+       0.65884,
+       0.273748
+      ],
+      "clavicle_r": [
+       -0.023772,
+       0.65884,
+       0.273748
+      ],
+      "foot_l": [
+       0.203004,
+       -0.723114,
+       0.167258
+      ],
+      "foot_r": [
+       -0.203005,
+       -0.723114,
+       0.167258
+      ],
+      "hand_l": [
+       0.53939,
+       0.227992,
+       0.341715
+      ],
+      "hand_r": [
+       -0.618859,
+       0.359089,
+       0.441715
+      ],
+      "head": [
+       -2e-06,
+       0.829913,
+       0.308723
+      ],
+      "lowerarm_l": [
+       0.371894,
+       0.425708,
+       0.257354
+      ],
+      "lowerarm_r": [
+       -0.410521,
+       0.466663,
+       0.30284
+      ],
+      "neck_01": [
+       -2e-06,
+       0.736504,
+       0.261374
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.254048,
+       0.213417
+      ],
+      "spine_02": [
+       -2e-06,
+       0.318248,
+       0.22729
+      ],
+      "spine_03": [
+       -2e-06,
+       0.380406,
+       0.219408
+      ],
+      "thigh_l": [
+       0.113515,
+       0.155589,
+       0.225302
+      ],
+      "thigh_r": [
+       -0.113518,
+       0.155589,
+       0.225302
+      ],
+      "upperarm_l": [
+       0.212017,
+       0.628779,
+       0.267841
+      ],
+      "upperarm_r": [
+       -0.212021,
+       0.628779,
+       0.267841
+      ]
+     },
+     "key": -1,
+     "node": "rider_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "seated",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.258812,
+       -0.108142,
+       -0.664702
+      ],
+      "ball_r": [
+       -0.258815,
+       -0.108143,
+       -0.664702
+      ],
+      "calf_l": [
+       0.330472,
+       -0.207131,
+       -0.229846
+      ],
+      "calf_r": [
+       -0.330475,
+       -0.207132,
+       -0.229847
+      ],
+      "clavicle_l": [
+       0.023768,
+       -0.033171,
+       0.586642
+      ],
+      "clavicle_r": [
+       -0.023772,
+       -0.033171,
+       0.586642
+      ],
+      "foot_l": [
+       0.255281,
+       0.031312,
+       -0.618059
+      ],
+      "foot_r": [
+       -0.255284,
+       0.031311,
+       -0.618059
+      ],
+      "hand_l": [
+       0.305062,
+       -0.371911,
+       0.343229
+      ],
+      "hand_r": [
+       -0.305066,
+       -0.371911,
+       0.343229
+      ],
+      "head": [
+       -2e-06,
+       -0.060841,
+       0.762538
+      ],
+      "lowerarm_l": [
+       0.257894,
+       -0.105028,
+       0.314745
+      ],
+      "lowerarm_r": [
+       -0.257898,
+       -0.105027,
+       0.314746
+      ],
+      "neck_01": [
+       -2e-06,
+       -0.023514,
+       0.664691
+      ],
+      "pelvis": [
+       -2e-06,
+       -0.011012,
+       0.097874
+      ],
+      "spine_01": [
+       -2e-06,
+       0.031196,
+       0.182951
+      ],
+      "spine_02": [
+       -2e-06,
+       0.022972,
+       0.248116
+      ],
+      "spine_03": [
+       -2e-06,
+       0.030853,
+       0.310274
+      ],
+      "thigh_l": [
+       0.113515,
+       -0.0009,
+       0.089115
+      ],
+      "thigh_r": [
+       -0.113519,
+       -0.0009,
+       0.089115
+      ],
+      "upperarm_l": [
+       0.212017,
+       -0.026219,
+       0.556806
+      ],
+      "upperarm_r": [
+       -0.21202,
+       -0.026219,
+       0.556806
+      ]
+     },
+     "key": 0,
+     "node": "rider_pose_flee",
+     "tris": 600
+    },
+    "hold": {
+     "clip": "seated",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.258812,
+       -0.108142,
+       -0.664702
+      ],
+      "ball_r": [
+       -0.258815,
+       -0.108143,
+       -0.664702
+      ],
+      "calf_l": [
+       0.330472,
+       -0.207131,
+       -0.229846
+      ],
+      "calf_r": [
+       -0.330475,
+       -0.207132,
+       -0.229847
+      ],
+      "clavicle_l": [
+       0.023768,
+       -0.033171,
+       0.586642
+      ],
+      "clavicle_r": [
+       -0.023772,
+       -0.033171,
+       0.586642
+      ],
+      "foot_l": [
+       0.255281,
+       0.031312,
+       -0.618059
+      ],
+      "foot_r": [
+       -0.255284,
+       0.031311,
+       -0.618059
+      ],
+      "hand_l": [
+       0.305062,
+       -0.371911,
+       0.343229
+      ],
+      "hand_r": [
+       -0.305066,
+       -0.371911,
+       0.343229
+      ],
+      "head": [
+       -2e-06,
+       -0.060841,
+       0.762538
+      ],
+      "lowerarm_l": [
+       0.257894,
+       -0.105028,
+       0.314745
+      ],
+      "lowerarm_r": [
+       -0.257898,
+       -0.105027,
+       0.314746
+      ],
+      "neck_01": [
+       -2e-06,
+       -0.023514,
+       0.664691
+      ],
+      "pelvis": [
+       -2e-06,
+       -0.011012,
+       0.097874
+      ],
+      "spine_01": [
+       -2e-06,
+       0.031196,
+       0.182951
+      ],
+      "spine_02": [
+       -2e-06,
+       0.022972,
+       0.248116
+      ],
+      "spine_03": [
+       -2e-06,
+       0.030853,
+       0.310274
+      ],
+      "thigh_l": [
+       0.113515,
+       -0.0009,
+       0.089115
+      ],
+      "thigh_r": [
+       -0.113519,
+       -0.0009,
+       0.089115
+      ],
+      "upperarm_l": [
+       0.212017,
+       -0.026219,
+       0.556806
+      ],
+      "upperarm_r": [
+       -0.21202,
+       -0.026219,
+       0.556806
+      ]
+     },
+     "key": 0,
+     "node": "rider_pose_hold",
+     "tris": 600
+    }
+   },
+   "role": "rider",
+   "shared": {
+    "budget": 4363,
+    "culled_cloth": 5115,
+    "culled_skin": 10518,
+    "outfit": [
+     "trousers",
+     "tunic",
+     "bracers",
+     "mail_hauberk",
+     "belt",
+     "boots"
+    ],
+    "src_tris": 23855,
+    "tris": 4362
+   },
+   "tris_max": 5000,
+   "variants": {
+    "rider_a": {
+     "grip_axis_l": [
+      -0.646454,
+      0.291131,
+      0.705223
+     ],
+     "grip_axis_r": [
+      0.646455,
+      0.291131,
+      0.705224
+     ],
+     "grip_local_l": [
+      0.024454,
+      0.093034,
+      0.007167
+     ],
+     "grip_local_r": [
+      -0.024454,
+      0.093034,
+      0.007166
+     ],
+     "height_m": 1.827318,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.206536,
+       -0.147833,
+       0.008502
+      ],
+      "ball_r": [
+       -0.206536,
+       -0.147833,
+       0.008502
+      ],
+      "calf_l": [
+       0.153103,
+       -0.029718,
+       0.532951
+      ],
+      "calf_r": [
+       -0.153103,
+       -0.029718,
+       0.532951
+      ],
+      "clavicle_l": [
+       0.02377,
+       -0.025839,
+       1.469104
+      ],
+      "clavicle_r": [
+       -0.02377,
+       -0.025839,
+       1.469104
+      ],
+      "foot_l": [
+       0.203004,
+       -0.016228,
+       0.074099
+      ],
+      "foot_r": [
+       -0.203004,
+       -0.016228,
+       0.074099
+      ],
+      "hand_l": [
+       0.519362,
+       -0.213598,
+       1.112671
+      ],
+      "hand_r": [
+       -0.519362,
+       -0.213598,
+       1.112671
+      ],
+      "head": [
+       0.0,
+       -0.047353,
+       1.645858
+      ],
+      "lowerarm_l": [
+       0.381828,
+       -0.018355,
+       1.243925
+      ],
+      "lowerarm_r": [
+       -0.381828,
+       -0.018355,
+       1.243925
+      ],
+      "neck_01": [
+       0.0,
+       -0.013465,
+       1.546768
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.027815,
+       1.063813
+      ],
+      "spine_02": [
+       0.0,
+       0.018455,
+       1.128825
+      ],
+      "spine_03": [
+       0.0,
+       0.0285,
+       1.19067
+      ],
+      "thigh_l": [
+       0.113517,
+       0.005704,
+       0.967136
+      ],
+      "thigh_r": [
+       -0.113517,
+       0.005704,
+       0.967136
+      ],
+      "upperarm_l": [
+       0.212019,
+       -0.019933,
+       1.439043
+      ],
+      "upperarm_r": [
+       -0.212019,
+       -0.019933,
+       1.439043
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#8a2b22",
+      "hair": "#15110e",
+      "skin": "#6e4630"
+     },
+     "pieces": [
+      "iron_helm",
+      "hair_crop",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 510,
+     "tris": 4299,
+     "verts": 2593
+    },
+    "rider_b": {
+     "grip_axis_l": [
+      -0.643366,
+      0.296709,
+      0.705722
+     ],
+     "grip_axis_r": [
+      0.643367,
+      0.29671,
+      0.705723
+     ],
+     "grip_local_l": [
+      0.02462,
+      0.093034,
+      0.007204
+     ],
+     "grip_local_r": [
+      -0.02462,
+      0.093034,
+      0.007204
+     ],
+     "height_m": 1.823321,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.203318,
+       -0.145481,
+       0.008329
+      ],
+      "ball_r": [
+       -0.203318,
+       -0.145481,
+       0.008329
+      ],
+      "calf_l": [
+       0.15478,
+       -0.029619,
+       0.530039
+      ],
+      "calf_r": [
+       -0.15478,
+       -0.029619,
+       0.530039
+      ],
+      "clavicle_l": [
+       0.023809,
+       -0.024825,
+       1.470704
+      ],
+      "clavicle_r": [
+       -0.023809,
+       -0.024825,
+       1.470704
+      ],
+      "foot_l": [
+       0.199815,
+       -0.014893,
+       0.073421
+      ],
+      "foot_r": [
+       -0.199815,
+       -0.014893,
+       0.073421
+      ],
+      "hand_l": [
+       0.521025,
+       -0.211997,
+       1.115364
+      ],
+      "hand_r": [
+       -0.521025,
+       -0.211997,
+       1.115364
+      ],
+      "head": [
+       -0.0,
+       -0.051816,
+       1.648327
+      ],
+      "lowerarm_l": [
+       0.384538,
+       -0.019135,
+       1.24492
+      ],
+      "lowerarm_r": [
+       -0.384538,
+       -0.019135,
+       1.24492
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013346,
+       1.549336
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.028269,
+       1.065366
+      ],
+      "spine_02": [
+       -0.0,
+       0.019722,
+       1.130054
+      ],
+      "spine_03": [
+       -0.0,
+       0.03253,
+       1.190696
+      ],
+      "thigh_l": [
+       0.115062,
+       0.006039,
+       0.964819
+      ],
+      "thigh_r": [
+       -0.115062,
+       0.006039,
+       0.964819
+      ],
+      "upperarm_l": [
+       0.213364,
+       -0.019021,
+       1.439865
+      ],
+      "upperarm_r": [
+       -0.213364,
+       -0.019021,
+       1.439865
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#8a2b22",
+      "hair": "#7a5a3a",
+      "skin": "#b98361"
+     },
+     "pieces": [
+      "leather_cap",
+      "hair_crop",
+      "beard_short",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 862,
+     "tris": 4039,
+     "verts": 2512
+    }
+   }
+  },
+  "soldier": {
+   "bake": {
+    "band_texels": {
+     "cloth": 8059,
+     "faction": 3846,
+     "hair": 1026,
+     "none": 24578,
+     "skin": 28027
+    },
+    "coverage": {
+     "256": 0.514,
+     "512": 0.4772
+    },
+    "files": {
+     "albedo": "soldier_albedo.png",
+     "normal": "soldier_normal.png",
+     "orm": "soldier_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "soldier_far",
+    "tris": 149
+   },
+   "glb_bytes": 1225776,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.137411,
+       -0.503539,
+       0.056471
+      ],
+      "ball_r": [
+       -0.137857,
+       0.183783,
+       0.006543
+      ],
+      "calf_l": [
+       0.123743,
+       -0.2528,
+       0.530493
+      ],
+      "calf_r": [
+       -0.167855,
+       -0.0467,
+       0.462485
+      ],
+      "clavicle_l": [
+       0.032654,
+       -0.045411,
+       1.394295
+      ],
+      "clavicle_r": [
+       -0.014433,
+       -0.052019,
+       1.394176
+      ],
+      "foot_l": [
+       0.133954,
+       -0.359132,
+       0.083476
+      ],
+      "foot_r": [
+       -0.1344,
+       0.266602,
+       0.127884
+      ],
+      "hand_l": [
+       0.286946,
+       0.050556,
+       0.847014
+      ],
+      "hand_r": [
+       -0.239441,
+       -0.33816,
+       0.919972
+      ],
+      "head": [
+       0.010592,
+       -0.078883,
+       1.570817
+      ],
+      "lowerarm_l": [
+       0.24671,
+       0.059249,
+       1.116911
+      ],
+      "lowerarm_r": [
+       -0.227976,
+       -0.150318,
+       1.117766
+      ],
+      "neck_01": [
+       0.007831,
+       -0.041015,
+       1.472418
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.000536,
+       0.024564,
+       0.991198
+      ],
+      "spine_02": [
+       0.000664,
+       0.012448,
+       1.055997
+      ],
+      "spine_03": [
+       0.000313,
+       0.018958,
+       1.118376
+      ],
+      "thigh_l": [
+       0.111176,
+       -0.003952,
+       0.893592
+      ],
+      "thigh_r": [
+       -0.114692,
+       0.015809,
+       0.89514
+      ],
+      "upperarm_l": [
+       0.219038,
+       -0.012392,
+       1.364712
+      ],
+      "upperarm_r": [
+       -0.202557,
+       -0.07156,
+       1.363642
+      ]
+     },
+     "key": 8,
+     "node": "soldier_pose_advance",
+     "tris": 600
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.230554,
+       -0.296227,
+       0.008669
+      ],
+      "ball_r": [
+       -0.298265,
+       -0.004119,
+       0.008234
+      ],
+      "calf_l": [
+       0.187993,
+       -0.259126,
+       0.523771
+      ],
+      "calf_r": [
+       -0.234875,
+       -0.105422,
+       0.479852
+      ],
+      "clavicle_l": [
+       0.019659,
+       -0.137978,
+       1.36553
+      ],
+      "clavicle_r": [
+       -0.02787,
+       -0.13871,
+       1.364366
+      ],
+      "foot_l": [
+       0.213383,
+       -0.165939,
+       0.074431
+      ],
+      "foot_r": [
+       -0.233538,
+       0.11025,
+       0.073996
+      ],
+      "hand_l": [
+       0.352174,
+       -0.283405,
+       0.888668
+      ],
+      "hand_r": [
+       -0.315531,
+       -0.117179,
+       0.826556
+      ],
+      "head": [
+       -0.005366,
+       -0.199769,
+       1.534258
+      ],
+      "lowerarm_l": [
+       0.278597,
+       -0.11702,
+       1.092239
+      ],
+      "lowerarm_r": [
+       -0.266134,
+       -0.055497,
+       1.087888
+      ],
+      "neck_01": [
+       -0.005887,
+       -0.146825,
+       1.44304
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.003286,
+       0.008271,
+       0.983538
+      ],
+      "spine_02": [
+       0.001236,
+       -0.011143,
+       1.046503
+      ],
+      "spine_03": [
+       0.000253,
+       -0.014716,
+       1.109112
+      ],
+      "thigh_l": [
+       0.113886,
+       -0.019355,
+       0.88563
+      ],
+      "thigh_r": [
+       -0.110644,
+       0.012201,
+       0.88563
+      ],
+      "upperarm_l": [
+       0.209157,
+       -0.122223,
+       1.342149
+      ],
+      "upperarm_r": [
+       -0.216393,
+       -0.128779,
+       1.33173
+      ]
+     },
+     "key": 0,
+     "node": "soldier_pose_brace",
+     "tris": 600
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.206724,
+       -0.83661,
+       0.262057
+      ],
+      "ball_r": [
+       -0.206723,
+       -0.83661,
+       0.262057
+      ],
+      "calf_l": [
+       0.153355,
+       -0.279031,
+       0.276246
+      ],
+      "calf_r": [
+       -0.153356,
+       -0.279031,
+       0.276246
+      ],
+      "clavicle_l": [
+       0.023772,
+       0.660267,
+       0.273638
+      ],
+      "clavicle_r": [
+       -0.023776,
+       0.660266,
+       0.273638
+      ],
+      "foot_l": [
+       0.203266,
+       -0.7231,
+       0.168793
+      ],
+      "foot_r": [
+       -0.203266,
+       -0.7231,
+       0.168793
+      ],
+      "hand_l": [
+       0.540854,
+       0.227984,
+       0.341716
+      ],
+      "hand_r": [
+       -0.620568,
+       0.359162,
+       0.442017
+      ],
+      "head": [
+       -2e-06,
+       0.831679,
+       0.310028
+      ],
+      "lowerarm_l": [
+       0.372953,
+       0.426049,
+       0.257345
+      ],
+      "lowerarm_r": [
+       -0.411749,
+       0.46694,
+       0.303031
+      ],
+      "neck_01": [
+       -2e-06,
+       0.737927,
+       0.26171
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162054,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.254463,
+       0.213402
+      ],
+      "spine_02": [
+       -2e-06,
+       0.318889,
+       0.227368
+      ],
+      "spine_03": [
+       -2e-06,
+       0.381183,
+       0.220085
+      ],
+      "thigh_l": [
+       0.113367,
+       0.156556,
+       0.225366
+      ],
+      "thigh_r": [
+       -0.11337,
+       0.156556,
+       0.225366
+      ],
+      "upperarm_l": [
+       0.212862,
+       0.62989,
+       0.268443
+      ],
+      "upperarm_r": [
+       -0.212866,
+       0.62989,
+       0.268443
+      ]
+     },
+     "key": -1,
+     "node": "soldier_pose_corpse",
+     "tris": 599
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.102738,
+       -0.499678,
+       0.021
+      ],
+      "ball_r": [
+       -0.103922,
+       0.154662,
+       0.378619
+      ],
+      "calf_l": [
+       0.105757,
+       -0.265187,
+       0.526238
+      ],
+      "calf_r": [
+       -0.221871,
+       -0.219279,
+       0.529366
+      ],
+      "clavicle_l": [
+       0.014949,
+       -0.141371,
+       1.359504
+      ],
+      "clavicle_r": [
+       -0.031388,
+       -0.150645,
+       1.354243
+      ],
+      "foot_l": [
+       0.099281,
+       -0.364041,
+       0.077438
+      ],
+      "foot_r": [
+       -0.100465,
+       0.223502,
+       0.508402
+      ],
+      "hand_l": [
+       0.510414,
+       -0.082729,
+       1.018532
+      ],
+      "hand_r": [
+       -0.399634,
+       -0.586179,
+       1.239014
+      ],
+      "head": [
+       -0.017521,
+       -0.207778,
+       1.526728
+      ],
+      "lowerarm_l": [
+       0.339767,
+       0.049554,
+       1.185624
+      ],
+      "lowerarm_r": [
+       -0.310663,
+       -0.348304,
+       1.138823
+      ],
+      "neck_01": [
+       -0.014853,
+       -0.156844,
+       1.43441
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.003731,
+       0.012178,
+       0.979921
+      ],
+      "spine_02": [
+       -0.000727,
+       -0.010473,
+       1.041668
+      ],
+      "spine_03": [
+       -0.005412,
+       -0.016547,
+       1.103916
+      ],
+      "thigh_l": [
+       0.118469,
+       -0.011163,
+       0.88573
+      ],
+      "thigh_r": [
+       -0.105319,
+       0.024281,
+       0.877243
+      ],
+      "upperarm_l": [
+       0.199668,
+       -0.090996,
+       1.352722
+      ],
+      "upperarm_r": [
+       -0.215219,
+       -0.174029,
+       1.305622
+      ]
+     },
+     "key": 8,
+     "node": "soldier_pose_flee",
+     "tris": 599
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.206833,
+       -0.148918,
+       0.00843
+      ],
+      "ball_r": [
+       -0.206833,
+       -0.148919,
+       0.00843
+      ],
+      "calf_l": [
+       0.16637,
+       -0.088052,
+       0.526846
+      ],
+      "calf_r": [
+       -0.16637,
+       -0.088052,
+       0.526845
+      ],
+      "clavicle_l": [
+       0.023774,
+       -0.025665,
+       1.456282
+      ],
+      "clavicle_r": [
+       -0.023774,
+       -0.025665,
+       1.456282
+      ],
+      "foot_l": [
+       0.203376,
+       -0.017549,
+       0.074192
+      ],
+      "foot_r": [
+       -0.203376,
+       -0.017549,
+       0.074192
+      ],
+      "hand_l": [
+       0.287559,
+       -0.121615,
+       0.91261
+      ],
+      "hand_r": [
+       -0.28756,
+       -0.121616,
+       0.91261
+      ],
+      "head": [
+       -0.0,
+       -0.048537,
+       1.633507
+      ],
+      "lowerarm_l": [
+       0.249601,
+       -0.037875,
+       1.169681
+      ],
+      "lowerarm_r": [
+       -0.249601,
+       -0.037875,
+       1.169681
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013737,
+       1.533942
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.027873,
+       1.049953
+      ],
+      "spine_02": [
+       -0.0,
+       0.018436,
+       1.115196
+      ],
+      "spine_03": [
+       -0.0,
+       0.027888,
+       1.177198
+      ],
+      "thigh_l": [
+       0.113368,
+       0.005741,
+       0.953833
+      ],
+      "thigh_r": [
+       -0.113368,
+       0.005741,
+       0.953833
+      ],
+      "upperarm_l": [
+       0.212864,
+       -0.02047,
+       1.425906
+      ],
+      "upperarm_r": [
+       -0.212864,
+       -0.02047,
+       1.425906
+      ]
+     },
+     "key": 0,
+     "node": "soldier_pose_hold",
+     "tris": 599
+    }
+   },
+   "role": "soldier",
+   "shared": {
+    "budget": 3875,
+    "culled_cloth": 5100,
+    "culled_skin": 10498,
+    "outfit": [
+     "trousers",
+     "tunic",
+     "bracers",
+     "mail_hauberk",
+     "belt",
+     "boots"
+    ],
+    "src_tris": 23882,
+    "tris": 3873
+   },
+   "tris_max": 5000,
+   "variants": {
+    "iron_guard": {
+     "grip_axis_l": [
+      -0.647555,
+      0.293239,
+      0.703337
+     ],
+     "grip_axis_r": [
+      0.647555,
+      0.293239,
+      0.703338
+     ],
+     "grip_local_l": [
+      0.023986,
+      0.091359,
+      0.007034
+     ],
+     "grip_local_r": [
+      -0.023986,
+      0.091359,
+      0.007034
+     ],
+     "height_m": 1.826448,
+     "index": 3,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.202036,
+       -0.144497,
+       0.008449
+      ],
+      "ball_r": [
+       -0.202036,
+       -0.144497,
+       0.008449
+      ],
+      "calf_l": [
+       0.153005,
+       -0.02898,
+       0.53366
+      ],
+      "calf_r": [
+       -0.153005,
+       -0.02898,
+       0.53366
+      ],
+      "clavicle_l": [
+       0.02376,
+       -0.025567,
+       1.465321
+      ],
+      "clavicle_r": [
+       -0.02376,
+       -0.025567,
+       1.465321
+      ],
+      "foot_l": [
+       0.198763,
+       -0.012949,
+       0.073208
+      ],
+      "foot_r": [
+       -0.198763,
+       -0.012949,
+       0.073208
+      ],
+      "hand_l": [
+       0.5146,
+       -0.209285,
+       1.11515
+      ],
+      "hand_r": [
+       -0.5146,
+       -0.209285,
+       1.11515
+      ],
+      "head": [
+       -0.0,
+       -0.045985,
+       1.640659
+      ],
+      "lowerarm_l": [
+       0.379976,
+       -0.018677,
+       1.243239
+      ],
+      "lowerarm_r": [
+       -0.379976,
+       -0.018677,
+       1.243239
+      ],
+      "neck_01": [
+       -0.0,
+       -0.01247,
+       1.543457
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.027849,
+       1.062951
+      ],
+      "spine_02": [
+       -0.0,
+       0.019145,
+       1.126767
+      ],
+      "spine_03": [
+       -0.0,
+       0.032354,
+       1.187289
+      ],
+      "thigh_l": [
+       0.114586,
+       0.00575,
+       0.9628
+      ],
+      "thigh_r": [
+       -0.114586,
+       0.00575,
+       0.9628
+      ],
+      "upperarm_l": [
+       0.208787,
+       -0.017671,
+       1.436012
+      ],
+      "upperarm_r": [
+       -0.208787,
+       -0.017671,
+       1.436012
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#8a2b22",
+      "hair": "#15110e",
+      "skin": "#d6a77f"
+     },
+     "pieces": [
+      "iron_helm_guard",
+      "hair_crop",
+      "beard_short",
+      "tabard",
+      "iron_pauldrons",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 916,
+     "tris": 3981,
+     "verts": 2566
+    },
+    "soldier_a": {
+     "grip_axis_l": [
+      -0.646236,
+      0.290717,
+      0.705594
+     ],
+     "grip_axis_r": [
+      0.646236,
+      0.290717,
+      0.705595
+     ],
+     "grip_local_l": [
+      0.024579,
+      0.093562,
+      0.007196
+     ],
+     "grip_local_r": [
+      -0.024579,
+      0.093562,
+      0.007196
+     ],
+     "height_m": 1.830362,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.206723,
+       -0.148498,
+       0.008538
+      ],
+      "ball_r": [
+       -0.206723,
+       -0.148498,
+       0.008538
+      ],
+      "calf_l": [
+       0.153355,
+       -0.029907,
+       0.531006
+      ],
+      "calf_r": [
+       -0.153355,
+       -0.029907,
+       0.531006
+      ],
+      "clavicle_l": [
+       0.023774,
+       -0.025665,
+       1.470554
+      ],
+      "clavicle_r": [
+       -0.023774,
+       -0.025665,
+       1.470553
+      ],
+      "foot_l": [
+       0.203266,
+       -0.017129,
+       0.0743
+      ],
+      "foot_r": [
+       -0.203266,
+       -0.017129,
+       0.0743
+      ],
+      "hand_l": [
+       0.520833,
+       -0.213841,
+       1.112755
+      ],
+      "hand_r": [
+       -0.520833,
+       -0.213841,
+       1.112755
+      ],
+      "head": [
+       0.0,
+       -0.048537,
+       1.647778
+      ],
+      "lowerarm_l": [
+       0.382901,
+       -0.018336,
+       1.244253
+      ],
+      "lowerarm_r": [
+       -0.382901,
+       -0.018336,
+       1.244252
+      ],
+      "neck_01": [
+       0.0,
+       -0.013737,
+       1.548214
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.027873,
+       1.064225
+      ],
+      "spine_02": [
+       0.0,
+       0.018436,
+       1.129468
+      ],
+      "spine_03": [
+       0.0,
+       0.027888,
+       1.19147
+      ],
+      "thigh_l": [
+       0.113368,
+       0.005741,
+       0.968104
+      ],
+      "thigh_r": [
+       -0.113368,
+       0.005741,
+       0.968104
+      ],
+      "upperarm_l": [
+       0.212864,
+       -0.02047,
+       1.440177
+      ],
+      "upperarm_r": [
+       -0.212864,
+       -0.02047,
+       1.440177
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#8a2b22",
+      "hair": "#15110e",
+      "skin": "#8d5a3b"
+     },
+     "pieces": [
+      "iron_helm",
+      "hair_crop",
+      "tabard",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 437,
+     "tris": 4125,
+     "verts": 2540
+    },
+    "soldier_b": {
+     "grip_axis_l": [
+      -0.640618,
+      0.298716,
+      0.707373
+     ],
+     "grip_axis_r": [
+      0.640619,
+      0.298716,
+      0.707374
+     ],
+     "grip_local_l": [
+      0.024732,
+      0.092175,
+      0.007303
+     ],
+     "grip_local_r": [
+      -0.024732,
+      0.092175,
+      0.007303
+     ],
+     "height_m": 1.806813,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.211761,
+       -0.146275,
+       0.008054
+      ],
+      "ball_r": [
+       -0.211761,
+       -0.146275,
+       0.008053
+      ],
+      "calf_l": [
+       0.152731,
+       -0.029336,
+       0.546195
+      ],
+      "calf_r": [
+       -0.152731,
+       -0.029336,
+       0.546195
+      ],
+      "clavicle_l": [
+       0.023795,
+       -0.026635,
+       1.465963
+      ],
+      "clavicle_r": [
+       -0.023795,
+       -0.026635,
+       1.465963
+      ],
+      "foot_l": [
+       0.206874,
+       -0.013708,
+       0.073488
+      ],
+      "foot_r": [
+       -0.206874,
+       -0.013708,
+       0.073488
+      ],
+      "hand_l": [
+       0.51965,
+       -0.220402,
+       1.108166
+      ],
+      "hand_r": [
+       -0.51965,
+       -0.220402,
+       1.108166
+      ],
+      "head": [
+       0.0,
+       -0.045424,
+       1.64248
+      ],
+      "lowerarm_l": [
+       0.379551,
+       -0.018489,
+       1.243052
+      ],
+      "lowerarm_r": [
+       -0.379551,
+       -0.018489,
+       1.243052
+      ],
+      "neck_01": [
+       0.0,
+       -0.01296,
+       1.543737
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.027742,
+       1.062875
+      ],
+      "spine_02": [
+       0.0,
+       0.01865,
+       1.127589
+      ],
+      "spine_03": [
+       0.0,
+       0.030275,
+       1.189036
+      ],
+      "thigh_l": [
+       0.114023,
+       0.005683,
+       0.964943
+      ],
+      "thigh_r": [
+       -0.114023,
+       0.005683,
+       0.964943
+      ],
+      "upperarm_l": [
+       0.210351,
+       -0.018759,
+       1.436419
+      ],
+      "upperarm_r": [
+       -0.210351,
+       -0.018759,
+       1.436419
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#8a2b22",
+      "hair": "#7a5a3a",
+      "skin": "#d6a77f"
+     },
+     "pieces": [
+      "leather_cap",
+      "hair_crop",
+      "beard_short",
+      "tabard",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 702,
+     "tris": 3944,
+     "verts": 2474
+    },
+    "soldier_c": {
+     "grip_axis_l": [
+      -0.641758,
+      0.297372,
+      0.706906
+     ],
+     "grip_axis_r": [
+      0.641758,
+      0.297372,
+      0.706907
+     ],
+     "grip_local_l": [
+      0.025071,
+      0.094937,
+      0.007295
+     ],
+     "grip_local_r": [
+      -0.025071,
+      0.094937,
+      0.007295
+     ],
+     "height_m": 1.858361,
+     "index": 2,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.208454,
+       -0.148262,
+       0.008419
+      ],
+      "ball_r": [
+       -0.208454,
+       -0.148262,
+       0.008419
+      ],
+      "calf_l": [
+       0.155437,
+       -0.033213,
+       0.527014
+      ],
+      "calf_r": [
+       -0.155437,
+       -0.033213,
+       0.527014
+      ],
+      "clavicle_l": [
+       0.023947,
+       -0.026452,
+       1.478491
+      ],
+      "clavicle_r": [
+       -0.023947,
+       -0.026452,
+       1.478491
+      ],
+      "foot_l": [
+       0.204661,
+       -0.018451,
+       0.074196
+      ],
+      "foot_r": [
+       -0.204661,
+       -0.018451,
+       0.074196
+      ],
+      "hand_l": [
+       0.525951,
+       -0.214237,
+       1.115394
+      ],
+      "hand_r": [
+       -0.525951,
+       -0.214237,
+       1.115394
+      ],
+      "head": [
+       -0.0,
+       -0.056856,
+       1.658661
+      ],
+      "lowerarm_l": [
+       0.387296,
+       -0.018592,
+       1.24712
+      ],
+      "lowerarm_r": [
+       -0.387296,
+       -0.018592,
+       1.24712
+      ],
+      "neck_01": [
+       -0.0,
+       -0.014222,
+       1.556325
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.028488,
+       1.067043
+      ],
+      "spine_02": [
+       -0.0,
+       0.01945,
+       1.133084
+      ],
+      "spine_03": [
+       -0.0,
+       0.028304,
+       1.194612
+      ],
+      "thigh_l": [
+       0.114211,
+       0.005961,
+       0.970643
+      ],
+      "thigh_r": [
+       -0.114211,
+       0.005961,
+       0.970643
+      ],
+      "upperarm_l": [
+       0.21599,
+       -0.020953,
+       1.44465
+      ],
+      "upperarm_r": [
+       -0.21599,
+       -0.020953,
+       1.44465
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#4f5662",
+      "faction": "#8a2b22",
+      "hair": "#2b1f17",
+      "skin": "#c58d68"
+     },
+     "pieces": [
+      "iron_helm",
+      "hair_crop",
+      "tabard",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 433,
+     "tris": 4133,
+     "verts": 2541
+    }
+   }
+  },
+  "villager": {
+   "bake": {
+    "band_texels": {
+     "cloth": 26660,
+     "faction": 1111,
+     "hair": 1026,
+     "none": 14360,
+     "skin": 22379
+    },
+    "coverage": {
+     "256": 0.5518,
+     "512": 0.522
+    },
+    "files": {
+     "albedo": "villager_albedo.png",
+     "normal": "villager_normal.png",
+     "orm": "villager_orm.png"
+    },
+    "rays": 24,
+    "sizes": {
+     "albedo": 512,
+     "normal": 256,
+     "orm": 256
+    }
+   },
+   "far": {
+    "node": "villager_far",
+    "tris": 149
+   },
+   "glb_bytes": 1353952,
+   "poses": {
+    "advance": {
+     "clip": "walk",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.136283,
+       -0.501633,
+       0.05601
+      ],
+      "ball_r": [
+       -0.136282,
+       0.185156,
+       0.007441
+      ],
+      "calf_l": [
+       0.124002,
+       -0.251583,
+       0.53112
+      ],
+      "calf_r": [
+       -0.167928,
+       -0.046357,
+       0.463444
+      ],
+      "clavicle_l": [
+       0.032763,
+       -0.045428,
+       1.393171
+      ],
+      "clavicle_r": [
+       -0.014326,
+       -0.052036,
+       1.393051
+      ],
+      "foot_l": [
+       0.132875,
+       -0.357224,
+       0.082744
+      ],
+      "foot_r": [
+       -0.132874,
+       0.268168,
+       0.128592
+      ],
+      "hand_l": [
+       0.287047,
+       0.050084,
+       0.849365
+      ],
+      "hand_r": [
+       -0.239521,
+       -0.336463,
+       0.922197
+      ],
+      "head": [
+       0.01063,
+       -0.078229,
+       1.569244
+      ],
+      "lowerarm_l": [
+       0.247042,
+       0.058698,
+       1.117484
+      ],
+      "lowerarm_r": [
+       -0.228092,
+       -0.149865,
+       1.118699
+      ],
+      "neck_01": [
+       0.007895,
+       -0.040722,
+       1.471457
+      ],
+      "pelvis": [
+       -0.002695,
+       -0.005268,
+       0.900663
+      ],
+      "spine_01": [
+       0.000537,
+       0.024566,
+       0.991308
+      ],
+      "spine_02": [
+       0.000667,
+       0.012627,
+       1.055982
+      ],
+      "spine_03": [
+       0.000252,
+       0.020128,
+       1.11823
+      ],
+      "thigh_l": [
+       0.111623,
+       -0.003947,
+       0.892401
+      ],
+      "thigh_r": [
+       -0.115148,
+       0.015893,
+       0.893954
+      ],
+      "upperarm_l": [
+       0.220118,
+       -0.011672,
+       1.363628
+      ],
+      "upperarm_r": [
+       -0.203585,
+       -0.071136,
+       1.362552
+      ]
+     },
+     "key": 8,
+     "node": "villager_pose_advance",
+     "tris": 599
+    },
+    "brace": {
+     "clip": "brace",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.229052,
+       -0.294105,
+       0.008515
+      ],
+      "ball_r": [
+       -0.296328,
+       -0.002607,
+       0.008515
+      ],
+      "calf_l": [
+       0.187968,
+       -0.257914,
+       0.524391
+      ],
+      "calf_r": [
+       -0.234579,
+       -0.104716,
+       0.480673
+      ],
+      "clavicle_l": [
+       0.019756,
+       -0.137765,
+       1.364363
+      ],
+      "clavicle_r": [
+       -0.027775,
+       -0.138498,
+       1.363199
+      ],
+      "foot_l": [
+       0.211924,
+       -0.163736,
+       0.074017
+      ],
+      "foot_r": [
+       -0.231609,
+       0.111854,
+       0.074017
+      ],
+      "hand_l": [
+       0.351733,
+       -0.282217,
+       0.890782
+      ],
+      "hand_r": [
+       -0.315199,
+       -0.117157,
+       0.828825
+      ],
+      "head": [
+       -0.005294,
+       -0.19883,
+       1.532767
+      ],
+      "lowerarm_l": [
+       0.278603,
+       -0.116942,
+       1.093016
+      ],
+      "lowerarm_r": [
+       -0.26609,
+       -0.055896,
+       1.088436
+      ],
+      "neck_01": [
+       -0.0058,
+       -0.14634,
+       1.442097
+      ],
+      "pelvis": [
+       -0.0,
+       -0.015111,
+       0.891128
+      ],
+      "spine_01": [
+       0.003285,
+       0.008266,
+       0.983647
+      ],
+      "spine_02": [
+       0.001252,
+       -0.010959,
+       1.046509
+      ],
+      "spine_03": [
+       0.000305,
+       -0.013531,
+       1.109148
+      ],
+      "thigh_l": [
+       0.114352,
+       -0.019292,
+       0.884447
+      ],
+      "thigh_r": [
+       -0.111075,
+       0.01239,
+       0.884447
+      ],
+      "upperarm_l": [
+       0.210305,
+       -0.121419,
+       1.341166
+      ],
+      "upperarm_r": [
+       -0.217373,
+       -0.128007,
+       1.330696
+      ]
+     },
+     "key": 0,
+     "node": "villager_pose_brace",
+     "tris": 599
+    },
+    "corpse": {
+     "clip": "death",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.205489,
+       -0.836472,
+       0.260761
+      ],
+      "ball_r": [
+       -0.205488,
+       -0.836472,
+       0.260762
+      ],
+      "calf_l": [
+       0.153487,
+       -0.278054,
+       0.275907
+      ],
+      "calf_r": [
+       -0.153488,
+       -0.278054,
+       0.275907
+      ],
+      "clavicle_l": [
+       0.023773,
+       0.6592,
+       0.273721
+      ],
+      "clavicle_r": [
+       -0.023778,
+       0.6592,
+       0.273721
+      ],
+      "foot_l": [
+       0.202081,
+       -0.723169,
+       0.167321
+      ],
+      "foot_r": [
+       -0.202081,
+       -0.723169,
+       0.167322
+      ],
+      "hand_l": [
+       0.539091,
+       0.22939,
+       0.34136
+      ],
+      "hand_r": [
+       -0.618315,
+       0.359732,
+       0.441041
+      ],
+      "head": [
+       -2e-06,
+       0.830189,
+       0.309363
+      ],
+      "lowerarm_l": [
+       0.372262,
+       0.426134,
+       0.257559
+      ],
+      "lowerarm_r": [
+       -0.410842,
+       0.466781,
+       0.302991
+      ],
+      "neck_01": [
+       -2e-06,
+       0.737007,
+       0.261472
+      ],
+      "pelvis": [
+       -1e-06,
+       0.162055,
+       0.237014
+      ],
+      "spine_01": [
+       -2e-06,
+       0.254573,
+       0.213407
+      ],
+      "spine_02": [
+       -2e-06,
+       0.318879,
+       0.227193
+      ],
+      "spine_03": [
+       -2e-06,
+       0.38103,
+       0.218919
+      ],
+      "thigh_l": [
+       0.11382,
+       0.155373,
+       0.22524
+      ],
+      "thigh_r": [
+       -0.113823,
+       0.155374,
+       0.22524
+      ],
+      "upperarm_l": [
+       0.213926,
+       0.62883,
+       0.26793
+      ],
+      "upperarm_r": [
+       -0.213931,
+       0.62883,
+       0.26793
+      ]
+     },
+     "key": -1,
+     "node": "villager_pose_corpse",
+     "tris": 600
+    },
+    "flee": {
+     "clip": "flee",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.101834,
+       -0.497555,
+       0.020597
+      ],
+      "ball_r": [
+       -0.101834,
+       0.156619,
+       0.380118
+      ],
+      "calf_l": [
+       0.106216,
+       -0.263811,
+       0.526888
+      ],
+      "calf_r": [
+       -0.221545,
+       -0.217853,
+       0.529908
+      ],
+      "clavicle_l": [
+       0.015193,
+       -0.141106,
+       1.358375
+      ],
+      "clavicle_r": [
+       -0.031148,
+       -0.15038,
+       1.353115
+      ],
+      "foot_l": [
+       0.098426,
+       -0.36186,
+       0.076771
+      ],
+      "foot_r": [
+       -0.098426,
+       0.225673,
+       0.509734
+      ],
+      "hand_l": [
+       0.509005,
+       -0.082372,
+       1.019393
+      ],
+      "hand_r": [
+       -0.398627,
+       -0.583247,
+       1.238833
+      ],
+      "head": [
+       -0.017354,
+       -0.206812,
+       1.525268
+      ],
+      "lowerarm_l": [
+       0.339448,
+       0.049028,
+       1.185365
+      ],
+      "lowerarm_r": [
+       -0.310202,
+       -0.346947,
+       1.139306
+      ],
+      "neck_01": [
+       -0.014689,
+       -0.156319,
+       1.433508
+      ],
+      "pelvis": [
+       0.004524,
+       -0.005268,
+       0.886155
+      ],
+      "spine_01": [
+       0.003725,
+       0.012166,
+       0.98003
+      ],
+      "spine_02": [
+       -0.00072,
+       -0.01029,
+       1.041684
+      ],
+      "spine_03": [
+       -0.005491,
+       -0.015368,
+       1.103995
+      ],
+      "thigh_l": [
+       0.118992,
+       -0.011035,
+       0.884577
+      ],
+      "thigh_r": [
+       -0.105691,
+       0.024552,
+       0.876056
+      ],
+      "upperarm_l": [
+       0.200817,
+       -0.089965,
+       1.351875
+      ],
+      "upperarm_r": [
+       -0.216145,
+       -0.173413,
+       1.30454
+      ]
+     },
+     "key": 8,
+     "node": "villager_pose_flee",
+     "tris": 600
+    },
+    "hold": {
+     "clip": "idle",
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.205488,
+       -0.147545,
+       0.008515
+      ],
+      "ball_r": [
+       -0.205489,
+       -0.147545,
+       0.008515
+      ],
+      "calf_l": [
+       0.166437,
+       -0.087623,
+       0.527773
+      ],
+      "calf_r": [
+       -0.166437,
+       -0.087623,
+       0.527773
+      ],
+      "clavicle_l": [
+       0.023776,
+       -0.025751,
+       1.455168
+      ],
+      "clavicle_r": [
+       -0.023776,
+       -0.025751,
+       1.455168
+      ],
+      "foot_l": [
+       0.202081,
+       -0.016099,
+       0.074018
+      ],
+      "foot_r": [
+       -0.202081,
+       -0.016099,
+       0.074018
+      ],
+      "hand_l": [
+       0.287497,
+       -0.121087,
+       0.915137
+      ],
+      "hand_r": [
+       -0.287498,
+       -0.121087,
+       0.915137
+      ],
+      "head": [
+       -0.0,
+       -0.047958,
+       1.631916
+      ],
+      "lowerarm_l": [
+       0.249752,
+       -0.037915,
+       1.170519
+      ],
+      "lowerarm_r": [
+       -0.249752,
+       -0.037915,
+       1.170519
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013501,
+       1.532975
+      ],
+      "pelvis": [
+       -0.0,
+       -0.005268,
+       0.960518
+      ],
+      "spine_01": [
+       -0.0,
+       0.02788,
+       1.050063
+      ],
+      "spine_02": [
+       -0.0,
+       0.018613,
+       1.115174
+      ],
+      "spine_03": [
+       -0.0,
+       0.029051,
+       1.176998
+      ],
+      "thigh_l": [
+       0.113822,
+       0.005743,
+       0.952643
+      ],
+      "thigh_r": [
+       -0.113822,
+       0.005743,
+       0.952643
+      ],
+      "upperarm_l": [
+       0.213928,
+       -0.019959,
+       1.424798
+      ],
+      "upperarm_r": [
+       -0.213928,
+       -0.019959,
+       1.424798
+      ]
+     },
+     "key": 0,
+     "node": "villager_pose_hold",
+     "tris": 600
+    }
+   },
+   "role": "villager",
+   "shared": {
+    "budget": 3683,
+    "culled_cloth": 560,
+    "culled_skin": 11180,
+    "outfit": [
+     "trousers",
+     "shirt",
+     "belt",
+     "boots"
+    ],
+    "src_tris": 23746,
+    "tris": 3680
+   },
+   "tris_max": 5000,
+   "variants": {
+    "villager_a": {
+     "grip_axis_l": [
+      -0.646587,
+      0.291395,
+      0.704992
+     ],
+     "grip_axis_r": [
+      0.646588,
+      0.291395,
+      0.704993
+     ],
+     "grip_local_l": [
+      0.024423,
+      0.09298,
+      0.007153
+     ],
+     "grip_local_r": [
+      -0.024423,
+      0.09298,
+      0.007153
+     ],
+     "height_m": 1.811701,
+     "index": 0,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.205488,
+       -0.147545,
+       0.008515
+      ],
+      "ball_r": [
+       -0.205488,
+       -0.147545,
+       0.008515
+      ],
+      "calf_l": [
+       0.153487,
+       -0.029767,
+       0.531983
+      ],
+      "calf_r": [
+       -0.153487,
+       -0.029767,
+       0.531983
+      ],
+      "clavicle_l": [
+       0.023776,
+       -0.025751,
+       1.46944
+      ],
+      "clavicle_r": [
+       -0.023776,
+       -0.025751,
+       1.46944
+      ],
+      "foot_l": [
+       0.202081,
+       -0.016099,
+       0.074018
+      ],
+      "foot_r": [
+       -0.202081,
+       -0.016099,
+       0.074018
+      ],
+      "hand_l": [
+       0.519243,
+       -0.212751,
+       1.113647
+      ],
+      "hand_r": [
+       -0.519243,
+       -0.212751,
+       1.113647
+      ],
+      "head": [
+       -0.0,
+       -0.047958,
+       1.646188
+      ],
+      "lowerarm_l": [
+       0.382184,
+       -0.018541,
+       1.244259
+      ],
+      "lowerarm_r": [
+       -0.382184,
+       -0.018541,
+       1.244259
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013501,
+       1.547247
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.02788,
+       1.064334
+      ],
+      "spine_02": [
+       -0.0,
+       0.018613,
+       1.129446
+      ],
+      "spine_03": [
+       -0.0,
+       0.029051,
+       1.19127
+      ],
+      "thigh_l": [
+       0.113822,
+       0.005743,
+       0.966915
+      ],
+      "thigh_r": [
+       -0.113822,
+       0.005743,
+       0.966915
+      ],
+      "upperarm_l": [
+       0.213928,
+       -0.019959,
+       1.439069
+      ],
+      "upperarm_r": [
+       -0.213928,
+       -0.019959,
+       1.439069
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#5d6a55",
+      "faction": "#7c6a4d",
+      "hair": "#15110e",
+      "skin": "#c58d68"
+     },
+     "pieces": [
+      "hair_crop",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 214,
+     "tris": 3826,
+     "verts": 2152
+    },
+    "villager_b": {
+     "grip_axis_l": [
+      -0.649823,
+      0.294469,
+      0.700727
+     ],
+     "grip_axis_r": [
+      0.649824,
+      0.294469,
+      0.700727
+     ],
+     "grip_local_l": [
+      0.023491,
+      0.089754,
+      0.00691
+     ],
+     "grip_local_r": [
+      -0.023491,
+      0.089753,
+      0.00691
+     ],
+     "height_m": 1.802778,
+     "index": 1,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.198346,
+       -0.141893,
+       0.008458
+      ],
+      "ball_r": [
+       -0.198346,
+       -0.141893,
+       0.008458
+      ],
+      "calf_l": [
+       0.153786,
+       -0.028339,
+       0.536451
+      ],
+      "calf_r": [
+       -0.153786,
+       -0.028339,
+       0.536451
+      ],
+      "clavicle_l": [
+       0.023782,
+       -0.025606,
+       1.463576
+      ],
+      "clavicle_r": [
+       -0.023782,
+       -0.025606,
+       1.463576
+      ],
+      "foot_l": [
+       0.195354,
+       -0.009923,
+       0.072562
+      ],
+      "foot_r": [
+       -0.195354,
+       -0.009924,
+       0.072562
+      ],
+      "hand_l": [
+       0.50994,
+       -0.205268,
+       1.119277
+      ],
+      "hand_r": [
+       -0.50994,
+       -0.205268,
+       1.119277
+      ],
+      "head": [
+       -0.0,
+       -0.043688,
+       1.637546
+      ],
+      "lowerarm_l": [
+       0.378055,
+       -0.018918,
+       1.244592
+      ],
+      "lowerarm_r": [
+       -0.378055,
+       -0.018918,
+       1.244592
+      ],
+      "neck_01": [
+       -0.0,
+       -0.011519,
+       1.542109
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.028453,
+       1.063856
+      ],
+      "spine_02": [
+       -0.0,
+       0.019597,
+       1.127831
+      ],
+      "spine_03": [
+       -0.0,
+       0.034536,
+       1.189741
+      ],
+      "thigh_l": [
+       0.115795,
+       0.005596,
+       0.95992
+      ],
+      "thigh_r": [
+       -0.115795,
+       0.005596,
+       0.95992
+      ],
+      "upperarm_l": [
+       0.208921,
+       -0.015807,
+       1.434816
+      ],
+      "upperarm_r": [
+       -0.208921,
+       -0.015807,
+       1.434815
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#7a6a55",
+      "faction": "#7c6a4d",
+      "hair": "#7a5a3a",
+      "skin": "#f0c8ac"
+     },
+     "pieces": [
+      "hair_crop",
+      "beard_full",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 544,
+     "tris": 3732,
+     "verts": 2180
+    },
+    "villager_c": {
+     "grip_axis_l": [
+      -0.641867,
+      0.297502,
+      0.706753
+     ],
+     "grip_axis_r": [
+      0.641867,
+      0.297502,
+      0.706753
+     ],
+     "grip_local_l": [
+      0.024604,
+      0.093282,
+      0.007129
+     ],
+     "grip_local_r": [
+      -0.024604,
+      0.093282,
+      0.007129
+     ],
+     "height_m": 1.83422,
+     "index": 2,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.215662,
+       -0.147595,
+       0.008445
+      ],
+      "ball_r": [
+       -0.215662,
+       -0.147595,
+       0.008445
+      ],
+      "calf_l": [
+       0.153141,
+       -0.037424,
+       0.542404
+      ],
+      "calf_r": [
+       -0.153141,
+       -0.037424,
+       0.542404
+      ],
+      "clavicle_l": [
+       0.024147,
+       -0.031658,
+       1.47828
+      ],
+      "clavicle_r": [
+       -0.024147,
+       -0.031658,
+       1.47828
+      ],
+      "foot_l": [
+       0.210767,
+       -0.01633,
+       0.074881
+      ],
+      "foot_r": [
+       -0.210767,
+       -0.01633,
+       0.07488
+      ],
+      "hand_l": [
+       0.521643,
+       -0.217367,
+       1.113964
+      ],
+      "hand_r": [
+       -0.521643,
+       -0.217367,
+       1.113964
+      ],
+      "head": [
+       -0.0,
+       -0.053809,
+       1.656793
+      ],
+      "lowerarm_l": [
+       0.38187,
+       -0.018133,
+       1.248269
+      ],
+      "lowerarm_r": [
+       -0.38187,
+       -0.018133,
+       1.248269
+      ],
+      "neck_01": [
+       -0.0,
+       -0.013513,
+       1.554796
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.028327,
+       1.066586
+      ],
+      "spine_02": [
+       -0.0,
+       0.018722,
+       1.133286
+      ],
+      "spine_03": [
+       -0.0,
+       0.025933,
+       1.195772
+      ],
+      "thigh_l": [
+       0.114161,
+       0.005558,
+       0.972093
+      ],
+      "thigh_r": [
+       -0.114161,
+       0.005558,
+       0.972093
+      ],
+      "upperarm_l": [
+       0.211155,
+       -0.019645,
+       1.44314
+      ],
+      "upperarm_r": [
+       -0.211155,
+       -0.019645,
+       1.443139
+      ]
+     },
+     "natural_height_m": 1.0,
+     "palette": {
+      "cloth": "#4f5662",
+      "faction": "#7c6a4d",
+      "hair": "#2b1f17",
+      "skin": "#6e4630"
+     },
+     "pieces": [
+      "hair_crop",
+      "eyes"
+     ],
+     "sex": "male",
+     "skin_culled": 202,
+     "tris": 3836,
+     "verts": 2154
+    },
+    "villager_d": {
+     "grip_axis_l": [
+      -0.603099,
+      0.347974,
+      0.717764
+     ],
+     "grip_axis_r": [
+      0.603103,
+      0.347972,
+      0.717762
+     ],
+     "grip_local_l": [
+      0.028099,
+      0.081362,
+      0.005238
+     ],
+     "grip_local_r": [
+      -0.0281,
+      0.081362,
+      0.005238
+     ],
+     "height_m": 1.887886,
+     "index": 3,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.193315,
+       -0.13275,
+       0.012396
+      ],
+      "ball_r": [
+       -0.193315,
+       -0.13275,
+       0.012396
+      ],
+      "calf_l": [
+       0.153606,
+       -0.036219,
+       0.540954
+      ],
+      "calf_r": [
+       -0.153606,
+       -0.036219,
+       0.540954
+      ],
+      "clavicle_l": [
+       0.027543,
+       -0.007333,
+       1.482686
+      ],
+      "clavicle_r": [
+       -0.027543,
+       -0.007333,
+       1.482686
+      ],
+      "foot_l": [
+       0.18643,
+       -0.01085,
+       0.077529
+      ],
+      "foot_r": [
+       -0.18643,
+       -0.01085,
+       0.077529
+      ],
+      "hand_l": [
+       0.49244,
+       -0.172237,
+       1.125089
+      ],
+      "hand_r": [
+       -0.49244,
+       -0.172237,
+       1.125089
+      ],
+      "head": [
+       -0.0,
+       -0.030098,
+       1.692087
+      ],
+      "lowerarm_l": [
+       0.36397,
+       -0.012346,
+       1.266295
+      ],
+      "lowerarm_r": [
+       -0.36397,
+       -0.012346,
+       1.266295
+      ],
+      "neck_01": [
+       -0.0,
+       0.017911,
+       1.564287
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       -0.0,
+       0.047065,
+       1.054808
+      ],
+      "spine_02": [
+       -0.0,
+       0.023083,
+       1.124243
+      ],
+      "spine_03": [
+       -0.0,
+       0.007933,
+       1.222061
+      ],
+      "thigh_l": [
+       0.108436,
+       -5.4e-05,
+       0.959989
+      ],
+      "thigh_r": [
+       -0.108436,
+       -5.4e-05,
+       0.959989
+      ],
+      "upperarm_l": [
+       0.18053,
+       -0.007229,
+       1.464414
+      ],
+      "upperarm_r": [
+       -0.18053,
+       -0.007229,
+       1.464414
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#8a7c63",
+      "faction": "#7c6a4d",
+      "hair": "#4a3424",
+      "skin": "#b98361"
+     },
+     "pieces": [
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 306,
+     "tris": 4294,
+     "verts": 2413
+    },
+    "villager_e": {
+     "grip_axis_l": [
+      -0.611475,
+      0.338982,
+      0.714974
+     ],
+     "grip_axis_r": [
+      0.611476,
+      0.338983,
+      0.714975
+     ],
+     "grip_local_l": [
+      0.027113,
+      0.081906,
+      0.005555
+     ],
+     "grip_local_r": [
+      -0.027113,
+      0.081906,
+      0.005555
+     ],
+     "height_m": 1.88386,
+     "index": 4,
+     "joints": {
+      "Root": [
+       0.0,
+       0.026476,
+       0.0
+      ],
+      "ball_l": [
+       0.19528,
+       -0.129178,
+       0.012535
+      ],
+      "ball_r": [
+       -0.19528,
+       -0.129178,
+       0.012535
+      ],
+      "calf_l": [
+       0.151726,
+       -0.034531,
+       0.541943
+      ],
+      "calf_r": [
+       -0.151726,
+       -0.034531,
+       0.541943
+      ],
+      "clavicle_l": [
+       0.02741,
+       -0.01249,
+       1.475722
+      ],
+      "clavicle_r": [
+       -0.02741,
+       -0.01249,
+       1.475722
+      ],
+      "foot_l": [
+       0.191449,
+       -0.00804,
+       0.079765
+      ],
+      "foot_r": [
+       -0.191449,
+       -0.00804,
+       0.079765
+      ],
+      "hand_l": [
+       0.491191,
+       -0.183781,
+       1.125682
+      ],
+      "hand_r": [
+       -0.491191,
+       -0.183781,
+       1.125682
+      ],
+      "head": [
+       0.0,
+       -0.036579,
+       1.680003
+      ],
+      "lowerarm_l": [
+       0.362484,
+       -0.021943,
+       1.264365
+      ],
+      "lowerarm_r": [
+       -0.362484,
+       -0.021943,
+       1.264365
+      ],
+      "neck_01": [
+       0.0,
+       0.009709,
+       1.558193
+      ],
+      "pelvis": [
+       0.0,
+       -0.005268,
+       0.97479
+      ],
+      "spine_01": [
+       0.0,
+       0.047493,
+       1.055106
+      ],
+      "spine_02": [
+       0.0,
+       0.024262,
+       1.12425
+      ],
+      "spine_03": [
+       0.0,
+       0.009251,
+       1.222576
+      ],
+      "thigh_l": [
+       0.109535,
+       0.000916,
+       0.959055
+      ],
+      "thigh_r": [
+       -0.109535,
+       0.000916,
+       0.959055
+      ],
+      "upperarm_l": [
+       0.180176,
+       -0.014118,
+       1.458567
+      ],
+      "upperarm_r": [
+       -0.180176,
+       -0.014118,
+       1.458567
+      ]
+     },
+     "natural_height_m": 0.93,
+     "palette": {
+      "cloth": "#6b6152",
+      "faction": "#7c6a4d",
+      "hair": "#15110e",
+      "skin": "#e3b89a"
+     },
+     "pieces": [
+      "hood",
+      "hair_long",
+      "skirt",
+      "eyes"
+     ],
+     "sex": "female",
+     "skin_culled": 649,
+     "tris": 4328,
+     "verts": 2466
+    }
+   }
+  }
+ },
+ "schema_version": 1,
+ "toolchain": {
+  "bpy": "5.3.0",
+  "cpu": {
+   "flags_sha256": "c339bde104692497",
+   "model": "Intel(R) Xeon(R) Processor @ 2.10GHz"
+  },
+  "numpy": "2.5.4",
+  "openexr": "3.5.4",
+  "pillow": "13.0.0",
+  "python": "3.13.18",
+  "scipy": "1.18.1"
+ }
+}

@@ -115,6 +115,34 @@ for o in bpy.data.objects:
     o.data.materials.clear();o.data.materials.append(material)
     for poly in o.data.polygons:poly.use_smooth=True
 
+sys.path.insert(0,str(CHAR/'source/tools/giant/kit'))
+import giant_body as gb
+import mh_data as mh
+if os.name=='nt':
+    mh.MPFB_DIR='\\\\?\\'+str((CHAR/'source/tools/giant/mpfb2').resolve())
+    mh.target_path=lambda rel:os.path.normpath(os.path.join(mh.MPFB_DIR,mh.target_rel(rel)))
+from mathutils.kdtree import KDTree
+bd=gb.BodyData()
+
+# Restore the original anatomical surface at the pectoral/humeral junction.
+# Giantborn compresses up to 75% of its radial depth here; this build retains it.
+rest = bd.verts[:mh.N_BODY_VERTS] * (gb.STAGE1_HEIGHT_M / bd.height)
+full_body = gb.BodyData(proportions={**gb.PROPORTIONS, "deltoids": 0.04})
+restored = full_body.verts[:mh.N_BODY_VERTS] * (gb.STAGE1_HEIGHT_M / bd.height)
+offsets = restored - rest
+from scipy.spatial import cKDTree
+surface = cKDTree(rest)
+
+def sculpt_upper_arms(obj):
+    # The same rest-space map applies to cut edges and nearby wardrobe fabric.
+    for vertex in obj.data.vertices:
+        distances, indices = surface.query(tuple(vertex.co), k=4)
+        influence = 1.0 / np.maximum(distances, 0.00001)**2
+        vertex.co += Vector(np.average(offsets[indices],axis=0,weights=influence))
+    obj.data.update()
+
+for obj in [o for o in bpy.data.objects if o.name in ('Body_Limbs','Body_Torso')]:
+    sculpt_upper_arms(obj)
 character=[o for o in bpy.data.objects if o.type in ('MESH','ARMATURE')]
 sc.frame_set(0)
 bpy.ops.object.select_all(action='DESELECT')
@@ -142,15 +170,8 @@ rig.animation_data.action=bpy.data.actions['idle'];rig.animation_data.action_slo
 
 # Unified quad body for smooth authoring/rendering. Preserve the game's original split meshes
 # in the portable exports above. Rebuild from the exact same anatomical source and weights.
-sys.path.insert(0,str(CHAR/'source/tools/giant/kit'))
-import giant_body as gb
-import mh_data as mh
-if os.name=='nt':
-    mh.MPFB_DIR='\\\\?\\'+str((CHAR/'source/tools/giant/mpfb2').resolve())
-    mh.target_path=lambda rel:os.path.normpath(os.path.join(mh.MPFB_DIR,mh.target_rel(rel)))
-from mathutils.kdtree import KDTree
-bd=gb.BodyData()
 body=gb.build_body_object(bd,'Wanderer_StudioBody',sc.collection,mh.load_weights(),gb.STAGE1_HEIGHT_M/bd.height)
+sculpt_upper_arms(body)
 gb.parent_keep(body,rig);gb.armature_modifier(body,rig,preserve_volume=False)
 body.data.materials.append(skin)
 originals=[o for o in bpy.data.objects if o.type=='MESH' and o.name.startswith('Body_')]

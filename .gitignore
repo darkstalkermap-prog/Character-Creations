@@ -8,3 +8,4 @@ engine/
 *.log
 *.import
 /testing-ground/models/*.png
+!testing-ground/assets/**/*.import

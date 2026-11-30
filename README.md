@@ -4,9 +4,17 @@ A reusable character library and a standalone playable testing ground.
 
 **[Play the testing ground in your browser](https://darkstalkermap-prog.github.io/Character-Creations/)**. Open it in a desktop browser with WebGL 2, then click inside the arena. Use WASD to move, Shift to run and Space to jump. Use the animation menu to inspect individual clips.
 
-[Download the character files and Windows testing ground](https://github.com/darkstalkermap-prog/Character-Creations/releases/tag/v0.1.0).
+[Download the character files and Windows testing ground](https://github.com/darkstalkermap-prog/Character-Creations/releases/tag/v0.2.0).
 
 ![The Wanderer](characters/giantborn-wanderer/previews/wanderer.png)
+
+## Inspect the Giantborn roster
+
+Search by name in the arena, select a character, then click the floor to move. The 80 entries include the portable Wanderer, 16 native giant presets, 29 human model variants, 11 named or generic NPC records, 21 enemy records and two horse appearances. Some entries share a body or movement library. The picker displays the clips available for the selected rig. Toggle shadows, orbit, zoom, or slow an animation to inspect deformation and materials.
+
+The native giants use Giantborn's own appearance renderer. Human roles use the original model, palette and gear libraries. Creatures use their native meshes, textures and motion libraries, with a simplified material preview. Horse and wolf walk/run cycles interpolate their original gait poses. The original procedural movement controllers are preserved in `characters/giantborn-roster/source/` for integration. The lab uses its own movement controller and does not simulate full combat AI, hit reactions, root motion, rider IK or boss encounters. Story-only titan slots do not contain playable models in the source.
+
+Direct links can select an entry using `?character=enemy.stoneback`, `?character=npc.edda`, or any ID in `testing-ground/characters.json`. Source character models and clip libraries are under `testing-ground/assets/`. Regenerate the catalogue using `python tools/import_roster.py PATH_TO_GIANTBORN`, then apply the fitted native giant and wardrobe using `python tools/fit_native_assets.py` with Blender's Python environment before reimporting.
 
 ## First character: Giantborn's Wanderer
 
@@ -18,7 +26,7 @@ Derived from `darkstalkermap-prog/Giantborne-Age-of-Titans` at commit `bb73c37e6
 
 ### Use the character
 
-`characters/giantborn-wanderer/exports/wanderer.glb` is the portable game asset: 71 bones, 28 animation clips, six facial shape controls, embedded PBR textures and a dressed Wanderer appearance. It preserves the source anatomical proportions and height of 3.6576 metres. Skin albedo and normals were newly baked at 2048 x 2048 from the source procedural material, not upscaled from game maps.
+`characters/giantborn-wanderer/exports/wanderer.glb` is the portable game asset: 71 bones, 28 animation clips, six facial shape controls, embedded PBR textures and a dressed Wanderer appearance. The Wanderer stands 3.6576 metres tall. Version 0.2.0 restores the depth of the upper arm at its junction with the chest while preserving the original skeleton and animation clips. Skin albedo and normals were newly baked at 2048 x 2048 from the source procedural material, not upscaled from game maps.
 
 `characters/giantborn-wanderer/authoring/wanderer.blend` is the editable Blender 5.3 scene. It includes a unified quad body, non-destructive subdivision (level 1 in the viewport, level 2 in renders), facial controls, skin microdetail, rig, animations, clothing and a lit studio. Hidden original split body meshes remain available. The studio body uses linear skinning because dual-quaternion skinning deformed this imported rig incorrectly during verification.
 
@@ -72,3 +80,4 @@ After rebuilding, copy the exported GLB into `testing-ground/models/wanderer.glb
 ### Provenance and rights
 
 The original body derives from CC0 MakeHuman/MPFB2 data. Retained notices: `source/tools/giant/mpfb2/LICENSE.md`, `SOURCE.md`, and `source/assets/giant/PROVENANCE.md`. The original project describes its generated work as project-owned with the owner choosing the licence; this library does not grant a new blanket third-party licence. Blender and Godot have their own licences. No paid character assets were added.
+

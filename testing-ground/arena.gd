@@ -12,7 +12,9 @@ var orbiting := false
 var catalogue: Array = []
 var current: Dictionary = {}
 var status: Label
+var character_picker: OptionButton
 var clip_picker: OptionButton
+var playback_speed := 1.0
 var manual_clip := false
 var elapsed := 0.0
 var qa := false
@@ -34,7 +36,17 @@ func _ready() -> void:
 		return
 	catalogue = parsed.characters
 	_build_ui()
-	_load_character(0)
+	var wanted:=""
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("--character="):wanted=arg.trim_prefix("--character=")
+	if OS.has_feature("web"):
+		var query=JavaScriptBridge.eval("new URLSearchParams(window.location.search).get('character')")
+		if query is String:wanted=query
+	var initial:=0
+	for i in catalogue.size():
+		if str(catalogue[i].id)==wanted:initial=i
+	character_picker.select(initial)
+	_load_character(initial)
 	qa_start = player.position
 
 func material(color: Color, metal := 0.0) -> StandardMaterial3D:
@@ -134,8 +146,18 @@ func _build_ui() -> void:
 	title.add_theme_font_size_override("font_size",22)
 	box.add_child(title)
 	var picker := OptionButton.new()
-	for item in catalogue:picker.add_item(item.name)
-	picker.item_selected.connect(_load_character)
+	character_picker=picker
+	var search := LineEdit.new()
+	search.placeholder_text="Find a character..."
+	box.add_child(search)
+	for i in catalogue.size():picker.add_item(catalogue[i].name,i)
+	picker.item_selected.connect(func(i:int):_load_character(picker.get_item_id(i)))
+	search.text_changed.connect(func(query:String):
+		picker.clear()
+		for j in catalogue.size():
+			if query.to_lower() in str(catalogue[j].name).to_lower():picker.add_item(catalogue[j].name,j)
+		picker.disabled=picker.item_count==0
+		if picker.item_count>0:_load_character(picker.get_item_id(0)))
 	box.add_child(picker)
 	var controls := Label.new()
 	controls.text = "WASD · move    Shift · run\nSpace · jump    R · reset\nHold right mouse · orbit\nMouse wheel · zoom    Esc · release"
@@ -158,15 +180,21 @@ func _build_ui() -> void:
 	speed.step = 0.05
 	speed.value = 1
 	speed.value_changed.connect(func(v: float):
+		playback_speed=v
 		if anim:anim.speed_scale=v)
 	box.add_child(speed)
+	var shadows:=CheckButton.new()
+	shadows.text="Cast shadows"
+	shadows.button_pressed=true
+	shadows.toggled.connect(func(on:bool):find_children("*","DirectionalLight3D",true,false)[0].shadow_enabled=on)
+	box.add_child(shadows)
 	status = Label.new()
 	box.add_child(status)
 
 func _load_character(index: int) -> void:
 	if player:
 		remove_child(player)
-		player.queue_free()
+		player.free()
 	current = catalogue[index]
 	player = CharacterBody3D.new()
 	player.floor_snap_length = 0.35
@@ -178,17 +206,13 @@ func _load_character(index: int) -> void:
 	collision.shape = shape
 	collision.position.y = float(current.height)/2
 	player.add_child(collision)
-	var packed := load(str(current.model)) as PackedScene
-	if not packed:
-		push_error("Character model could not be loaded: "+str(current.model))
-		get_tree().quit(1)
-		return
-	visual = packed.instantiate()
+	visual = Node3D.new()
 	player.add_child(visual)
-	anim = visual.find_child("AnimationPlayer",true,false) as AnimationPlayer
+	anim = RosterModel.populate(visual, current)
 	clip_picker.clear()
 	clip_picker.add_item("Automatic locomotion")
 	if anim:
+		anim.speed_scale=playback_speed
 		for clip in anim.get_animation_list():
 			if clip == "RESET":continue
 			clip_picker.add_item(clip)
@@ -204,15 +228,17 @@ func reset_player() -> void:
 	clip_picker.select(0)
 	yaw=0
 	pitch=-0.25
-	distance=9
+	distance=clampf(float(current.height)*2.45,3,60)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
+			get_viewport().gui_release_focus()
 		if event.button_index == MOUSE_BUTTON_RIGHT:
 			orbiting=event.pressed
 			Input.mouse_mode=Input.MOUSE_MODE_CAPTURED if orbiting else Input.MOUSE_MODE_VISIBLE
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP:distance=maxf(2.2,distance-0.5)
-		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:distance=minf(18,distance+0.5)
+		if event.button_index == MOUSE_BUTTON_WHEEL_DOWN:distance=minf(80,distance+1.0)
 	if event is InputEventMouseMotion and orbiting:
 		yaw -= event.relative.x*0.004
 		pitch=clampf(pitch-event.relative.y*0.004,-1.1,0.6)
@@ -225,6 +251,11 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func play_clip(short_name: String) -> void:
 	if not anim:return
+	var mount:=visual.find_child("MountAnimation",true,false) as AnimationPlayer
+	if mount:
+		var gait:=short_name if mount.has_animation(short_name) else "idle"
+		if mount.current_animation!=gait:mount.play(gait,0.16)
+		short_name="seated"
 	for clip in anim.get_animation_list():
 		if clip.get_file()==short_name and anim.current_animation!=clip:
 			anim.play(clip,0.18)
@@ -234,6 +265,7 @@ func _physics_process(delta: float) -> void:
 	if not player:return
 	elapsed += delta
 	var move := Vector2(float(Input.is_physical_key_pressed(KEY_D))-float(Input.is_physical_key_pressed(KEY_A)),float(Input.is_physical_key_pressed(KEY_S))-float(Input.is_physical_key_pressed(KEY_W)))
+	if get_viewport().gui_get_focus_owner() is LineEdit:move=Vector2.ZERO
 	if qa:
 		move=Vector2(0,-1) if elapsed>0.5 and elapsed<2 else Vector2.ZERO
 		if elapsed>1 and not qa_jumped and player.is_on_floor():
@@ -251,7 +283,7 @@ func _physics_process(delta: float) -> void:
 	if direction.length()>0.1:
 		visual.rotation.y=lerp_angle(visual.rotation.y,atan2(direction.x,direction.z),1-exp(-delta*12))
 	if not manual_clip:
-		play_clip("airborne" if not player.is_on_floor() else "run" if direction.length()>0.1 and speed>5 else "walk" if direction.length()>0.1 else "idle")
+		play_clip("airborne" if not player.is_on_floor() else "run" if direction.length()>0.1 and Input.is_physical_key_pressed(KEY_SHIFT) else "walk" if direction.length()>0.1 else "idle")
 	var target := player.position+Vector3(0,float(current.height)*0.63,0)
 	var offset := Vector3(0,0,distance).rotated(Vector3.RIGHT,pitch).rotated(Vector3.UP,yaw)
 	camera.position=target+offset
@@ -259,6 +291,18 @@ func _physics_process(delta: float) -> void:
 	status.text="Height %.2f m · %.1f m/s\n%s · %s" % [float(current.height),Vector2(player.velocity.x,player.velocity.z).length(),"Grounded" if player.is_on_floor() else "Airborne",anim.current_animation if anim else "No animations"]
 	if player.position.y < -10:reset_player()
 	if qa and elapsed>4:
+		for i in catalogue.size():
+			_load_character(i)
+			if not anim or anim.get_animation_list().is_empty():
+				failures.append("Missing clips: "+str(current.id))
+			else:
+				for clip in anim.get_animation_list():
+					var action := anim.get_animation(clip)
+					anim.play(clip)
+					anim.advance(minf(.15,action.length))
+				anim.stop()
+		_load_character(0)
+		print("ROSTER_CHECK ",catalogue.size())
 		if not qa_moved:failures.append("Movement failed")
 		if not qa_jumped or not qa_landed:failures.append("Jump/landing failed")
 		if anim and anim.get_animation_list().size()<28:failures.append("Missing animation clips")

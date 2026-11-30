@@ -1,0 +1,6546 @@
+{
+ "files": {
+  "assets/creatures/horse.glb": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "0e2bc06dcfcf4336c7d5a7a1489e7a1fe28affcb29f746d60c402cd43cc7cf83",
+   "size": 675952,
+   "step": "horse"
+  },
+  "assets/creatures/horse_albedo.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "0045926193c0f22f823007c99421a9f31db0e2780e58d6b8b3fab2a2a0682796",
+   "size": 125230,
+   "step": "horse"
+  },
+  "assets/creatures/horse_normal.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "8bf6ec2196aa7a3ce519121b8a2328d09bd95ba3f8d615b0fd22c5c50e78e8b3",
+   "size": 45153,
+   "step": "horse"
+  },
+  "assets/creatures/horse_orm.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "81ac4dedebbbdec389d58dc0977d292bdf4eb2bbd6927233e70982a26aed64f2",
+   "size": 17498,
+   "step": "horse"
+  },
+  "assets/creatures/horse_poses.glb": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "ddcf75b105efbbc6d75130c665f566e49d1646752797ce40a469b99fc54dc937",
+   "size": 84448,
+   "step": "horse"
+  },
+  "assets/creatures/ogre.glb": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "65a4d46106c70c1f0ebf8f46f0f0af85ebbc375ad0ea3e9bb5c5bb5daf762144",
+   "size": 819008,
+   "step": "ogre"
+  },
+  "assets/creatures/ogre_albedo.png": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "aedb1a894c398b8464ab97735e35e3009a23f084cab3890bb58da13aa12992ae",
+   "size": 169462,
+   "step": "ogre"
+  },
+  "assets/creatures/ogre_clips.glb": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "e71cf369285097d253bb2dd18e90af2aa3e33a62645f771ffa41bcc3ae17fe74",
+   "size": 323384,
+   "step": "ogre"
+  },
+  "assets/creatures/ogre_king.glb": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "34b78862f47a459a0389c686753014f8118404bebb5cd50177058ab350a692a7",
+   "size": 1381712,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_king_albedo.png": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "f6860291dd61c03d719f463dc394cf8279c751182dd4341432e4c9b59278db09",
+   "size": 169178,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_king_clips.glb": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "32e7d7bb2e2d246870e80224b63d451672d704ca6a9eaabb677605d109fa5d1a",
+   "size": 810572,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_king_normal.png": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "35807fed172e98726c3dcf36299af1f94e400ff48d2a781219ac3658646dfb4d",
+   "size": 74050,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_king_orm.png": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "7fa36879d170d84d7d4870fa5f93329bcbb6cff299d74281e51efcce98f683a0",
+   "size": 40312,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_king_wood_albedo.png": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "15dd532cdcf7a8c156b556c46ce1b168bab44013a98c78ae498513d6bc0f4f95",
+   "size": 49470,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_king_wood_normal.png": {
+   "cycles": false,
+   "inputs": "2076f568cbb6427cba661b09ef0c44c099a736f537310aad64f14662eb0fb61d",
+   "sha256": "c92894d41c87a58a455f4bf3d90cd84368156d772f400c014c8ec0ac706b20cb",
+   "size": 90390,
+   "step": "ogre_king"
+  },
+  "assets/creatures/ogre_normal.png": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "ea2385af96e9994e48a3168954d102aeb030a0c2a159c27fc9b86658bd278b1d",
+   "size": 72512,
+   "step": "ogre"
+  },
+  "assets/creatures/ogre_orm.png": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "f9d12bc9c5389934c6b537ee98e0daa515ac1a6fb807360256558abf4022901b",
+   "size": 41456,
+   "step": "ogre"
+  },
+  "assets/creatures/rootwarden.glb": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "4eb70120d25d0d2057298401c5106931ac7ad8d9d1d238140d5ff3297f8a61ad",
+   "size": 1726096,
+   "step": "rootwarden"
+  },
+  "assets/creatures/rootwarden_albedo.png": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "809fbf7f361b96ed029d73e44bd7db0c49c37723e0b771f886588e1c359262e0",
+   "size": 217434,
+   "step": "rootwarden"
+  },
+  "assets/creatures/rootwarden_bark_albedo.png": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "8e39f300206fa842399315837d9759a749d1ce4480a0902571a505d0f5b9460d",
+   "size": 72917,
+   "step": "rootwarden"
+  },
+  "assets/creatures/rootwarden_bark_normal.png": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "b9568659f618ed203bd5e1c1ad35ce083a05e17509318dd992a11a8cc12e4daa",
+   "size": 137449,
+   "step": "rootwarden"
+  },
+  "assets/creatures/rootwarden_clips.glb": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "057a55d3e253b31feebe78e6d7938f1b47af3f6a2e086e7d9c43e8a0065a1af1",
+   "size": 1032372,
+   "step": "rootwarden"
+  },
+  "assets/creatures/rootwarden_normal.png": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "7c1e3afd5aa18ba6ad0d6994f5767aec8a929098562e3ff6003da0643a379033",
+   "size": 82884,
+   "step": "rootwarden"
+  },
+  "assets/creatures/rootwarden_orm.png": {
+   "cycles": false,
+   "inputs": "f71fdd83b6ed10567837fc9fb262cafb6d51c1812b268798aa783b0fda4f35bc",
+   "sha256": "5ddf7a3982991bf3f1e9a7fc3da63702b7462e599baec8ed2e8547a357b9f205",
+   "size": 25811,
+   "step": "rootwarden"
+  },
+  "assets/creatures/stoneback.glb": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "98b17b7fa28e1e6c94a40890609c948154cb856dedeb58694606fef66b2564e7",
+   "size": 1421696,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_albedo.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "93a8003b90641aed27aefe1bc5bd9fab39bdd96219ea9afa39b71fbb68683c8f",
+   "size": 174451,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_bark_albedo.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "b848ac03f7c3024c28e7a66888c6844060156ff55301c71bf43c218142922c4b",
+   "size": 56248,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_bark_normal.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "9839e2b3c7a14b4363f9b89b300ff110463c93fe6745bb2261de86a9a702d73d",
+   "size": 152983,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_clips.glb": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "b26a82a28e50fe2179c7663ef1b9d3f7b764a6b5561ed25cd9d4183ee78b5a09",
+   "size": 851020,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_normal.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "ae2af09855e0475b308b07169dcaa80f2a878c2247d4d10d665a91e66cd0dac8",
+   "size": 68863,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_orm.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "21f8911f8ba4c5999ec5b3058ab990d38137a8889bcd3aa1ef487e7174d2a5b4",
+   "size": 30637,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_stone_albedo.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "02358c8ca630d71453a127878dd493dea138712494cf0d63a3857460a61977a5",
+   "size": 73593,
+   "step": "stoneback"
+  },
+  "assets/creatures/stoneback_stone_normal.png": {
+   "cycles": false,
+   "inputs": "e2e637bd1a1515b902de86ee66104695dc19bdcb38863d9b5764f4d4cd94aba5",
+   "sha256": "f3df4468670ace4d3b690e6c9fa90a1ac385250234940573b7894a1fd8b4b7f9",
+   "size": 128378,
+   "step": "stoneback"
+  },
+  "assets/creatures/troll.glb": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "0475eee3956d37277ae5a0ca812d31278e0ff7b659a07142461e57d67528a801",
+   "size": 1478804,
+   "step": "troll"
+  },
+  "assets/creatures/troll_albedo.png": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "f87ce305aa1a5beeda839cfb68b2a77ae0ffabf71cca33015d899aea27f8a765",
+   "size": 194267,
+   "step": "troll"
+  },
+  "assets/creatures/troll_clips.glb": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "180098468950dc05db0cdd64e829afee56fa0c98adf510c367d25f361e01faef",
+   "size": 323020,
+   "step": "troll"
+  },
+  "assets/creatures/troll_normal.png": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "fe4455030badef848fd6004267c82af3086a2285008cd28662f5746fb8edc4fa",
+   "size": 71673,
+   "step": "troll"
+  },
+  "assets/creatures/troll_orm.png": {
+   "cycles": false,
+   "inputs": "38dbf0a6f848dddfde73a88747f92ac74d9efc5598267f5d3448f880952502a5",
+   "sha256": "1a790c485ddb57ed0b73c24fbecd5fae099e55bf29caf23e6232c8bf53c4394d",
+   "size": 40692,
+   "step": "troll"
+  },
+  "assets/creatures/wolf.glb": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "357f480a7a950b231da1562dc9b158046ee0f8641f002fc1019230eaf4c90a5c",
+   "size": 428356,
+   "step": "wolf"
+  },
+  "assets/creatures/wolf_albedo.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "875b89ba7ef9c181ec90aaaf658bf95946c0e9077a15401b6597e5ff0584afd3",
+   "size": 126581,
+   "step": "wolf"
+  },
+  "assets/creatures/wolf_fur.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "bce6ea23e20db2ae0e30210a2ce99bad3573dbf70c43933135c7fdae2298d509",
+   "size": 41037,
+   "step": "wolf"
+  },
+  "assets/creatures/wolf_normal.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "20a12c113f9b7bac2441f0df8502b138b6712e2ebecdb2fa200f7ffd5a5bf037",
+   "size": 53772,
+   "step": "wolf"
+  },
+  "assets/creatures/wolf_orm.png": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "72615347c1795786aa89e53a82515dfa8322636a6f7f7600d7e52fdf28e8eb53",
+   "size": 14791,
+   "step": "wolf"
+  },
+  "assets/creatures/wolf_poses.glb": {
+   "cycles": false,
+   "inputs": "272a1c2aaff84ec9ee8e82a477c13dff408d28063b322a6bbfd06274cb1e4ca5",
+   "sha256": "8c057901e7509f6fe9c2a4e06ad40844164d61b026e310d5427199b62c9a8a83",
+   "size": 104060,
+   "step": "wolf"
+  }
+ },
+ "generated_by": "tools/giant/build_people.py",
+ "horse": {
+  "atlas": {
+   "albedo_alpha": "the strands' coverage (the mane and the tail): alpha scissor",
+   "albedo_px": 512,
+   "materials": {
+    "coat": {
+     "band": "skin",
+     "roughness": 0.55
+    },
+    "eye": {
+     "band": "none",
+     "roughness": 0.36
+    },
+    "faction": {
+     "band": "faction",
+     "roughness": 0.85
+    },
+    "hair": {
+     "band": "hair",
+     "roughness": 0.6
+    },
+    "hoof": {
+     "band": "none",
+     "roughness": 0.42
+    },
+    "leather": {
+     "band": "none",
+     "roughness": 0.55
+    },
+    "metal": {
+     "band": "none",
+     "roughness": 0.35
+    },
+    "points": {
+     "band": "hair",
+     "roughness": 0.58
+    },
+    "white": {
+     "band": "none",
+     "roughness": 0.6
+    }
+   },
+   "normal_px": 256,
+   "orm_px": 256,
+   "rects": {
+    "body": [
+     0.0,
+     0.25,
+     0.75,
+     1.0
+    ],
+    "caparison": [
+     0.0,
+     0.0,
+     0.75,
+     0.25
+    ],
+    "eye": [
+     0.75,
+     0.375,
+     1.0,
+     0.5
+    ],
+    "hair": [
+     0.75,
+     0.75,
+     1.0,
+     1.0
+    ],
+    "leather": [
+     0.75,
+     0.5,
+     1.0,
+     0.75
+    ],
+    "metal": [
+     0.75,
+     0.25,
+     1.0,
+     0.375
+    ]
+   }
+  },
+  "body_closed": true,
+  "bones": [
+   "Root",
+   "pelvis",
+   "spine_01",
+   "spine_02",
+   "neck",
+   "head",
+   "jaw",
+   "tail_01",
+   "tail_02",
+   "fore_upper_l",
+   "fore_lower_l",
+   "fore_cannon_l",
+   "fore_foot_l",
+   "fore_upper_r",
+   "fore_lower_r",
+   "fore_cannon_r",
+   "fore_foot_r",
+   "hind_upper_l",
+   "hind_lower_l",
+   "hind_cannon_l",
+   "hind_foot_l",
+   "hind_upper_r",
+   "hind_lower_r",
+   "hind_cannon_r",
+   "hind_foot_r"
+  ],
+  "dense": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "step_m": 0.012
+  },
+  "landmarks": {
+   "bit_l": [
+    0.084145,
+    1.507859,
+    1.440093
+   ],
+   "bit_r": [
+    -0.084145,
+    1.507859,
+    1.440093
+   ],
+   "eyes": [
+    [
+     0.105,
+     1.831342,
+     1.271016
+    ],
+    [
+     -0.105,
+     1.831342,
+     1.271016
+    ]
+   ],
+   "saddle_seat": {
+    "bone": "spine_01",
+    "position": [
+     0.0,
+     1.608,
+     0.16
+    ]
+   },
+   "soles": {
+    "fore_l": [
+     0.145,
+     0.0,
+     0.595
+    ],
+    "fore_r": [
+     -0.145,
+     0.0,
+     0.595
+    ],
+    "hind_l": [
+     0.145,
+     0.0,
+     -0.64
+    ],
+    "hind_r": [
+     -0.145,
+     0.0,
+     -0.64
+    ]
+   }
+  },
+  "measures": {
+   "height_m": 2.122951,
+   "length_m": 2.484115,
+   "width_m": 0.615022,
+   "withers_m": 1.596165
+  },
+  "parents": {
+   "Root": "",
+   "fore_cannon_l": "fore_lower_l",
+   "fore_cannon_r": "fore_lower_r",
+   "fore_foot_l": "fore_cannon_l",
+   "fore_foot_r": "fore_cannon_r",
+   "fore_lower_l": "fore_upper_l",
+   "fore_lower_r": "fore_upper_r",
+   "fore_upper_l": "spine_02",
+   "fore_upper_r": "spine_02",
+   "head": "neck",
+   "hind_cannon_l": "hind_lower_l",
+   "hind_cannon_r": "hind_lower_r",
+   "hind_foot_l": "hind_cannon_l",
+   "hind_foot_r": "hind_cannon_r",
+   "hind_lower_l": "hind_upper_l",
+   "hind_lower_r": "hind_upper_r",
+   "hind_upper_l": "pelvis",
+   "hind_upper_r": "pelvis",
+   "jaw": "head",
+   "neck": "spine_02",
+   "pelvis": "Root",
+   "spine_01": "pelvis",
+   "spine_02": "spine_01",
+   "tail_01": "pelvis",
+   "tail_02": "tail_01"
+  },
+  "pose_order": [
+   "stand",
+   "trot_reach_left",
+   "trot_reach_right",
+   "gallop_extended",
+   "gallop_gathered"
+  ],
+  "poses": {
+   "gallop_extended": {
+    "lowest_m": 0.012662,
+    "soles_m": {
+     "fore_l": 0.191096,
+     "fore_r": 0.052108,
+     "hind_l": 0.114793,
+     "hind_r": 0.066317
+    },
+    "stretch_p99": {
+     "shoulder": 1.572212,
+     "stifle": 1.59741
+    },
+    "volume_ratio": 1.041097
+   },
+   "gallop_gathered": {
+    "lowest_m": 0.139711,
+    "soles_m": {
+     "fore_l": 0.861367,
+     "fore_r": 0.546458,
+     "hind_l": 0.204789,
+     "hind_r": 0.156361
+    },
+    "stretch_p99": {
+     "shoulder": 1.037534,
+     "stifle": 1.066358
+    },
+    "volume_ratio": 0.979081
+   },
+   "stand": {
+    "lowest_m": -9.3e-05,
+    "soles_m": {
+     "fore_l": 0.0,
+     "fore_r": 0.0,
+     "hind_l": 0.0,
+     "hind_r": 0.0
+    },
+    "stretch_p99": {
+     "shoulder": 1.0,
+     "stifle": 1.0
+    },
+    "volume_ratio": 1.0
+   },
+   "trot_reach_left": {
+    "lowest_m": -0.030256,
+    "soles_m": {
+     "fore_l": 0.01824,
+     "fore_r": 0.458818,
+     "hind_l": 0.01258,
+     "hind_r": 0.021755
+    },
+    "stretch_p99": {
+     "shoulder": 1.283209,
+     "stifle": 1.259742
+    },
+    "volume_ratio": 1.007802
+   },
+   "trot_reach_right": {
+    "lowest_m": -0.033315,
+    "soles_m": {
+     "fore_l": 0.458818,
+     "fore_r": 0.01824,
+     "hind_l": 0.021755,
+     "hind_r": 0.01258
+    },
+    "stretch_p99": {
+     "shoulder": 1.366006,
+     "stifle": 1.254437
+    },
+    "volume_ratio": 1.007515
+   }
+  },
+  "preview_palette": {
+   "cloth": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "faction": [
+    0.62,
+    0.13,
+    0.1
+   ],
+   "hair": [
+    0.07,
+    0.06,
+    0.05
+   ],
+   "skin": [
+    0.4,
+    0.2,
+    0.1
+   ]
+  },
+  "stirrups": {
+   "housing_x_max_m": 0.302992,
+   "irons_x_min_m": 0.314992
+  },
+  "triangles": {
+   "body": 4670,
+   "caparison": 256,
+   "eyes": 60,
+   "horse": 5144,
+   "horse_tacked": 5990,
+   "irons": 72,
+   "mane": 302,
+   "saddle": 400,
+   "straps": 118,
+   "tail": 112
+  },
+  "vertices": {
+   "body": 2337,
+   "caparison": 153,
+   "eyes": 42,
+   "irons": 80,
+   "mane": 388,
+   "saddle": 200,
+   "straps": 132,
+   "tail": 128
+  }
+ },
+ "index": {
+  "horse": {
+   "albedo": "res://assets/creatures/horse_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bands": {
+    "coat": {
+     "band": "skin",
+     "roughness": 0.55
+    },
+    "eye": {
+     "band": "none",
+     "roughness": 0.36
+    },
+    "faction": {
+     "band": "faction",
+     "roughness": 0.85
+    },
+    "hair": {
+     "band": "hair",
+     "roughness": 0.6
+    },
+    "hoof": {
+     "band": "none",
+     "roughness": 0.42
+    },
+    "leather": {
+     "band": "none",
+     "roughness": 0.55
+    },
+    "metal": {
+     "band": "none",
+     "roughness": 0.35
+    },
+    "points": {
+     "band": "hair",
+     "roughness": 0.58
+    },
+    "white": {
+     "band": "none",
+     "roughness": 0.6
+    }
+   },
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "neck",
+    "head",
+    "jaw",
+    "tail_01",
+    "tail_02",
+    "fore_upper_l",
+    "fore_lower_l",
+    "fore_cannon_l",
+    "fore_foot_l",
+    "fore_upper_r",
+    "fore_lower_r",
+    "fore_cannon_r",
+    "fore_foot_r",
+    "hind_upper_l",
+    "hind_lower_l",
+    "hind_cannon_l",
+    "hind_foot_l",
+    "hind_upper_r",
+    "hind_lower_r",
+    "hind_cannon_r",
+    "hind_foot_r"
+   ],
+   "landmarks": {
+    "bit_l": [
+     0.084145,
+     1.507859,
+     1.440093
+    ],
+    "bit_r": [
+     -0.084145,
+     1.507859,
+     1.440093
+    ],
+    "eyes": [
+     [
+      0.105,
+      1.831342,
+      1.271016
+     ],
+     [
+      -0.105,
+      1.831342,
+      1.271016
+     ]
+    ],
+    "saddle_seat": {
+     "bone": "spine_01",
+     "position": [
+      0.0,
+      1.608,
+      0.16
+     ]
+    },
+    "soles": {
+     "fore_l": [
+      0.145,
+      0.0,
+      0.595
+     ],
+     "fore_r": [
+      -0.145,
+      0.0,
+      0.595
+     ],
+     "hind_l": [
+      0.145,
+      0.0,
+      -0.64
+     ],
+     "hind_r": [
+      -0.145,
+      0.0,
+      -0.64
+     ]
+    }
+   },
+   "meshes": {
+    "bare": "horse",
+    "tacked": "horse_tacked"
+   },
+   "normal": "res://assets/creatures/horse_normal.png",
+   "orm": "res://assets/creatures/horse_orm.png",
+   "poses": "res://assets/creatures/horse_poses.glb",
+   "poses_order": [
+    "stand",
+    "trot_reach_left",
+    "trot_reach_right",
+    "gallop_extended",
+    "gallop_gathered"
+   ],
+   "scene": "res://assets/creatures/horse.glb",
+   "tris_max": 6000,
+   "used_by": [
+    "enemy.cavalry (P62)"
+   ]
+  },
+  "ogre": {
+   "albedo": "res://assets/creatures/ogre_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "head",
+    "clavicle_l",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "clavicle_r",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r"
+   ],
+   "clips": "res://assets/creatures/ogre_clips.glb",
+   "clips_order": [
+    "brace",
+    "death",
+    "grip_l",
+    "grip_r",
+    "idle",
+    "roar",
+    "run",
+    "slam",
+    "walk"
+   ],
+   "gear": {
+    "ogre_king": {
+     "game_height_m": 8.5,
+     "game_scale": 2.5,
+     "node": "ogre_king_gear",
+     "on": "ogre",
+     "pieces": [
+      "hide_mantle",
+      "war_belt",
+      "crown"
+     ],
+     "tris": 2848
+    }
+   },
+   "normal": "res://assets/creatures/ogre_normal.png",
+   "orm": "res://assets/creatures/ogre_orm.png",
+   "scene": "res://assets/creatures/ogre.glb",
+   "tris_max": 9000,
+   "used_by": [
+    "enemy.ogre",
+    "enemy.ogre_king (with the ogre_king gear, x 2.5)"
+   ],
+   "variants": {
+    "ogre": {
+     "far": "ogre_far",
+     "game_height_m": 3.4,
+     "game_scale": 1.0,
+     "grip_axis_l": [
+      -0.075243,
+      0.303852,
+      0.949745
+     ],
+     "grip_axis_r": [
+      0.07524,
+      0.303851,
+      0.949745
+     ],
+     "grip_local_l": [
+      0.059034,
+      0.316539,
+      -0.038161
+     ],
+     "grip_local_r": [
+      -0.059035,
+      0.316538,
+      -0.03816
+     ],
+     "node": "ogre",
+     "reach_bands": {
+      "ogre": {
+       "arm_m": 1.12,
+       "need_m": 1.580504,
+       "ok": true,
+       "pivot_m": [
+        0.88,
+        2.62,
+        0.0
+       ],
+       "pivot_to_shoulder_m": 0.460504,
+       "ratio": 1.015726,
+       "reach_m": 1.605359,
+       "scale": 1.0,
+       "shoulder_m": [
+        0.605369,
+        0.274526,
+        2.867543
+       ]
+      },
+      "ogre_king": {
+       "arm_m": 2.8,
+       "need_m": 3.95126,
+       "ok": true,
+       "pivot_m": [
+        2.2,
+        6.55,
+        0.0
+       ],
+       "pivot_to_shoulder_m": 1.15126,
+       "ratio": 1.015726,
+       "reach_m": 4.013397,
+       "scale": 2.5,
+       "shoulder_m": [
+        1.513424,
+        0.686315,
+        7.168856
+       ]
+      }
+     }
+    }
+   }
+  },
+  "ogre_king": {
+   "albedo": "res://assets/creatures/ogre_king_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "head",
+    "clavicle_l",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "clavicle_r",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r"
+   ],
+   "clip_keys": {
+    "combo_a": [
+     0.0,
+     0.5,
+     0.8,
+     1.0,
+     1.4
+    ],
+    "combo_b": [
+     0.0,
+     0.5,
+     0.8,
+     1.0,
+     2.0
+    ],
+    "death_drop": 0.5,
+    "kneel_hit": 0.55,
+    "slam": [
+     0.0,
+     1.2,
+     1.5,
+     1.65,
+     3.3
+    ]
+   },
+   "clips": "res://assets/creatures/ogre_king_clips.glb",
+   "clips_order": [
+    "charge",
+    "charge_run",
+    "combo_a",
+    "combo_b",
+    "death",
+    "idle",
+    "kneel",
+    "reel",
+    "rise",
+    "roar",
+    "run",
+    "slam",
+    "walk"
+   ],
+   "detail_tile_m": {
+    "wood": 1.6
+   },
+   "normal": "res://assets/creatures/ogre_king_normal.png",
+   "orm": "res://assets/creatures/ogre_king_orm.png",
+   "pieces": {
+    "chain_belt": {
+     "bone": "pelvis",
+     "helmets": 5,
+     "links": 26,
+     "material": "wood",
+     "node": "chain_belt",
+     "tris": 1980,
+     "trophy": false
+    },
+    "ram": {
+     "bone": "hand_r",
+     "grip_r_m": 0.080853,
+     "head_local": [
+      0.719034,
+      2.256114,
+      4.504378
+     ],
+     "head_r_m": 0.324,
+     "length_m": 5.85,
+     "material": "wood",
+     "node": "ram",
+     "tris": 832,
+     "trophy": false
+    },
+    "trophy_bell": {
+     "bone": "spine_01",
+     "bottom_m": 4.457629,
+     "front_m": -0.670003,
+     "material": "wood",
+     "node": "trophy_bell",
+     "top_m": 5.994612,
+     "tris": 1260,
+     "trophy": true
+    },
+    "trophy_crown": {
+     "bone": "head",
+     "material": "wood",
+     "node": "trophy_crown",
+     "points": 7,
+     "ring_centre_m": [
+      0.0,
+      -0.816444,
+      8.2
+     ],
+     "top_m": 9.033005,
+     "tris": 608,
+     "trophy": true
+    },
+    "trophy_keg": {
+     "bone": "spine_01",
+     "centre_m": [
+      0.0,
+      0.899941,
+      5.18581
+     ],
+     "material": "wood",
+     "node": "trophy_keg",
+     "radius_m": 0.5,
+     "tris": 672,
+     "trophy": true
+    },
+    "trophy_wheel_l": {
+     "bone": "upperarm_l",
+     "hub_m": [
+      1.415694,
+      -0.365735,
+      7.985625
+     ],
+     "material": "wood",
+     "node": "trophy_wheel_l",
+     "radius_m": 0.95,
+     "tris": 976,
+     "trophy": true
+    },
+    "trophy_wheel_r": {
+     "bone": "upperarm_r",
+     "hub_m": [
+      -1.415691,
+      -0.365738,
+      7.985632
+     ],
+     "material": "wood",
+     "node": "trophy_wheel_r",
+     "radius_m": 0.95,
+     "tris": 976,
+     "trophy": true
+    }
+   },
+   "scene": "res://assets/creatures/ogre_king.glb",
+   "tris_max": 9000,
+   "trophies": [
+    "trophy_crown",
+    "trophy_bell",
+    "trophy_wheel_l",
+    "trophy_wheel_r",
+    "trophy_keg"
+   ],
+   "used_by": [
+    "enemy.ogre_king (B2: OgreKingRig)",
+    "tools/ogre_king_stills.gd"
+   ],
+   "variants": {
+    "ogre_king": {
+     "far": "ogre_king_far",
+     "game_height_m": 8.5,
+     "game_scale": 1.0,
+     "grip_axis_l": [
+      -0.175292,
+      0.307877,
+      0.935136
+     ],
+     "grip_axis_r": [
+      0.175292,
+      0.307877,
+      0.935138
+     ],
+     "grip_local_l": [
+      0.1399,
+      0.747514,
+      -0.077793
+     ],
+     "grip_local_r": [
+      -0.139898,
+      0.747515,
+      -0.077797
+     ],
+     "height_with_crown_m": 9.033005,
+     "node": "ogre_king"
+    }
+   },
+   "wood_albedo": "res://assets/creatures/ogre_king_wood_albedo.png",
+   "wood_normal": "res://assets/creatures/ogre_king_wood_normal.png"
+  },
+  "rootwarden": {
+   "albedo": "res://assets/creatures/rootwarden_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bark_albedo": "res://assets/creatures/rootwarden_bark_albedo.png",
+   "bark_normal": "res://assets/creatures/rootwarden_bark_normal.png",
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "head",
+    "clavicle_l",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "clavicle_r",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r"
+   ],
+   "clip_keys": {
+    "erupt": [
+     0.0,
+     0.75,
+     1.05,
+     1.4,
+     2.0
+    ],
+    "hurl": [
+     0.0,
+     0.55,
+     0.8,
+     1.0,
+     1.3333333333333333
+    ],
+    "hurl_release": 0.8,
+    "kneel_hit": 0.55,
+    "lash": [
+     0.0,
+     0.7,
+     1.0,
+     1.3,
+     1.8
+    ],
+    "rip_grip": 0.7,
+    "snare": [
+     0.0,
+     0.55,
+     0.8,
+     1.1,
+     1.6
+    ],
+    "stomp": [
+     0.0,
+     0.5,
+     0.75,
+     0.95,
+     1.3333333333333333
+    ],
+    "uproot_tear": 1.1
+   },
+   "clips": "res://assets/creatures/rootwarden_clips.glb",
+   "clips_order": [
+    "death",
+    "dormant",
+    "erupt",
+    "hurl",
+    "idle",
+    "kneel",
+    "lash",
+    "reel",
+    "rip",
+    "rise",
+    "roar",
+    "run",
+    "snare",
+    "stomp",
+    "uproot",
+    "walk"
+   ],
+   "detail_tile_m": {
+    "bark": [
+     2.0,
+     3.2
+    ]
+   },
+   "glow_alpha": 0.35,
+   "normal": "res://assets/creatures/rootwarden_normal.png",
+   "orm": "res://assets/creatures/rootwarden_orm.png",
+   "pieces": {
+    "antlers": {
+     "bone": "head",
+     "material": "bark",
+     "node": "antlers",
+     "plate": false,
+     "sap": false,
+     "top_m": 23.565887,
+     "tris": 1728
+    },
+    "bark_back": {
+     "body_vertices": 916,
+     "bone": "spine_03",
+     "centre_m": [
+      0.055367,
+      1.389994,
+      16.791129
+     ],
+     "fungi": 3,
+     "layers": 2,
+     "material": "bark",
+     "node": "bark_back",
+     "plate": true,
+     "sap": false,
+     "thick_m": 0.58,
+     "tris": 962
+    },
+    "bark_forearm_r": {
+     "body_vertices": 1550,
+     "bone": "lowerarm_r",
+     "centre_m": [
+      -5.88626,
+      -1.39572,
+      14.168577
+     ],
+     "fungi": 0,
+     "layers": 1,
+     "material": "bark",
+     "node": "bark_forearm_r",
+     "plate": true,
+     "sap": false,
+     "thick_m": 0.4,
+     "tris": 520
+    },
+    "bark_knot": {
+     "body_vertices": 471,
+     "bone": "lowerarm_l",
+     "centre_m": [
+      6.277339,
+      -1.280904,
+      14.463672
+     ],
+     "fungi": 0,
+     "layers": 1,
+     "material": "bark",
+     "node": "bark_knot",
+     "plate": true,
+     "sap": false,
+     "thick_m": 1.15,
+     "tris": 619
+    },
+    "bark_shin_l": {
+     "body_vertices": 408,
+     "bone": "calf_l",
+     "centre_m": [
+      2.077147,
+      -0.910266,
+      5.326153
+     ],
+     "fungi": 1,
+     "layers": 1,
+     "material": "bark",
+     "node": "bark_shin_l",
+     "plate": true,
+     "sap": false,
+     "thick_m": 0.46,
+     "tris": 553
+    },
+    "bark_shin_r": {
+     "body_vertices": 402,
+     "bone": "calf_r",
+     "centre_m": [
+      -2.022992,
+      -0.887046,
+      5.577165
+     ],
+     "fungi": 1,
+     "layers": 1,
+     "material": "bark",
+     "node": "bark_shin_r",
+     "plate": true,
+     "sap": false,
+     "thick_m": 0.46,
+     "tris": 554
+    },
+    "bark_shoulder_l": {
+     "body_vertices": 819,
+     "bone": "upperarm_l",
+     "centre_m": [
+      2.207483,
+      -0.472999,
+      18.302178
+     ],
+     "fungi": 2,
+     "layers": 2,
+     "material": "bark",
+     "node": "bark_shoulder_l",
+     "plate": true,
+     "sap": false,
+     "thick_m": 0.44,
+     "tris": 808
+    },
+    "bark_shoulder_r": {
+     "body_vertices": 821,
+     "bone": "upperarm_r",
+     "centre_m": [
+      -2.219082,
+      -0.52926,
+      18.280741
+     ],
+     "fungi": 2,
+     "layers": 2,
+     "material": "bark",
+     "node": "bark_shoulder_r",
+     "plate": true,
+     "sap": false,
+     "thick_m": 0.44,
+     "tris": 808
+    },
+    "roots": {
+     "bone": "hand_l",
+     "material": "bark",
+     "node": "roots",
+     "plate": false,
+     "roots": 9,
+     "sap": false,
+     "tip_local": [
+      -0.921391,
+      10.578133,
+      -2.873258
+     ],
+     "trail_m": 11.0,
+     "tris": 2008
+    },
+    "sap_bark_back": {
+     "bone": "spine_03",
+     "material": "bark",
+     "node": "sap_bark_back",
+     "plate": "bark_back",
+     "sap": true,
+     "tris": 160
+    },
+    "sap_bark_forearm_r": {
+     "bone": "lowerarm_r",
+     "material": "bark",
+     "node": "sap_bark_forearm_r",
+     "plate": "bark_forearm_r",
+     "sap": true,
+     "tris": 159
+    },
+    "sap_bark_knot": {
+     "bone": "lowerarm_l",
+     "material": "bark",
+     "node": "sap_bark_knot",
+     "plate": "bark_knot",
+     "sap": true,
+     "tris": 159
+    },
+    "sap_bark_shin_l": {
+     "bone": "calf_l",
+     "material": "bark",
+     "node": "sap_bark_shin_l",
+     "plate": "bark_shin_l",
+     "sap": true,
+     "tris": 159
+    },
+    "sap_bark_shin_r": {
+     "bone": "calf_r",
+     "material": "bark",
+     "node": "sap_bark_shin_r",
+     "plate": "bark_shin_r",
+     "sap": true,
+     "tris": 160
+    },
+    "sap_bark_shoulder_l": {
+     "bone": "upperarm_l",
+     "material": "bark",
+     "node": "sap_bark_shoulder_l",
+     "plate": "bark_shoulder_l",
+     "sap": true,
+     "tris": 160
+    },
+    "sap_bark_shoulder_r": {
+     "bone": "upperarm_r",
+     "material": "bark",
+     "node": "sap_bark_shoulder_r",
+     "plate": "bark_shoulder_r",
+     "sap": true,
+     "tris": 160
+    },
+    "tree": {
+     "bone": "hand_r",
+     "foot_local": [
+      -1.546965,
+      0.192763,
+      -4.333532
+     ],
+     "head_local": [
+      1.909919,
+      4.164064,
+      7.552539
+     ],
+     "length_m": 13.0,
+     "material": "bark",
+     "node": "tree",
+     "plate": false,
+     "sap": false,
+     "tris": 1340
+    }
+   },
+   "plates": [
+    "bark_shoulder_l",
+    "bark_shoulder_r",
+    "bark_back",
+    "bark_forearm_r",
+    "bark_shin_l",
+    "bark_shin_r",
+    "bark_knot"
+   ],
+   "scene": "res://assets/creatures/rootwarden.glb",
+   "tris_max": 9000,
+   "used_by": [
+    "enemy.rootwarden (B3: RootwardenRig)",
+    "tools/rootwarden_stills.gd"
+   ],
+   "variants": {
+    "rootwarden": {
+     "far": "rootwarden_far",
+     "game_height_m": 21.3,
+     "game_scale": 1.0,
+     "grip_axis_l": [
+      -0.265911,
+      0.305486,
+      0.914316
+     ],
+     "grip_axis_r": [
+      0.265914,
+      0.305485,
+      0.914313
+     ],
+     "grip_local_l": [
+      0.323757,
+      1.597996,
+      -0.127706
+     ],
+     "grip_local_r": [
+      -0.32376,
+      1.597993,
+      -0.127692
+     ],
+     "height_with_antlers_m": 23.565887,
+     "node": "rootwarden"
+    }
+   },
+   "weak_points": {
+    "bark_back": "back",
+    "bark_forearm_r": "forearm_r",
+    "bark_knot": "knot",
+    "bark_shin_l": "shin_l",
+    "bark_shin_r": "shin_r",
+    "bark_shoulder_l": "shoulder_l",
+    "bark_shoulder_r": "shoulder_r"
+   }
+  },
+  "stoneback": {
+   "albedo": "res://assets/creatures/stoneback_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bark_albedo": "res://assets/creatures/stoneback_bark_albedo.png",
+   "bark_normal": "res://assets/creatures/stoneback_bark_normal.png",
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "head",
+    "clavicle_l",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "clavicle_r",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r"
+   ],
+   "clips": "res://assets/creatures/stoneback_clips.glb",
+   "clips_order": [
+    "charge",
+    "charge_run",
+    "death",
+    "idle",
+    "kneel",
+    "overhead",
+    "reel",
+    "release",
+    "rip",
+    "rise",
+    "roar",
+    "run",
+    "smash",
+    "sweep",
+    "throw",
+    "walk"
+   ],
+   "detail_tile_m": {
+    "bark": [
+     2.4,
+     4.0
+    ],
+    "stone": 3.4
+   },
+   "normal": "res://assets/creatures/stoneback_normal.png",
+   "orm": "res://assets/creatures/stoneback_orm.png",
+   "pieces": {
+    "boulder": {
+     "material": "stone",
+     "node": "boulder",
+     "tris": 320
+    },
+    "club": {
+     "handle_r_m": 0.150188,
+     "head_local": [
+      2.221203,
+      3.683557,
+      6.600797
+     ],
+     "length_m": 9.625,
+     "material": "bark",
+     "node": "club",
+     "root_ball_r_m": 1.5,
+     "tris": 2270
+    },
+    "plate_back": {
+     "bands": 2,
+     "body_vertices": 920,
+     "centre_m": [
+      0.176175,
+      1.533606,
+      13.8174
+     ],
+     "material": "stone",
+     "node": "plate_back",
+     "slabs": 2,
+     "thick_m": 0.62,
+     "tris": 640,
+     "weak_point": "back"
+    },
+    "plate_brow": {
+     "bands": 1,
+     "body_vertices": 508,
+     "centre_m": [
+      0.013257,
+      -1.277162,
+      17.453585
+     ],
+     "material": "stone",
+     "node": "plate_brow",
+     "slabs": 1,
+     "thick_m": 0.18,
+     "tris": 319,
+     "weak_point": "brow"
+    },
+    "plate_forearm_l": {
+     "bands": 2,
+     "body_vertices": 144,
+     "centre_m": [
+      5.456641,
+      -1.2744,
+      11.731156
+     ],
+     "material": "stone",
+     "node": "plate_forearm_l",
+     "slabs": 1,
+     "thick_m": 0.34,
+     "tris": 260
+    },
+    "plate_forearm_r": {
+     "bands": 2,
+     "body_vertices": 201,
+     "centre_m": [
+      -5.317916,
+      -1.276412,
+      11.916441
+     ],
+     "material": "stone",
+     "node": "plate_forearm_r",
+     "slabs": 1,
+     "thick_m": 0.34,
+     "tris": 260
+    },
+    "plate_shin_l": {
+     "bands": 2,
+     "body_vertices": 158,
+     "centre_m": [
+      1.898721,
+      -0.613217,
+      3.548927
+     ],
+     "material": "stone",
+     "node": "plate_shin_l",
+     "slabs": 1,
+     "thick_m": 0.4,
+     "tris": 269
+    },
+    "plate_shin_r": {
+     "bands": 2,
+     "body_vertices": 216,
+     "centre_m": [
+      -2.024656,
+      -0.601383,
+      3.408952
+     ],
+     "material": "stone",
+     "node": "plate_shin_r",
+     "slabs": 1,
+     "thick_m": 0.4,
+     "tris": 270
+    },
+    "plate_shoulder_l": {
+     "bands": 1,
+     "body_vertices": 306,
+     "centre_m": [
+      2.570997,
+      -0.246555,
+      15.684358
+     ],
+     "material": "stone",
+     "node": "plate_shoulder_l",
+     "slabs": 2,
+     "thick_m": 0.38,
+     "tris": 460,
+     "weak_point": "shoulder_l"
+    },
+    "plate_shoulder_r": {
+     "bands": 1,
+     "body_vertices": 212,
+     "centre_m": [
+      -2.415684,
+      -0.479197,
+      15.809718
+     ],
+     "material": "stone",
+     "node": "plate_shoulder_r",
+     "slabs": 2,
+     "thick_m": 0.38,
+     "tris": 459,
+     "weak_point": "shoulder_r"
+    },
+    "shackles": {
+     "material": "body",
+     "node": "shackles",
+     "tris": 1560
+    }
+   },
+   "plates": [
+    "plate_shoulder_l",
+    "plate_shoulder_r",
+    "plate_back",
+    "plate_brow",
+    "plate_forearm_l",
+    "plate_forearm_r",
+    "plate_shin_l",
+    "plate_shin_r"
+   ],
+   "scene": "res://assets/creatures/stoneback.glb",
+   "stone_albedo": "res://assets/creatures/stoneback_stone_albedo.png",
+   "stone_normal": "res://assets/creatures/stoneback_stone_normal.png",
+   "tris_max": 9000,
+   "used_by": [
+    "tools/character_sheet.gd sheet d (A1; no encounter yet)"
+   ],
+   "variants": {
+    "stoneback": {
+     "far": "stoneback_far",
+     "game_height_m": 17.7,
+     "game_scale": 1.0,
+     "grip_axis_l": [
+      -0.465618,
+      0.293156,
+      0.835033
+     ],
+     "grip_axis_r": [
+      0.336814,
+      0.303513,
+      0.891314
+     ],
+     "grip_local_l": [
+      0.184687,
+      1.423503,
+      -0.16654
+     ],
+     "grip_local_r": [
+      -0.304905,
+      1.40721,
+      -0.084061
+     ],
+     "node": "stoneback"
+    }
+   },
+   "weak_points": {
+    "plate_back": "back",
+    "plate_brow": "brow",
+    "plate_shoulder_l": "shoulder_l",
+    "plate_shoulder_r": "shoulder_r"
+   }
+  },
+  "troll": {
+   "albedo": "res://assets/creatures/troll_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "neck_01",
+    "head",
+    "clavicle_l",
+    "upperarm_l",
+    "lowerarm_l",
+    "hand_l",
+    "thigh_l",
+    "calf_l",
+    "foot_l",
+    "ball_l",
+    "clavicle_r",
+    "upperarm_r",
+    "lowerarm_r",
+    "hand_r",
+    "thigh_r",
+    "calf_r",
+    "foot_r",
+    "ball_r"
+   ],
+   "clips": "res://assets/creatures/troll_clips.glb",
+   "clips_order": [
+    "brace",
+    "death",
+    "grip_l",
+    "grip_r",
+    "idle",
+    "roar",
+    "run",
+    "slam",
+    "walk"
+   ],
+   "gear": {
+    "troll_matriarch": {
+     "game_height_m": 9.0,
+     "game_scale": 1.636364,
+     "node": "troll_matriarch_gear",
+     "on": "troll",
+     "pieces": [
+      "hide_mantle",
+      "bone_crown"
+     ],
+     "tris": 2152
+    }
+   },
+   "normal": "res://assets/creatures/troll_normal.png",
+   "orm": "res://assets/creatures/troll_orm.png",
+   "scene": "res://assets/creatures/troll.glb",
+   "tris_max": 9000,
+   "used_by": [
+    "enemy.troll",
+    "enemy.troll_whelp (the whelp variant)",
+    "enemy.troll_matriarch (with the troll_matriarch gear)"
+   ],
+   "variants": {
+    "troll": {
+     "far": "troll_far",
+     "game_height_m": 5.5,
+     "game_scale": 1.0,
+     "grip_axis_l": [
+      -0.012132,
+      0.302183,
+      0.953171
+     ],
+     "grip_axis_r": [
+      0.012126,
+      0.302183,
+      0.953172
+     ],
+     "grip_local_l": [
+      0.094602,
+      0.527369,
+      -0.068801
+     ],
+     "grip_local_r": [
+      -0.094601,
+      0.527369,
+      -0.068802
+     ],
+     "node": "troll",
+     "reach_bands": {
+      "troll": {
+       "arm_m": 1.8,
+       "need_m": 2.695602,
+       "ok": true,
+       "pivot_m": [
+        1.42,
+        4.24,
+        0.0
+       ],
+       "pivot_to_shoulder_m": 0.895602,
+       "ratio": 1.014022,
+       "reach_m": 2.733399,
+       "scale": 1.0,
+       "shoulder_m": [
+        0.882864,
+        0.555438,
+        4.692854
+       ]
+      },
+      "troll_matriarch": {
+       "arm_m": 2.9,
+       "need_m": 4.362433,
+       "ok": true,
+       "pivot_m": [
+        2.32,
+        6.94,
+        0.0
+       ],
+       "pivot_to_shoulder_m": 1.462433,
+       "ratio": 1.025307,
+       "reach_m": 4.472835,
+       "scale": 1.636364,
+       "shoulder_m": [
+        1.444686,
+        0.908898,
+        7.679216
+       ]
+      }
+     }
+    },
+    "whelp": {
+     "far": "whelp_far",
+     "game_height_m": 3.5,
+     "game_scale": 0.595392,
+     "grip_axis_l": [
+      -0.072236,
+      0.207814,
+      0.975496
+     ],
+     "grip_axis_r": [
+      0.072232,
+      0.207815,
+      0.975497
+     ],
+     "grip_local_l": [
+      0.03686,
+      0.495985,
+      -0.014607
+     ],
+     "grip_local_r": [
+      -0.03686,
+      0.495985,
+      -0.014608
+     ],
+     "node": "whelp",
+     "reach_bands": {
+      "troll_whelp": {
+       "arm_m": 1.1,
+       "need_m": 1.612988,
+       "ok": true,
+       "pivot_m": [
+        0.9,
+        2.7,
+        0.0
+       ],
+       "pivot_to_shoulder_m": 0.512988,
+       "ratio": 1.012241,
+       "reach_m": 1.632733,
+       "scale": 0.595392,
+       "shoulder_m": [
+        0.522868,
+        0.281026,
+        2.904821
+       ]
+      }
+     }
+    }
+   }
+  },
+  "wolf": {
+   "albedo": "res://assets/creatures/wolf_albedo.png",
+   "band_decode": "int(B * 5.0)",
+   "bands": {
+    "coat": {
+     "band": "skin",
+     "roughness": 0.75
+    },
+    "eye": {
+     "band": "cloth",
+     "roughness": 0.36
+    },
+    "fur": {
+     "band": "skin",
+     "roughness": 0.8
+    },
+    "lid": {
+     "band": "none",
+     "roughness": 0.6
+    },
+    "mark": {
+     "band": "hair",
+     "roughness": 0.75
+    },
+    "mouth": {
+     "band": "none",
+     "roughness": 0.5
+    },
+    "pad": {
+     "band": "none",
+     "roughness": 0.72
+    },
+    "tooth": {
+     "band": "none",
+     "roughness": 0.45
+    }
+   },
+   "bones": [
+    "Root",
+    "pelvis",
+    "spine_01",
+    "spine_02",
+    "neck",
+    "head",
+    "jaw",
+    "tail_01",
+    "tail_02",
+    "fore_upper_l",
+    "fore_lower_l",
+    "fore_cannon_l",
+    "fore_foot_l",
+    "fore_upper_r",
+    "fore_lower_r",
+    "fore_cannon_r",
+    "fore_foot_r",
+    "hind_upper_l",
+    "hind_lower_l",
+    "hind_cannon_l",
+    "hind_foot_l",
+    "hind_upper_r",
+    "hind_lower_r",
+    "hind_cannon_r",
+    "hind_foot_r"
+   ],
+   "fur": "res://assets/creatures/wolf_fur.png",
+   "landmarks": {
+    "eyes": [
+     [
+      0.036,
+      0.816,
+      0.636
+     ],
+     [
+      -0.036,
+      0.816,
+      0.636
+     ]
+    ],
+    "jaw": [
+     0.0,
+     0.745,
+     0.56
+    ],
+    "nose": [
+     0.0,
+     0.772,
+     0.785
+    ],
+    "soles": {
+     "fore_l": [
+      0.072,
+      0.0,
+      0.335
+     ],
+     "fore_r": [
+      -0.072,
+      0.0,
+      0.335
+     ],
+     "hind_l": [
+      0.072,
+      0.0,
+      -0.325
+     ],
+     "hind_r": [
+      -0.072,
+      0.0,
+      -0.325
+     ]
+    }
+   },
+   "meshes": {
+    "body": "wolf",
+    "far": "wolf_far",
+    "shell": "wolf_shell"
+   },
+   "normal": "res://assets/creatures/wolf_normal.png",
+   "orm": "res://assets/creatures/wolf_orm.png",
+   "palettes": {
+    "dire_wolf": {
+     "cloth": "#f06a2c",
+     "faction": "#808080",
+     "hair": "#181514",
+     "skin": "#5a5550"
+    },
+    "wolf": {
+     "cloth": "#d9a23a",
+     "faction": "#808080",
+     "hair": "#3a3430",
+     "skin": "#8e8476"
+    }
+   },
+   "poses": "res://assets/creatures/wolf_poses.glb",
+   "poses_order": [
+    "stand",
+    "trot_reach_left",
+    "trot_reach_right",
+    "gallop_extended",
+    "gallop_gathered",
+    "lunge",
+    "jaw_open"
+   ],
+   "scene": "res://assets/creatures/wolf.glb",
+   "shell": {
+    "encoding": "R, G: the fur's flow in the tangent frame (0.5 + 0.5 x); B: its length over length_m",
+    "layers": {
+     "desktop": 12,
+     "low": 6
+    },
+    "length_m": 0.045,
+    "map": "wolf_fur.png",
+    "mesh": "wolf_shell"
+   },
+   "sizes": {
+    "dire_wolf": 2.0,
+    "wolf": 1.0
+   },
+   "tris_max": 6000,
+   "used_by": [
+    "enemy.wolf",
+    "enemy.dire_wolf"
+   ]
+  }
+ },
+ "inputs": {
+  "kit": {
+   "brute.py": "2b8910ddfe09ff8aff4490f7623df461c6ec2643ec254af5c20ad96dc5acdb3e",
+   "clips.py": "b03159790e6ea27d1ff34aece3a23f57828289c8c6a12dd97d5b07e03b4d97d1",
+   "giant_body.py": "ec9156126e09827a244587b6f734d6cf0ee963d8a74ea7ecaecd94f7a5420065",
+   "giant_garment.py": "f859feafc408ef3d57d289918e7747cd2048b047c5e7f3a1d9b230aa9bfcbe12",
+   "giant_hair.py": "be7f0c019074b4a2e81cf48a3ef81b3f4b289c384c5eb92509bf063783208201",
+   "giant_parts.py": "4beec5b3395b26beb1b8f0c47a0814ded50c12e08a100e47f3ac95b4b24cf4ad",
+   "mh_data.py": "d034ac15a2f50d19d93e658eb762ba4659e3a9d1ca98c7d6502a299b0d8a5160",
+   "ogre_king.py": "f761689c8fd19c4a5df09beb232363a3f9ab3eec51f1eed444ec776118319fda",
+   "ogre_king_moves.py": "bfd4add22c761030c7d46c3af9f6076d1b2bcd0b9442398fb9b76fa26699adf0",
+   "people_bake.py": "2c03ad2954d7094d37a3dccefd9d96af071bf4b73e38a00d29e39b30d54fae3e",
+   "people_body.py": "1cc49389f096d5b1be7a77ca4fc1dfb424b98e733bf84a583767719fea569069",
+   "people_outfit.py": "f019edb471f66d8666790bc38762f26fe8f23d7768ebc43d88253cb5121d8a9f",
+   "people_roles.py": "f00c4d5b044f18be63c761af457ea29fb30836cb178579a605a423f3293bf730",
+   "quadruped.py": "5ddd0605606ab424e0b7f1401f8fbf8db8cda739cea6b94b9e96e335de52d2eb",
+   "rootwarden.py": "9718732a7f3163c84ee5fbbf72d32f9cbd9487495cdce019c64ca6a475e2303d",
+   "rootwarden_moves.py": "5c6200c1a33d317e2a3405e620925243846d6d68d1d2afad5fa75b5433e11435",
+   "split.py": "7072f3aa4ada6831f3080595e8aa5e66a42ac8d39d600cdbc7a2c6da78a8f1ce",
+   "stoneback.py": "ab0ccb6cae54650959957816a5f48ad970b6eabd3538af395e09f68a5e3fb17a",
+   "stoneback_moves.py": "22384fd508fa091adb949df18bc6b5ff7ac9337fd1f215ff796459de98d09309"
+  },
+  "mpfb2": "172183944a564accdc21307df9c9cc3a937678c572deb8aa5965842103cc1b08"
+ },
+ "ogre": {
+  "bake": {
+   "band_texels": {
+    "cloth": 4142,
+    "faction": 1531,
+    "hair": 1532,
+    "none": 12957,
+    "skin": 45374
+   },
+   "coverage": {
+    "256": 0.2926,
+    "512": 0.2254
+   },
+   "files": {
+    "albedo": "ogre_albedo.png",
+    "normal": "ogre_normal.png",
+    "orm": "ogre_orm.png"
+   },
+   "rays": 24,
+   "sizes": {
+    "albedo": 512,
+    "normal": 256,
+    "orm": 256
+   }
+  },
+  "clips": {
+   "clips": {
+    "brace": {
+     "bones": 23,
+     "frames": 1,
+     "loop": false,
+     "partial": false
+    },
+    "death": {
+     "bones": 23,
+     "frames": 30,
+     "loop": false,
+     "partial": false
+    },
+    "grip_l": {
+     "bones": 1,
+     "frames": 1,
+     "loop": false,
+     "partial": true
+    },
+    "grip_r": {
+     "bones": 1,
+     "frames": 1,
+     "loop": false,
+     "partial": true
+    },
+    "idle": {
+     "bones": 23,
+     "frames": 60,
+     "loop": true,
+     "partial": false
+    },
+    "roar": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false
+    },
+    "run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    },
+    "slam": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false
+    },
+    "walk": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    }
+   },
+   "conversion_error_m": 1.5e-05,
+   "fps": 30,
+   "gaits": {
+    "run": {
+     "contact_error_m": 0.0,
+     "duty": 0.42,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.297463,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 3.0
+    },
+    "walk": {
+     "contact_error_m": 0.0,
+     "duty": 0.6,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.465269,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 3.0
+    }
+   },
+   "step_m": 1.5
+  },
+  "export_scale": 0.929571,
+  "gear": {
+   "ogre_king": {
+    "game_height_m": 8.5,
+    "game_scale": 2.5,
+    "node": "ogre_king_gear",
+    "on": "ogre",
+    "pieces": [
+     "hide_mantle",
+     "war_belt",
+     "crown"
+    ],
+    "tris": 2848
+   }
+  },
+  "glb_bytes": 819008,
+  "height_m": 3.4,
+  "kind": "ogre",
+  "outfit": [
+   "loincloth",
+   "bracers",
+   "belt"
+  ],
+  "shared": {
+   "budget": 8756,
+   "culled_skin": 744,
+   "src_tris": 27392,
+   "tris": 8754
+  },
+  "tris_max": 9000,
+  "used_by": [
+   "enemy.ogre",
+   "enemy.ogre_king (with the ogre_king gear, x 2.5)"
+  ],
+  "variants": {
+   "ogre": {
+    "far": {
+     "node": "ogre_far",
+     "tris": 299
+    },
+    "game_height_m": 3.4,
+    "game_scale": 1.0,
+    "grip_axis_l": [
+     -0.075243,
+     0.303852,
+     0.949745
+    ],
+    "grip_axis_r": [
+     0.07524,
+     0.303851,
+     0.949745
+    ],
+    "grip_local_l": [
+     0.059034,
+     0.316539,
+     -0.038161
+    ],
+    "grip_local_r": [
+     -0.059035,
+     0.316538,
+     -0.03816
+    ],
+    "height_m": 3.4,
+    "index": 0,
+    "joints": {
+     "Root": [
+      0.0,
+      0.055672,
+      0.0
+     ],
+     "ball_l": [
+      0.451405,
+      -0.438384,
+      0.006834
+     ],
+     "ball_r": [
+      -0.451404,
+      -0.438384,
+      0.006834
+     ],
+     "calf_l": [
+      0.341619,
+      -0.068583,
+      0.922672
+     ],
+     "calf_r": [
+      -0.341619,
+      -0.068583,
+      0.922672
+     ],
+     "clavicle_l": [
+      0.055294,
+      -0.299925,
+      2.878703
+     ],
+     "clavicle_r": [
+      -0.055294,
+      -0.299925,
+      2.878703
+     ],
+     "foot_l": [
+      0.442804,
+      -0.032168,
+      0.154931
+     ],
+     "foot_r": [
+      -0.442804,
+      -0.032167,
+      0.154931
+     ],
+     "hand_l": [
+      1.289671,
+      -0.361511,
+      1.997087
+     ],
+     "hand_r": [
+      -1.289671,
+      -0.361511,
+      1.997087
+     ],
+     "head": [
+      0.0,
+      -0.428571,
+      3.121549
+     ],
+     "lowerarm_l": [
+      0.989265,
+      -0.068609,
+      2.437313
+     ],
+     "lowerarm_r": [
+      -0.989264,
+      -0.068609,
+      2.437313
+     ],
+     "neck_01": [
+      0.0,
+      -0.321461,
+      3.002073
+     ],
+     "pelvis": [
+      0.0,
+      -0.041527,
+      1.848447
+     ],
+     "spine_01": [
+      0.0,
+      0.05415,
+      2.0626
+     ],
+     "spine_02": [
+      0.0,
+      0.031388,
+      2.22465
+     ],
+     "spine_03": [
+      0.0,
+      0.073143,
+      2.368658
+     ],
+     "thigh_l": [
+      0.257094,
+      0.001441,
+      1.835074
+     ],
+     "thigh_r": [
+      -0.257094,
+      0.001441,
+      1.835074
+     ],
+     "upperarm_l": [
+      0.605369,
+      -0.274526,
+      2.867543
+     ],
+     "upperarm_r": [
+      -0.605369,
+      -0.274526,
+      2.867542
+     ]
+    },
+    "pieces": [
+     "eyes",
+     "tusks"
+    ],
+    "reach_bands": {
+     "ogre": {
+      "arm_m": 1.12,
+      "need_m": 1.580504,
+      "ok": true,
+      "pivot_m": [
+       0.88,
+       2.62,
+       0.0
+      ],
+      "pivot_to_shoulder_m": 0.460504,
+      "ratio": 1.015726,
+      "reach_m": 1.605359,
+      "scale": 1.0,
+      "shoulder_m": [
+       0.605369,
+       0.274526,
+       2.867543
+      ]
+     },
+     "ogre_king": {
+      "arm_m": 2.8,
+      "need_m": 3.95126,
+      "ok": true,
+      "pivot_m": [
+       2.2,
+       6.55,
+       0.0
+      ],
+      "pivot_to_shoulder_m": 1.15126,
+      "ratio": 1.015726,
+      "reach_m": 4.013397,
+      "scale": 2.5,
+      "shoulder_m": [
+       1.513424,
+       0.686315,
+       7.168856
+      ]
+     }
+    },
+    "reach_m": 1.605359,
+    "tris": 8930,
+    "verts": 4624
+   }
+  }
+ },
+ "ogre_king": {
+  "bake": {
+   "band_texels": {
+    "cloth": 1526,
+    "faction": 1529,
+    "hair": 1532,
+    "none": 15221,
+    "skin": 45728
+   },
+   "coverage": {
+    "256": 0.3219,
+    "512": 0.2562
+   },
+   "files": {
+    "albedo": "ogre_king_albedo.png",
+    "normal": "ogre_king_normal.png",
+    "orm": "ogre_king_orm.png"
+   },
+   "rays": 24,
+   "sizes": {
+    "albedo": 512,
+    "normal": 256,
+    "orm": 256
+   }
+  },
+  "checks": {
+   "crown_m": {
+    "idle": [
+     8.378858,
+     8.475217
+    ],
+    "roar": [
+     7.62625,
+     8.475477
+    ],
+    "run": [
+     7.917941,
+     8.118808
+    ],
+    "walk": [
+     7.734873,
+     8.114181
+    ]
+   },
+   "kneel": {
+    "bones": {
+     "calf_l": {
+      "idle": {
+       "basis": [
+        0.999608,
+        -0.025288,
+        0.011974,
+        0.023465,
+        0.990766,
+        0.133538,
+        -0.01524,
+        -0.133204,
+        0.990971
+       ],
+       "head": [
+        -0.891402,
+        2.372486,
+        -0.431372
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.99251,
+        -0.03205,
+        0.117883,
+        -0.003366,
+        0.95743,
+        0.288645,
+        -0.122116,
+        -0.28688,
+        0.950151
+       ],
+       "head": [
+        -1.105436,
+        2.280858,
+        -2.197815
+       ]
+      }
+     },
+     "calf_r": {
+      "idle": {
+       "basis": [
+        0.999608,
+        0.025288,
+        -0.011974,
+        -0.023465,
+        0.990766,
+        0.133538,
+        0.01524,
+        -0.133204,
+        0.990971
+       ],
+       "head": [
+        0.891402,
+        2.372486,
+        -0.431372
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.993443,
+        0.1085,
+        0.036033,
+        -0.051973,
+        -0.147876,
+        -0.987639,
+        -0.101831,
+        -0.983036,
+        0.152545
+       ],
+       "head": [
+        1.024954,
+        0.223367,
+        -0.061002
+       ]
+      }
+     },
+     "head": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        7.765286,
+        -0.698345
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.885524,
+        0.010212,
+        -0.464482,
+        0.221453,
+        0.869597,
+        0.441315,
+        0.408419,
+        -0.493656,
+        0.767788
+       ],
+       "head": [
+        0.091603,
+        5.235714,
+        -1.471438
+       ]
+      }
+     },
+     "lowerarm_l": {
+      "idle": {
+       "basis": [
+        0.839545,
+        -0.536089,
+        0.088164,
+        0.500868,
+        0.826595,
+        0.256656,
+        -0.210466,
+        -0.171316,
+        0.962473
+       ],
+       "head": [
+        -1.437168,
+        5.780877,
+        -1.0403
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.078546,
+        -0.522724,
+        -0.848876,
+        0.356911,
+        0.78032,
+        -0.513532,
+        0.93083,
+        -0.343309,
+        0.125275
+       ],
+       "head": [
+        -1.783498,
+        3.237497,
+        -1.631582
+       ]
+      }
+     },
+     "lowerarm_r": {
+      "idle": {
+       "basis": [
+        0.729912,
+        0.255863,
+        0.633848,
+        0.461261,
+        0.499967,
+        -0.732988,
+        -0.504448,
+        0.827386,
+        0.246912
+       ],
+       "head": [
+        2.444498,
+        6.10735,
+        -0.582366
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.423404,
+        0.340023,
+        0.83971,
+        -0.414707,
+        0.896821,
+        -0.154043,
+        -0.805448,
+        -0.283012,
+        0.520728
+       ],
+       "head": [
+        2.55509,
+        4.470377,
+        -0.100976
+       ]
+      }
+     },
+     "pelvis": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        4.470235,
+        -0.309174
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.994522,
+        -0.0,
+        -0.104528,
+        0.008201,
+        0.996917,
+        0.078029,
+        0.104206,
+        -0.078459,
+        0.991456
+       ],
+       "head": [
+        0.0,
+        2.302951,
+        -0.309174
+       ]
+      }
+     },
+     "spine_01": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        5.058416,
+        0.088327
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.986967,
+        -0.02048,
+        -0.159617,
+        0.043985,
+        0.988431,
+        0.145152,
+        0.154797,
+        -0.150281,
+        0.976449
+       ],
+       "head": [
+        -0.04155,
+        2.920336,
+        0.038783
+       ]
+      }
+     },
+     "spine_02": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        5.442082,
+        0.028041
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.97252,
+        -0.040931,
+        -0.229192,
+        0.093788,
+        0.969892,
+        0.224752,
+        0.213092,
+        -0.240071,
+        0.947078
+       ],
+       "head": [
+        -0.039785,
+        3.290812,
+        -0.077741
+       ]
+      }
+     },
+     "spine_03": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        5.807218,
+        0.22536
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.95266,
+        -0.054728,
+        -0.29907,
+        0.147973,
+        0.942763,
+        0.298834,
+        0.265598,
+        -0.328942,
+        0.906231
+       ],
+       "head": [
+        -0.099954,
+        3.689303,
+        0.021477
+       ]
+      }
+     },
+     "thigh_l": {
+      "idle": {
+       "basis": [
+        0.999582,
+        0.025592,
+        -0.013444,
+        -0.027095,
+        0.991511,
+        -0.127168,
+        0.010075,
+        0.12748,
+        0.99179
+       ],
+       "head": [
+        -0.644767,
+        4.446657,
+        -0.053139
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.962777,
+        0.130776,
+        -0.236555,
+        -0.247911,
+        0.078506,
+        -0.965597,
+        -0.107706,
+        0.988299,
+        0.108005
+       ],
+       "head": [
+        -0.667998,
+        2.294136,
+        -0.120666
+       ]
+      }
+     },
+     "thigh_r": {
+      "idle": {
+       "basis": [
+        0.999582,
+        -0.025592,
+        0.013444,
+        0.027095,
+        0.991511,
+        -0.127168,
+        -0.010075,
+        0.12748,
+        0.99179
+       ],
+       "head": [
+        0.644767,
+        4.446657,
+        -0.053139
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.992656,
+        -0.099642,
+        -0.068604,
+        0.100053,
+        0.994979,
+        0.002568,
+        0.068004,
+        -0.009413,
+        0.997641
+       ],
+       "head": [
+        0.614472,
+        2.304712,
+        0.013712
+       ]
+      }
+     },
+     "upperarm_l": {
+      "idle": {
+       "basis": [
+        0.773906,
+        -0.631034,
+        -0.053522,
+        0.489764,
+        0.649939,
+        -0.581129,
+        0.401498,
+        0.423526,
+        0.81205
+       ],
+       "head": [
+        -1.381623,
+        7.106885,
+        -0.410193
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.318773,
+        -0.062117,
+        -0.945794,
+        0.422525,
+        0.902531,
+        0.083133,
+        0.848444,
+        -0.426121,
+        0.313948
+       ],
+       "head": [
+        -1.302382,
+        4.602228,
+        -1.377698
+       ]
+      }
+     },
+     "upperarm_r": {
+      "idle": {
+       "basis": [
+        0.991981,
+        -0.094156,
+        0.084312,
+        0.117163,
+        0.935245,
+        -0.33405,
+        -0.047399,
+        0.34125,
+        0.938777
+       ],
+       "head": [
+        1.381623,
+        7.106885,
+        -0.410193
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.902257,
+        -0.261316,
+        0.342995,
+        -0.117266,
+        0.616765,
+        0.778363,
+        -0.414946,
+        -0.742505,
+        0.525838
+       ],
+       "head": [
+        1.326484,
+        5.051926,
+        -0.658423
+       ]
+      }
+     }
+    },
+    "pelvis_m": 2.302951
+   },
+   "left_off_ram_m": {
+    "charge": 0.087239,
+    "combo_a": 6e-05,
+    "slam": 0.029631
+   }
+  },
+  "clips": {
+   "clips": {
+    "charge": {
+     "bones": 23,
+     "frames": 27,
+     "loop": false,
+     "partial": false
+    },
+    "charge_run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    },
+    "combo_a": {
+     "bones": 23,
+     "frames": 42,
+     "loop": false,
+     "partial": false
+    },
+    "combo_b": {
+     "bones": 23,
+     "frames": 60,
+     "loop": false,
+     "partial": false
+    },
+    "death": {
+     "bones": 23,
+     "frames": 96,
+     "loop": false,
+     "partial": false
+    },
+    "idle": {
+     "bones": 23,
+     "frames": 60,
+     "loop": true,
+     "partial": false
+    },
+    "kneel": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false
+    },
+    "reel": {
+     "bones": 23,
+     "frames": 75,
+     "loop": false,
+     "partial": false
+    },
+    "rise": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false
+    },
+    "roar": {
+     "bones": 23,
+     "frames": 45,
+     "loop": false,
+     "partial": false
+    },
+    "run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    },
+    "slam": {
+     "bones": 23,
+     "frames": 99,
+     "loop": false,
+     "partial": false
+    },
+    "walk": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    }
+   },
+   "conversion_error_m": 1e-05,
+   "fps": 30,
+   "gaits": {
+    "run": {
+     "contact_error_m": 0.0,
+     "duty": 0.42,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.418307,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 6.12
+    },
+    "walk": {
+     "contact_error_m": 0.0,
+     "duty": 0.6,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.678276,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 6.12
+    }
+   },
+   "keys": {
+    "combo_a": [
+     0.0,
+     0.5,
+     0.8,
+     1.0,
+     1.4
+    ],
+    "combo_b": [
+     0.0,
+     0.5,
+     0.8,
+     1.0,
+     2.0
+    ],
+    "death_drop": 0.5,
+    "kneel_hit": 0.55,
+    "slam": [
+     0.0,
+     1.2,
+     1.5,
+     1.65,
+     3.3
+    ]
+   },
+   "step_m": 3.06
+  },
+  "detail": {
+   "wood_albedo": "ogre_king_wood_albedo.png",
+   "wood_normal": "ogre_king_wood_normal.png"
+  },
+  "detail_tile_m": {
+   "wood": 1.6
+  },
+  "export_scale": 2.323928,
+  "glb_bytes": 1381712,
+  "height_m": 8.5,
+  "kind": "ogre_king",
+  "outfit": [
+   "loincloth",
+   "belt"
+  ],
+  "pieces": {
+   "chain_belt": {
+    "bone": "pelvis",
+    "helmets": 5,
+    "links": 26,
+    "material": "wood",
+    "node": "chain_belt",
+    "tris": 1980,
+    "trophy": false
+   },
+   "ram": {
+    "bone": "hand_r",
+    "grip_r_m": 0.080853,
+    "head_local": [
+     0.719034,
+     2.256114,
+     4.504378
+    ],
+    "head_r_m": 0.324,
+    "length_m": 5.85,
+    "material": "wood",
+    "node": "ram",
+    "tris": 832,
+    "trophy": false
+   },
+   "trophy_bell": {
+    "bone": "spine_01",
+    "bottom_m": 4.457629,
+    "front_m": -0.670003,
+    "material": "wood",
+    "node": "trophy_bell",
+    "top_m": 5.994612,
+    "tris": 1260,
+    "trophy": true
+   },
+   "trophy_crown": {
+    "bone": "head",
+    "material": "wood",
+    "node": "trophy_crown",
+    "points": 7,
+    "ring_centre_m": [
+     0.0,
+     -0.816444,
+     8.2
+    ],
+    "top_m": 9.033005,
+    "tris": 608,
+    "trophy": true
+   },
+   "trophy_keg": {
+    "bone": "spine_01",
+    "centre_m": [
+     0.0,
+     0.899941,
+     5.18581
+    ],
+    "material": "wood",
+    "node": "trophy_keg",
+    "radius_m": 0.5,
+    "tris": 672,
+    "trophy": true
+   },
+   "trophy_wheel_l": {
+    "bone": "upperarm_l",
+    "hub_m": [
+     1.415694,
+     -0.365735,
+     7.985625
+    ],
+    "material": "wood",
+    "node": "trophy_wheel_l",
+    "radius_m": 0.95,
+    "tris": 976,
+    "trophy": true
+   },
+   "trophy_wheel_r": {
+    "bone": "upperarm_r",
+    "hub_m": [
+     -1.415691,
+     -0.365738,
+     7.985632
+    ],
+    "material": "wood",
+    "node": "trophy_wheel_r",
+    "radius_m": 0.95,
+    "tris": 976,
+    "trophy": true
+   }
+  },
+  "shared": {
+   "budget": 8756,
+   "culled_skin": 382,
+   "src_tris": 27428,
+   "tris": 8753
+  },
+  "tris_max": 9000,
+  "trophies": [
+   "trophy_crown",
+   "trophy_bell",
+   "trophy_wheel_l",
+   "trophy_wheel_r",
+   "trophy_keg"
+  ],
+  "used_by": [
+   "enemy.ogre_king (B2: OgreKingRig)",
+   "tools/ogre_king_stills.gd"
+  ],
+  "variants": {
+   "ogre_king": {
+    "far": {
+     "node": "ogre_king_far",
+     "tris": 299
+    },
+    "game_height_m": 8.5,
+    "game_scale": 1.0,
+    "grip_axis_l": [
+     -0.175292,
+     0.307877,
+     0.935136
+    ],
+    "grip_axis_r": [
+     0.175292,
+     0.307877,
+     0.935138
+    ],
+    "grip_local_l": [
+     0.1399,
+     0.747514,
+     -0.077793
+    ],
+    "grip_local_r": [
+     -0.139898,
+     0.747515,
+     -0.077797
+    ],
+    "height_m": 8.5,
+    "height_with_crown_m": 9.033005,
+    "index": 0,
+    "joints": {
+     "Root": [
+      0.0,
+      0.115962,
+      0.0
+     ],
+     "ball_l": [
+      1.055197,
+      -1.034289,
+      0.017477
+     ],
+     "ball_r": [
+      -1.055196,
+      -1.034289,
+      0.017476
+     ],
+     "calf_l": [
+      0.83891,
+      -0.161182,
+      2.402959
+     ],
+     "calf_r": [
+      -0.838909,
+      -0.161182,
+      2.402958
+     ],
+     "clavicle_l": [
+      0.135323,
+      -0.497782,
+      7.223711
+     ],
+     "clavicle_r": [
+      -0.135322,
+      -0.497782,
+      7.223711
+     ],
+     "foot_l": [
+      1.036608,
+      -0.037524,
+      0.388807
+     ],
+     "foot_r": [
+      -1.036607,
+      -0.037524,
+      0.388806
+     ],
+     "hand_l": [
+      3.049391,
+      -1.009483,
+      5.165077
+     ],
+     "hand_r": [
+      -3.04939,
+      -1.009483,
+      5.165076
+     ],
+     "head": [
+      0.0,
+      -0.698345,
+      7.832679
+     ],
+     "lowerarm_l": [
+      2.327028,
+      -0.148317,
+      6.080638
+     ],
+     "lowerarm_r": [
+      -2.327027,
+      -0.148317,
+      6.080638
+     ],
+     "neck_01": [
+      0.0,
+      -0.486166,
+      7.537668
+     ],
+     "pelvis": [
+      0.0,
+      -0.309174,
+      4.537629
+     ],
+     "spine_01": [
+      0.0,
+      0.088327,
+      5.12581
+     ],
+     "spine_02": [
+      0.0,
+      0.028041,
+      5.509475
+     ],
+     "spine_03": [
+      0.0,
+      0.22536,
+      5.874611
+     ],
+     "thigh_l": [
+      0.644767,
+      -0.053139,
+      4.514051
+     ],
+     "thigh_r": [
+      -0.644767,
+      -0.053139,
+      4.51405
+     ],
+     "upperarm_l": [
+      1.381623,
+      -0.410193,
+      7.174279
+     ],
+     "upperarm_r": [
+      -1.381622,
+      -0.410193,
+      7.174279
+     ]
+    },
+    "pieces": [
+     "eyes",
+     "tusks"
+    ],
+    "reach_m": 3.824137,
+    "tris": 8926,
+    "verts": 4574
+   }
+  }
+ },
+ "rootwarden": {
+  "bake": {
+   "band_texels": {
+    "cloth": 1535,
+    "faction": 1536,
+    "hair": 1532,
+    "none": 12277,
+    "skin": 48656
+   },
+   "coverage": {
+    "256": 0.337,
+    "512": 0.2729
+   },
+   "files": {
+    "albedo": "rootwarden_albedo.png",
+    "normal": "rootwarden_normal.png",
+    "orm": "rootwarden_orm.png"
+   },
+   "rays": 24,
+   "sizes": {
+    "albedo": 512,
+    "normal": 256,
+    "orm": 256
+   }
+  },
+  "checks": {
+   "crown_m": {
+    "dormant": [
+     18.43145,
+     19.282453
+    ],
+    "idle": [
+     20.977878,
+     21.184817
+    ],
+    "roar": [
+     17.700948,
+     21.168064
+    ],
+    "run": [
+     19.109048,
+     20.690785
+    ],
+    "walk": [
+     19.703551,
+     20.709976
+    ]
+   },
+   "hand_l_m": {
+    "dormant": 10.16867,
+    "idle": 10.795536
+   },
+   "idle_pieces": {
+    "bark_back": {
+     "centre": [
+      -0.014772,
+      15.990394,
+      1.274511
+     ],
+     "outer": [
+      1.986203,
+      18.037883,
+      0.656098
+     ],
+     "size": [
+      4.763207,
+      4.273926,
+      1.774437
+     ]
+    },
+    "bark_forearm_r": {
+     "centre": [
+      2.06223,
+      12.629021,
+      -2.086208
+     ],
+     "outer": [
+      1.393856,
+      13.763211,
+      -1.363363
+     ],
+     "size": [
+      1.540922,
+      2.748932,
+      2.202507
+     ]
+    },
+    "bark_knot": {
+     "centre": [
+      -2.298699,
+      12.586476,
+      -1.463067
+     ],
+     "outer": [
+      -2.073917,
+      13.267341,
+      -2.15557
+     ],
+     "size": [
+      1.625495,
+      1.51178,
+      1.811261
+     ]
+    },
+    "bark_shin_l": {
+     "centre": [
+      -2.103289,
+      4.681446,
+      -1.258692
+     ],
+     "outer": [
+      -1.367378,
+      2.121656,
+      -0.445565
+     ],
+     "size": [
+      2.16588,
+      5.376838,
+      1.928071
+     ]
+    },
+    "bark_shin_r": {
+     "centre": [
+      2.086315,
+      4.707349,
+      -1.217071
+     ],
+     "outer": [
+      1.093337,
+      2.165243,
+      -0.604433
+     ],
+     "size": [
+      2.124845,
+      5.29746,
+      1.976349
+     ]
+    },
+    "bark_shoulder_l": {
+     "centre": [
+      -2.67498,
+      17.570816,
+      -0.207123
+     ],
+     "outer": [
+      -2.659804,
+      15.651887,
+      0.234617
+     ],
+     "size": [
+      2.61614,
+      3.837858,
+      3.183545
+     ]
+    },
+    "bark_shoulder_r": {
+     "centre": [
+      2.690546,
+      17.473582,
+      -0.163023
+     ],
+     "outer": [
+      2.90375,
+      15.4486,
+      -0.039355
+     ],
+     "size": [
+      2.40189,
+      4.049965,
+      3.191267
+     ]
+    }
+   },
+   "kneel": {
+    "bones": {
+     "calf_l": {
+      "idle": {
+       "basis": [
+        0.999923,
+        -0.010364,
+        0.006783,
+        0.009574,
+        0.994144,
+        0.107635,
+        -0.007859,
+        -0.107562,
+        0.994167
+       ],
+       "head": [
+        -1.928253,
+        7.030047,
+        -0.988929
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.994977,
+        0.014204,
+        0.099091,
+        -0.027089,
+        0.991154,
+        0.129921,
+        -0.096369,
+        -0.131953,
+        0.98656
+       ],
+       "head": [
+        -2.279778,
+        6.990889,
+        -4.776302
+       ]
+      }
+     },
+     "calf_r": {
+      "idle": {
+       "basis": [
+        0.999923,
+        0.010364,
+        -0.006783,
+        -0.009574,
+        0.994144,
+        0.107635,
+        0.007859,
+        -0.107562,
+        0.994167
+       ],
+       "head": [
+        1.928253,
+        7.030047,
+        -0.988929
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.983878,
+        0.153527,
+        0.091729,
+        -0.113834,
+        -0.142005,
+        -0.983299,
+        -0.137937,
+        -0.977888,
+        0.157192
+       ],
+       "head": [
+        2.692779,
+        0.581376,
+        0.052373
+       ]
+      }
+     },
+     "head": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.997564,
+        0.069756,
+        0.0,
+        -0.069756,
+        0.997564
+       ],
+       "head": [
+        0.0,
+        19.698013,
+        -1.355491
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.886283,
+        0.018256,
+        -0.462785,
+        0.233929,
+        0.844751,
+        0.481324,
+        0.399725,
+        -0.534848,
+        0.744418
+       ],
+       "head": [
+        0.234654,
+        12.218243,
+        -3.408738
+       ]
+      }
+     },
+     "lowerarm_l": {
+      "idle": {
+       "basis": [
+        0.684941,
+        -0.726413,
+        -0.056385,
+        0.652249,
+        0.57684,
+        0.49176,
+        -0.324695,
+        -0.373604,
+        0.868903
+       ],
+       "head": [
+        -1.775656,
+        14.226693,
+        -1.533205
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.292914,
+        -0.715094,
+        -0.634698,
+        -0.10383,
+        0.683678,
+        -0.72236,
+        0.950484,
+        -0.145689,
+        -0.274507
+       ],
+       "head": [
+        -4.406874,
+        7.749455,
+        -3.807953
+       ]
+      }
+     },
+     "lowerarm_r": {
+      "idle": {
+       "basis": [
+        0.710275,
+        0.70389,
+        -0.006907,
+        -0.666834,
+        0.675961,
+        0.3137,
+        0.225479,
+        -0.218208,
+        0.949497
+       ],
+       "head": [
+        1.949215,
+        14.230206,
+        -1.649317
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.641354,
+        -0.110728,
+        0.759213,
+        -0.445345,
+        0.752047,
+        0.485893,
+        -0.624766,
+        -0.649742,
+        0.433016
+       ],
+       "head": [
+        2.551174,
+        7.614698,
+        -1.901667
+       ]
+      }
+     },
+     "pelvis": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        12.309641,
+        -0.087706
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.994522,
+        -0.0,
+        -0.104528,
+        0.008201,
+        0.996917,
+        0.078029,
+        0.104206,
+        -0.078459,
+        0.991456
+       ],
+       "head": [
+        0.0,
+        5.805518,
+        -0.087706
+       ]
+      }
+     },
+     "spine_01": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        13.288918,
+        0.310734
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.987013,
+        -0.019025,
+        -0.159507,
+        0.044695,
+        0.986278,
+        0.158928,
+        0.154295,
+        -0.163994,
+        0.97432
+       ],
+       "head": [
+        -0.041648,
+        6.812866,
+        0.230496
+       ]
+      }
+     },
+     "spine_02": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        14.060045,
+        0.239659
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.972727,
+        -0.036693,
+        -0.229034,
+        0.096346,
+        0.962115,
+        0.255052,
+        0.210998,
+        -0.270163,
+        0.93941
+       ],
+       "head": [
+        -0.044982,
+        7.562116,
+        0.034787
+       ]
+      }
+     },
+     "spine_03": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        14.711813,
+        0.599349
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.953172,
+        -0.046491,
+        -0.298833,
+        0.153146,
+        0.926255,
+        0.34438,
+        0.260785,
+        -0.374018,
+        0.890001
+       ],
+       "head": [
+        -0.151279,
+        8.280931,
+        0.1966
+       ]
+      }
+     },
+     "thigh_l": {
+      "idle": {
+       "basis": [
+        0.999853,
+        0.013827,
+        -0.010109,
+        -0.015027,
+        0.991356,
+        -0.130333,
+        0.00822,
+        0.130466,
+        0.991419
+       ],
+       "head": [
+        -1.462922,
+        11.92166,
+        0.045897
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.932223,
+        0.214857,
+        0.291198,
+        0.188218,
+        -0.399405,
+        0.897246,
+        0.309086,
+        0.891242,
+        0.331894
+       ],
+       "head": [
+        -1.468874,
+        5.41716,
+        -0.07725
+       ]
+      }
+     },
+     "thigh_r": {
+      "idle": {
+       "basis": [
+        0.999853,
+        -0.013827,
+        0.010109,
+        0.015027,
+        0.991356,
+        -0.130333,
+        -0.00822,
+        0.130466,
+        0.991419
+       ],
+       "head": [
+        1.462922,
+        11.92166,
+        0.045897
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.983395,
+        -0.166391,
+        -0.072449,
+        0.168523,
+        0.985397,
+        0.024333,
+        0.067342,
+        -0.036138,
+        0.997075
+       ],
+       "head": [
+        1.440943,
+        5.441156,
+        0.227642
+       ]
+      }
+     },
+     "upperarm_l": {
+      "idle": {
+       "basis": [
+        0.57969,
+        -0.814528,
+        0.022422,
+        0.778529,
+        0.545528,
+        -0.310309,
+        0.240524,
+        0.19734,
+        0.950371
+       ],
+       "head": [
+        -2.451711,
+        17.480045,
+        -0.612058
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.605444,
+        0.232262,
+        -0.761244,
+        0.053309,
+        0.942489,
+        0.329959,
+        0.794101,
+        -0.240353,
+        0.558242
+       ],
+       "head": [
+        -2.280554,
+        10.189186,
+        -2.617855
+       ]
+      }
+     },
+     "upperarm_r": {
+      "idle": {
+       "basis": [
+        0.620255,
+        0.784353,
+        -0.008572,
+        -0.738264,
+        0.580046,
+        -0.344258,
+        -0.265047,
+        0.219856,
+        0.938836
+       ],
+       "head": [
+        2.451711,
+        17.480045,
+        -0.612058
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.288585,
+        0.27916,
+        0.915854,
+        -0.55962,
+        0.825328,
+        -0.075231,
+        -0.776881,
+        -0.490819,
+        0.394401
+       ],
+       "head": [
+        2.432604,
+        11.017315,
+        -1.355772
+       ]
+      }
+     }
+    },
+    "pelvis_m": 5.805518
+   }
+  },
+  "clips": {
+   "clips": {
+    "death": {
+     "bones": 23,
+     "frames": 96,
+     "loop": false,
+     "partial": false
+    },
+    "dormant": {
+     "bones": 23,
+     "frames": 90,
+     "loop": true,
+     "partial": false
+    },
+    "erupt": {
+     "bones": 23,
+     "frames": 60,
+     "loop": false,
+     "partial": false
+    },
+    "hurl": {
+     "bones": 23,
+     "frames": 40,
+     "loop": false,
+     "partial": false
+    },
+    "idle": {
+     "bones": 23,
+     "frames": 60,
+     "loop": true,
+     "partial": false
+    },
+    "kneel": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false
+    },
+    "lash": {
+     "bones": 23,
+     "frames": 54,
+     "loop": false,
+     "partial": false
+    },
+    "reel": {
+     "bones": 23,
+     "frames": 60,
+     "loop": false,
+     "partial": false
+    },
+    "rip": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false
+    },
+    "rise": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false
+    },
+    "roar": {
+     "bones": 23,
+     "frames": 60,
+     "loop": false,
+     "partial": false
+    },
+    "run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    },
+    "snare": {
+     "bones": 23,
+     "frames": 48,
+     "loop": false,
+     "partial": false
+    },
+    "stomp": {
+     "bones": 23,
+     "frames": 40,
+     "loop": false,
+     "partial": false
+    },
+    "uproot": {
+     "bones": 23,
+     "frames": 72,
+     "loop": false,
+     "partial": false
+    },
+    "walk": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    }
+   },
+   "conversion_error_m": 0.000103,
+   "fps": 30,
+   "gaits": {
+    "run": {
+     "contact_error_m": 0.0,
+     "duty": 0.42,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 1.849354,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 12.354
+    },
+    "walk": {
+     "contact_error_m": 0.0,
+     "duty": 0.6,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 1.449147,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 12.354
+    }
+   },
+   "keys": {
+    "erupt": [
+     0.0,
+     0.75,
+     1.05,
+     1.4,
+     2.0
+    ],
+    "hurl": [
+     0.0,
+     0.55,
+     0.8,
+     1.0,
+     1.3333333333333333
+    ],
+    "hurl_release": 0.8,
+    "kneel_hit": 0.55,
+    "lash": [
+     0.0,
+     0.7,
+     1.0,
+     1.3,
+     1.8
+    ],
+    "rip_grip": 0.7,
+    "snare": [
+     0.0,
+     0.55,
+     0.8,
+     1.1,
+     1.6
+    ],
+    "stomp": [
+     0.0,
+     0.5,
+     0.75,
+     0.95,
+     1.3333333333333333
+    ],
+    "uproot_tear": 1.1
+   },
+   "step_m": 6.177
+  },
+  "detail": {
+   "albedo": "rootwarden_bark_albedo.png",
+   "normal": "rootwarden_bark_normal.png"
+  },
+  "detail_tile_m": {
+   "bark": [
+    2.0,
+    3.2
+   ]
+  },
+  "export_scale": 5.823491,
+  "glb_bytes": 1726096,
+  "glow_alpha": 0.35,
+  "height_m": 21.3,
+  "kind": "rootwarden",
+  "outfit": [
+   "loincloth"
+  ],
+  "pieces": {
+   "antlers": {
+    "bone": "head",
+    "material": "bark",
+    "node": "antlers",
+    "plate": false,
+    "sap": false,
+    "top_m": 23.565887,
+    "tris": 1728
+   },
+   "bark_back": {
+    "body_vertices": 916,
+    "bone": "spine_03",
+    "centre_m": [
+     0.055367,
+     1.389994,
+     16.791129
+    ],
+    "fungi": 3,
+    "layers": 2,
+    "material": "bark",
+    "node": "bark_back",
+    "plate": true,
+    "sap": false,
+    "thick_m": 0.58,
+    "tris": 962
+   },
+   "bark_forearm_r": {
+    "body_vertices": 1550,
+    "bone": "lowerarm_r",
+    "centre_m": [
+     -5.88626,
+     -1.39572,
+     14.168577
+    ],
+    "fungi": 0,
+    "layers": 1,
+    "material": "bark",
+    "node": "bark_forearm_r",
+    "plate": true,
+    "sap": false,
+    "thick_m": 0.4,
+    "tris": 520
+   },
+   "bark_knot": {
+    "body_vertices": 471,
+    "bone": "lowerarm_l",
+    "centre_m": [
+     6.277339,
+     -1.280904,
+     14.463672
+    ],
+    "fungi": 0,
+    "layers": 1,
+    "material": "bark",
+    "node": "bark_knot",
+    "plate": true,
+    "sap": false,
+    "thick_m": 1.15,
+    "tris": 619
+   },
+   "bark_shin_l": {
+    "body_vertices": 408,
+    "bone": "calf_l",
+    "centre_m": [
+     2.077147,
+     -0.910266,
+     5.326153
+    ],
+    "fungi": 1,
+    "layers": 1,
+    "material": "bark",
+    "node": "bark_shin_l",
+    "plate": true,
+    "sap": false,
+    "thick_m": 0.46,
+    "tris": 553
+   },
+   "bark_shin_r": {
+    "body_vertices": 402,
+    "bone": "calf_r",
+    "centre_m": [
+     -2.022992,
+     -0.887046,
+     5.577165
+    ],
+    "fungi": 1,
+    "layers": 1,
+    "material": "bark",
+    "node": "bark_shin_r",
+    "plate": true,
+    "sap": false,
+    "thick_m": 0.46,
+    "tris": 554
+   },
+   "bark_shoulder_l": {
+    "body_vertices": 819,
+    "bone": "upperarm_l",
+    "centre_m": [
+     2.207483,
+     -0.472999,
+     18.302178
+    ],
+    "fungi": 2,
+    "layers": 2,
+    "material": "bark",
+    "node": "bark_shoulder_l",
+    "plate": true,
+    "sap": false,
+    "thick_m": 0.44,
+    "tris": 808
+   },
+   "bark_shoulder_r": {
+    "body_vertices": 821,
+    "bone": "upperarm_r",
+    "centre_m": [
+     -2.219082,
+     -0.52926,
+     18.280741
+    ],
+    "fungi": 2,
+    "layers": 2,
+    "material": "bark",
+    "node": "bark_shoulder_r",
+    "plate": true,
+    "sap": false,
+    "thick_m": 0.44,
+    "tris": 808
+   },
+   "roots": {
+    "bone": "hand_l",
+    "material": "bark",
+    "node": "roots",
+    "plate": false,
+    "roots": 9,
+    "sap": false,
+    "tip_local": [
+     -0.921391,
+     10.578133,
+     -2.873258
+    ],
+    "trail_m": 11.0,
+    "tris": 2008
+   },
+   "sap_bark_back": {
+    "bone": "spine_03",
+    "material": "bark",
+    "node": "sap_bark_back",
+    "plate": "bark_back",
+    "sap": true,
+    "tris": 160
+   },
+   "sap_bark_forearm_r": {
+    "bone": "lowerarm_r",
+    "material": "bark",
+    "node": "sap_bark_forearm_r",
+    "plate": "bark_forearm_r",
+    "sap": true,
+    "tris": 159
+   },
+   "sap_bark_knot": {
+    "bone": "lowerarm_l",
+    "material": "bark",
+    "node": "sap_bark_knot",
+    "plate": "bark_knot",
+    "sap": true,
+    "tris": 159
+   },
+   "sap_bark_shin_l": {
+    "bone": "calf_l",
+    "material": "bark",
+    "node": "sap_bark_shin_l",
+    "plate": "bark_shin_l",
+    "sap": true,
+    "tris": 159
+   },
+   "sap_bark_shin_r": {
+    "bone": "calf_r",
+    "material": "bark",
+    "node": "sap_bark_shin_r",
+    "plate": "bark_shin_r",
+    "sap": true,
+    "tris": 160
+   },
+   "sap_bark_shoulder_l": {
+    "bone": "upperarm_l",
+    "material": "bark",
+    "node": "sap_bark_shoulder_l",
+    "plate": "bark_shoulder_l",
+    "sap": true,
+    "tris": 160
+   },
+   "sap_bark_shoulder_r": {
+    "bone": "upperarm_r",
+    "material": "bark",
+    "node": "sap_bark_shoulder_r",
+    "plate": "bark_shoulder_r",
+    "sap": true,
+    "tris": 160
+   },
+   "tree": {
+    "bone": "hand_r",
+    "foot_local": [
+     -1.546965,
+     0.192763,
+     -4.333532
+    ],
+    "head_local": [
+     1.909919,
+     4.164064,
+     7.552539
+    ],
+    "length_m": 13.0,
+    "material": "bark",
+    "node": "tree",
+    "plate": false,
+    "sap": false,
+    "tris": 1340
+   }
+  },
+  "plates": [
+   "bark_shoulder_l",
+   "bark_shoulder_r",
+   "bark_back",
+   "bark_forearm_r",
+   "bark_shin_l",
+   "bark_shin_r",
+   "bark_knot"
+  ],
+  "shared": {
+   "budget": 8840,
+   "culled_skin": 330,
+   "src_tris": 26762,
+   "tris": 8840
+  },
+  "tris_max": 9000,
+  "used_by": [
+   "enemy.rootwarden (B3: RootwardenRig)",
+   "tools/rootwarden_stills.gd"
+  ],
+  "variants": {
+   "rootwarden": {
+    "far": {
+     "node": "rootwarden_far",
+     "tris": 320
+    },
+    "game_height_m": 21.3,
+    "game_scale": 1.0,
+    "grip_axis_l": [
+     -0.265911,
+     0.305486,
+     0.914316
+    ],
+    "grip_axis_r": [
+     0.265914,
+     0.305485,
+     0.914313
+    ],
+    "grip_local_l": [
+     0.323757,
+     1.597996,
+     -0.127706
+    ],
+    "grip_local_r": [
+     -0.32376,
+     1.597993,
+     -0.127692
+    ],
+    "height_m": 21.3,
+    "height_with_antlers_m": 23.565887,
+    "index": 0,
+    "joints": {
+     "Root": [
+      0.0,
+      0.23553,
+      0.0
+     ],
+     "ball_l": [
+      2.258763,
+      -1.987171,
+      0.080298
+     ],
+     "ball_r": [
+      -2.258764,
+      -1.987171,
+      0.080299
+     ],
+     "calf_l": [
+      1.863185,
+      -0.337804,
+      7.099765
+     ],
+     "calf_r": [
+      -1.863185,
+      -0.337805,
+      7.099765
+     ],
+     "clavicle_l": [
+      0.300187,
+      -0.898205,
+      18.004751
+     ],
+     "clavicle_r": [
+      -0.300188,
+      -0.898205,
+      18.004751
+     ],
+     "foot_l": [
+      2.224807,
+      0.013169,
+      1.053671
+     ],
+     "foot_r": [
+      -2.224807,
+      0.013169,
+      1.053671
+     ],
+     "hand_l": [
+      6.634585,
+      -2.536919,
+      13.020069
+     ],
+     "hand_r": [
+      -6.634585,
+      -2.536919,
+      13.020069
+     ],
+     "head": [
+      -0.0,
+      -1.296496,
+      19.89962
+     ],
+     "lowerarm_l": [
+      4.814195,
+      -0.462784,
+      15.141687
+     ],
+     "lowerarm_r": [
+      -4.814195,
+      -0.462785,
+      15.141687
+     ],
+     "neck_01": [
+      -0.0,
+      -0.857414,
+      19.03857
+     ],
+     "pelvis": [
+      0.0,
+      -0.087706,
+      12.478521
+     ],
+     "spine_01": [
+      -0.0,
+      0.310734,
+      13.457799
+     ],
+     "spine_02": [
+      -0.0,
+      0.239659,
+      14.228927
+     ],
+     "spine_03": [
+      -0.0,
+      0.599349,
+      14.880693
+     ],
+     "thigh_l": [
+      1.462922,
+      0.045897,
+      12.090541
+     ],
+     "thigh_r": [
+      -1.462923,
+      0.045897,
+      12.090541
+     ],
+     "upperarm_l": [
+      2.451711,
+      -0.612058,
+      17.648926
+     ],
+     "upperarm_r": [
+      -2.451711,
+      -0.612058,
+      17.648926
+     ]
+    },
+    "pieces": [
+     "eyes"
+    ],
+    "reach_m": 8.86505,
+    "tris": 8930,
+    "verts": 4553
+   }
+  },
+  "weak_points": {
+   "bark_back": "back",
+   "bark_forearm_r": "forearm_r",
+   "bark_knot": "knot",
+   "bark_shin_l": "shin_l",
+   "bark_shin_r": "shin_r",
+   "bark_shoulder_l": "shoulder_l",
+   "bark_shoulder_r": "shoulder_r"
+  }
+ },
+ "schema_version": 1,
+ "stoneback": {
+  "bake": {
+   "band_texels": {
+    "cloth": 1528,
+    "faction": 1532,
+    "hair": 1526,
+    "none": 19949,
+    "skin": 41001
+   },
+   "coverage": {
+    "256": 0.2983,
+    "512": 0.2315
+   },
+   "files": {
+    "albedo": "stoneback_albedo.png",
+    "normal": "stoneback_normal.png",
+    "orm": "stoneback_orm.png"
+   },
+   "rays": 24,
+   "sizes": {
+    "albedo": 512,
+    "normal": 256,
+    "orm": 256
+   }
+  },
+  "checks": {
+   "club_idle_dir": [
+    -0.274661,
+    -0.547142,
+    -0.790694
+   ],
+   "crown_m": {
+    "charge_peak": 16.034494,
+    "idle": [
+     17.489201,
+     17.606981
+    ],
+    "overhead_peak": 16.791711,
+    "roar": [
+     17.010439,
+     17.579019
+    ],
+    "run": [
+     16.628097,
+     17.042668
+    ],
+    "throw_peak": 16.637833,
+    "walk": [
+     16.943943,
+     17.13125
+    ]
+   },
+   "idle_club_lowest_m": 0.020038,
+   "kneel": {
+    "bones": {
+     "calf_l": {
+      "idle": {
+       "basis": [
+        0.999653,
+        -0.024134,
+        0.010582,
+        0.022697,
+        0.992568,
+        0.119553,
+        -0.013389,
+        -0.119271,
+        0.992771
+       ],
+       "head": [
+        -1.744607,
+        5.381021,
+        -0.868638
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.995078,
+        -0.001434,
+        0.099085,
+        -0.009229,
+        0.994208,
+        0.107072,
+        -0.098665,
+        -0.10746,
+        0.989302
+       ],
+       "head": [
+        -2.048295,
+        5.376715,
+        -4.336584
+       ]
+      }
+     },
+     "calf_r": {
+      "idle": {
+       "basis": [
+        0.999653,
+        0.024134,
+        -0.010582,
+        -0.022697,
+        0.992568,
+        0.119553,
+        0.013389,
+        -0.119271,
+        0.992771
+       ],
+       "head": [
+        1.744607,
+        5.381021,
+        -0.868638
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.991934,
+        0.11121,
+        0.060827,
+        -0.07605,
+        -0.138222,
+        -0.987477,
+        -0.10141,
+        -0.984138,
+        0.145565
+       ],
+       "head": [
+        2.155014,
+        0.4564,
+        0.018662
+       ]
+      }
+     },
+     "head": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        16.360708,
+        -0.878497
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.885892,
+        0.014247,
+        -0.463672,
+        0.227739,
+        0.85743,
+        0.461464,
+        0.404141,
+        -0.514403,
+        0.756346
+       ],
+       "head": [
+        0.093891,
+        10.732519,
+        -2.643638
+       ]
+      }
+     },
+     "lowerarm_l": {
+      "idle": {
+       "basis": [
+        0.931248,
+        -0.351197,
+        0.09715,
+        0.327712,
+        0.923775,
+        0.198103,
+        -0.159318,
+        -0.152646,
+        0.975355
+       ],
+       "head": [
+        -3.369604,
+        12.033338,
+        -0.896434
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.161454,
+        -0.487775,
+        -0.857909,
+        0.14312,
+        0.848552,
+        -0.509389,
+        0.976447,
+        -0.205027,
+        -0.067192
+       ],
+       "head": [
+        -3.764505,
+        6.758895,
+        -3.105795
+       ]
+      }
+     },
+     "lowerarm_r": {
+      "idle": {
+       "basis": [
+        0.803124,
+        0.595304,
+        -0.024596,
+        -0.508251,
+        0.706056,
+        0.493119,
+        0.310922,
+        -0.383535,
+        0.869614
+       ],
+       "head": [
+        2.569053,
+        12.027021,
+        -1.57735
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.426252,
+        0.193524,
+        0.883661,
+        -0.153691,
+        0.97814,
+        -0.140079,
+        -0.891453,
+        -0.076101,
+        0.446677
+       ],
+       "head": [
+        4.288268,
+        7.82548,
+        -1.254769
+       ]
+      }
+     },
+     "pelvis": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        9.777819,
+        -0.132348
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.994522,
+        -0.0,
+        -0.104528,
+        0.008201,
+        0.996917,
+        0.078029,
+        0.104206,
+        -0.078459,
+        0.991456
+       ],
+       "head": [
+        0.0,
+        4.847784,
+        -0.132348
+       ]
+      }
+     },
+     "spine_02": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        11.482078,
+        0.174798
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.972622,
+        -0.038811,
+        -0.229128,
+        0.095074,
+        0.966123,
+        0.239932,
+        0.212054,
+        -0.255148,
+        0.943363
+       ],
+       "head": [
+        -0.041761,
+        6.556855,
+        -0.018661
+       ]
+      }
+     },
+     "spine_03": {
+      "idle": {
+       "basis": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+       ],
+       "head": [
+        0.0,
+        12.130855,
+        0.388191
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.952913,
+        -0.050605,
+        -0.298993,
+        0.150583,
+        0.934789,
+        0.321706,
+        0.263215,
+        -0.351581,
+        0.898392
+       ],
+       "head": [
+        -0.115834,
+        7.234853,
+        0.017112
+       ]
+      }
+     },
+     "thigh_l": {
+      "idle": {
+       "basis": [
+        0.999547,
+        0.027089,
+        -0.013089,
+        -0.028527,
+        0.991579,
+        -0.126324,
+        0.009557,
+        0.12664,
+        0.991903
+       ],
+       "head": [
+        -1.233751,
+        9.631347,
+        0.028135
+       ]
+      },
+      "kneel": {
+       "basis": [
+        -0.927412,
+        0.247983,
+        0.280022,
+        0.217987,
+        -0.25003,
+        0.94338,
+        0.303956,
+        0.935943,
+        0.177824
+       ],
+       "head": [
+        -1.243768,
+        4.704167,
+        -0.090308
+       ]
+      }
+     },
+     "thigh_r": {
+      "idle": {
+       "basis": [
+        0.999547,
+        -0.027089,
+        0.013089,
+        0.028527,
+        0.991579,
+        -0.126324,
+        -0.009557,
+        0.12664,
+        0.991903
+       ],
+       "head": [
+        1.233751,
+        9.631347,
+        0.028135
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.989905,
+        -0.120991,
+        -0.073819,
+        0.123478,
+        0.991891,
+        0.030102,
+        0.069578,
+        -0.038913,
+        0.996817
+       ],
+       "head": [
+        1.210218,
+        4.724403,
+        0.166821
+       ]
+      }
+     },
+     "upperarm_l": {
+      "idle": {
+       "basis": [
+        0.946126,
+        -0.320605,
+        -0.045373,
+        0.307184,
+        0.933031,
+        -0.187327,
+        0.102392,
+        0.163297,
+        0.981249
+       ],
+       "head": [
+        -2.296475,
+        14.952121,
+        -0.47293
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.423077,
+        0.23987,
+        -0.873767,
+        0.25877,
+        0.892175,
+        0.370219,
+        0.868357,
+        -0.382735,
+        0.315388
+       ],
+       "head": [
+        -2.192784,
+        9.382682,
+        -2.401747
+       ]
+      }
+     },
+     "upperarm_r": {
+      "idle": {
+       "basis": [
+        0.830265,
+        0.555266,
+        0.048374,
+        -0.492666,
+        0.7717,
+        -0.402193,
+        -0.260654,
+        0.310094,
+        0.914276
+       ],
+       "head": [
+        2.296475,
+        14.952121,
+        -0.47293
+       ]
+      },
+      "kneel": {
+       "basis": [
+        0.773042,
+        -0.204899,
+        0.600352,
+        -0.127436,
+        0.876942,
+        0.463392,
+        -0.621422,
+        -0.434729,
+        0.651802
+       ],
+       "head": [
+        2.167075,
+        10.138416,
+        -1.221367
+       ]
+      }
+     }
+    },
+    "idle_crown_m": 17.559662,
+    "knee_on_ground_m": 0.4564,
+    "kneel_crown_m": 11.760539,
+    "pelvis_m": 4.847784
+   },
+   "overhead_left_off_trunk_m": 0.00028
+  },
+  "clips": {
+   "clips": {
+    "charge": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false,
+     "windup": true
+    },
+    "charge_run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false,
+     "windup": false
+    },
+    "death": {
+     "bones": 23,
+     "frames": 75,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "idle": {
+     "bones": 23,
+     "frames": 60,
+     "loop": true,
+     "partial": false,
+     "windup": false
+    },
+    "kneel": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "overhead": {
+     "bones": 23,
+     "frames": 30,
+     "loop": false,
+     "partial": false,
+     "windup": true
+    },
+    "reel": {
+     "bones": 23,
+     "frames": 72,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "release": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "rip": {
+     "bones": 23,
+     "frames": 30,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "rise": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "roar": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false,
+     "windup": false
+    },
+    "smash": {
+     "bones": 23,
+     "frames": 54,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "sweep": {
+     "bones": 23,
+     "frames": 66,
+     "loop": false,
+     "partial": false,
+     "windup": false
+    },
+    "throw": {
+     "bones": 23,
+     "frames": 30,
+     "loop": false,
+     "partial": false,
+     "windup": true
+    },
+    "walk": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false,
+     "windup": false
+    }
+   },
+   "conversion_error_m": 0.000161,
+   "fps": 30,
+   "gaits": {
+    "run": {
+     "contact_error_m": 0.0,
+     "duty": 0.42,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.871063,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 11.682
+    },
+    "walk": {
+     "contact_error_m": 0.0,
+     "duty": 0.6,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.670002,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 11.682
+    }
+   },
+   "step_m": 5.841
+  },
+  "detail": {
+   "bark_albedo": "stoneback_bark_albedo.png",
+   "bark_normal": "stoneback_bark_normal.png",
+   "stone_albedo": "stoneback_stone_albedo.png",
+   "stone_normal": "stoneback_stone_normal.png"
+  },
+  "detail_tile_m": {
+   "bark": [
+    2.4,
+    4.0
+   ],
+   "stone": 3.4
+  },
+  "export_scale": 4.839239,
+  "glb_bytes": 1421696,
+  "height_m": 17.7,
+  "kind": "stoneback",
+  "outfit": [
+   "kilt",
+   "loincloth",
+   "belt"
+  ],
+  "pieces": {
+   "boulder": {
+    "material": "stone",
+    "node": "boulder",
+    "tris": 320
+   },
+   "club": {
+    "handle_r_m": 0.150188,
+    "head_local": [
+     2.221203,
+     3.683557,
+     6.600797
+    ],
+    "length_m": 9.625,
+    "material": "bark",
+    "node": "club",
+    "root_ball_r_m": 1.5,
+    "tris": 2270
+   },
+   "plate_back": {
+    "bands": 2,
+    "body_vertices": 920,
+    "centre_m": [
+     0.176175,
+     1.533606,
+     13.8174
+    ],
+    "material": "stone",
+    "node": "plate_back",
+    "slabs": 2,
+    "thick_m": 0.62,
+    "tris": 640,
+    "weak_point": "back"
+   },
+   "plate_brow": {
+    "bands": 1,
+    "body_vertices": 508,
+    "centre_m": [
+     0.013257,
+     -1.277162,
+     17.453585
+    ],
+    "material": "stone",
+    "node": "plate_brow",
+    "slabs": 1,
+    "thick_m": 0.18,
+    "tris": 319,
+    "weak_point": "brow"
+   },
+   "plate_forearm_l": {
+    "bands": 2,
+    "body_vertices": 144,
+    "centre_m": [
+     5.456641,
+     -1.2744,
+     11.731156
+    ],
+    "material": "stone",
+    "node": "plate_forearm_l",
+    "slabs": 1,
+    "thick_m": 0.34,
+    "tris": 260
+   },
+   "plate_forearm_r": {
+    "bands": 2,
+    "body_vertices": 201,
+    "centre_m": [
+     -5.317916,
+     -1.276412,
+     11.916441
+    ],
+    "material": "stone",
+    "node": "plate_forearm_r",
+    "slabs": 1,
+    "thick_m": 0.34,
+    "tris": 260
+   },
+   "plate_shin_l": {
+    "bands": 2,
+    "body_vertices": 158,
+    "centre_m": [
+     1.898721,
+     -0.613217,
+     3.548927
+    ],
+    "material": "stone",
+    "node": "plate_shin_l",
+    "slabs": 1,
+    "thick_m": 0.4,
+    "tris": 269
+   },
+   "plate_shin_r": {
+    "bands": 2,
+    "body_vertices": 216,
+    "centre_m": [
+     -2.024656,
+     -0.601383,
+     3.408952
+    ],
+    "material": "stone",
+    "node": "plate_shin_r",
+    "slabs": 1,
+    "thick_m": 0.4,
+    "tris": 270
+   },
+   "plate_shoulder_l": {
+    "bands": 1,
+    "body_vertices": 306,
+    "centre_m": [
+     2.570997,
+     -0.246555,
+     15.684358
+    ],
+    "material": "stone",
+    "node": "plate_shoulder_l",
+    "slabs": 2,
+    "thick_m": 0.38,
+    "tris": 460,
+    "weak_point": "shoulder_l"
+   },
+   "plate_shoulder_r": {
+    "bands": 1,
+    "body_vertices": 212,
+    "centre_m": [
+     -2.415684,
+     -0.479197,
+     15.809718
+    ],
+    "material": "stone",
+    "node": "plate_shoulder_r",
+    "slabs": 2,
+    "thick_m": 0.38,
+    "tris": 459,
+    "weak_point": "shoulder_r"
+   },
+   "shackles": {
+    "material": "body",
+    "node": "shackles",
+    "tris": 1560
+   }
+  },
+  "plates": [
+   "plate_shoulder_l",
+   "plate_shoulder_r",
+   "plate_back",
+   "plate_brow",
+   "plate_forearm_l",
+   "plate_forearm_r",
+   "plate_shin_l",
+   "plate_shin_r"
+  ],
+  "shared": {
+   "budget": 8840,
+   "culled_skin": 759,
+   "src_tris": 27405,
+   "tris": 8838
+  },
+  "tris_max": 9000,
+  "used_by": [
+   "tools/character_sheet.gd sheet d (A1; no encounter yet)"
+  ],
+  "variants": {
+   "stoneback": {
+    "far": {
+     "node": "stoneback_far",
+     "tris": 300
+    },
+    "game_height_m": 17.7,
+    "game_scale": 1.0,
+    "grip_axis_l": [
+     -0.465618,
+     0.293156,
+     0.835033
+    ],
+    "grip_axis_r": [
+     0.336814,
+     0.303513,
+     0.891314
+    ],
+    "grip_local_l": [
+     0.184687,
+     1.423503,
+     -0.16654
+    ],
+    "grip_local_r": [
+     -0.304905,
+     1.40721,
+     -0.084061
+    ],
+    "height_m": 17.7,
+    "height_with_plates_m": 17.965297,
+    "index": 0,
+    "joints": {
+     "Root": [
+      0.0,
+      0.254579,
+      0.0
+     ],
+     "ball_l": [
+      2.125234,
+      -1.883667,
+      0.056085
+     ],
+     "ball_r": [
+      -2.125235,
+      -1.883667,
+      0.056085
+     ],
+     "calf_l": [
+      1.631697,
+      -0.317771,
+      5.429747
+     ],
+     "calf_r": [
+      -1.631698,
+      -0.317771,
+      5.429747
+     ],
+     "clavicle_l": [
+      0.260834,
+      -0.592464,
+      15.105187
+     ],
+     "clavicle_r": [
+      -0.260835,
+      -0.592464,
+      15.105186
+     ],
+     "foot_l": [
+      2.083422,
+      -0.109189,
+      0.849209
+     ],
+     "foot_r": [
+      -2.083422,
+      -0.109189,
+      0.849209
+     ],
+     "hand_l": [
+      5.815252,
+      -2.307636,
+      10.931563
+     ],
+     "hand_r": [
+      -5.815252,
+      -2.307636,
+      10.931563
+     ],
+     "head": [
+      -0.0,
+      -0.878497,
+      16.501045
+     ],
+     "lowerarm_l": [
+      4.251756,
+      -0.293036,
+      12.644037
+     ],
+     "lowerarm_r": [
+      -4.251757,
+      -0.293036,
+      12.644037
+     ],
+     "neck_01": [
+      -0.0,
+      -0.503036,
+      15.772062
+     ],
+     "pelvis": [
+      0.0,
+      -0.132348,
+      9.918158
+     ],
+     "spine_01": [
+      -0.0,
+      0.266635,
+      10.87772
+     ],
+     "spine_02": [
+      -0.0,
+      0.174798,
+      11.622416
+     ],
+     "spine_03": [
+      -0.0,
+      0.388191,
+      12.271194
+     ],
+     "thigh_l": [
+      1.233751,
+      0.028135,
+      9.771685
+     ],
+     "thigh_r": [
+      -1.233752,
+      0.028135,
+      9.771685
+     ],
+     "upperarm_l": [
+      2.296475,
+      -0.472929,
+      15.092459
+     ],
+     "upperarm_r": [
+      -2.296476,
+      -0.472929,
+      15.092458
+     ]
+    },
+    "pieces": [
+     "eyes"
+    ],
+    "reach_m": 7.922371,
+    "tris": 8931,
+    "verts": 4681
+   }
+  },
+  "weak_points": {
+   "plate_back": "back",
+   "plate_brow": "brow",
+   "plate_shoulder_l": "shoulder_l",
+   "plate_shoulder_r": "shoulder_r"
+  }
+ },
+ "toolchain": {
+  "bpy": "5.3.0",
+  "cpu": {
+   "flags_sha256": "c339bde104692497",
+   "model": "Intel(R) Xeon(R) Processor @ 2.10GHz"
+  },
+  "numpy": "2.5.4",
+  "openexr": "3.5.4",
+  "pillow": "13.0.0",
+  "python": "3.13.18",
+  "scipy": "1.18.1"
+ },
+ "troll": {
+  "bake": {
+   "band_texels": {
+    "cloth": 3888,
+    "faction": 1527,
+    "hair": 1530,
+    "none": 8881,
+    "skin": 49710
+   },
+   "coverage": {
+    "256": 0.2863,
+    "512": 0.2184
+   },
+   "files": {
+    "albedo": "troll_albedo.png",
+    "normal": "troll_normal.png",
+    "orm": "troll_orm.png"
+   },
+   "rays": 24,
+   "sizes": {
+    "albedo": 512,
+    "normal": 256,
+    "orm": 256
+   }
+  },
+  "clips": {
+   "clips": {
+    "brace": {
+     "bones": 23,
+     "frames": 1,
+     "loop": false,
+     "partial": false
+    },
+    "death": {
+     "bones": 23,
+     "frames": 30,
+     "loop": false,
+     "partial": false
+    },
+    "grip_l": {
+     "bones": 1,
+     "frames": 1,
+     "loop": false,
+     "partial": true
+    },
+    "grip_r": {
+     "bones": 1,
+     "frames": 1,
+     "loop": false,
+     "partial": true
+    },
+    "idle": {
+     "bones": 23,
+     "frames": 60,
+     "loop": true,
+     "partial": false
+    },
+    "roar": {
+     "bones": 23,
+     "frames": 24,
+     "loop": false,
+     "partial": false
+    },
+    "run": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    },
+    "slam": {
+     "bones": 23,
+     "frames": 36,
+     "loop": false,
+     "partial": false
+    },
+    "walk": {
+     "bones": 23,
+     "frames": 32,
+     "loop": true,
+     "partial": false
+    }
+   },
+   "conversion_error_m": 2e-05,
+   "fps": 30,
+   "gaits": {
+    "run": {
+     "contact_error_m": 0.0,
+     "duty": 0.42,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.48119,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 4.854
+    },
+    "walk": {
+     "contact_error_m": 0.0,
+     "duty": 0.6,
+     "ground_lift_m": 0.0,
+     "keys": 33,
+     "pelvis_drop_m": 0.747713,
+     "slide_m": 0.0,
+     "stride_error": 0.0,
+     "stride_m": 4.854
+    }
+   },
+   "step_m": 2.427
+  },
+  "export_scale": 1.503718,
+  "gear": {
+   "troll_matriarch": {
+    "game_height_m": 9.0,
+    "game_scale": 1.636364,
+    "node": "troll_matriarch_gear",
+    "on": "troll",
+    "pieces": [
+     "hide_mantle",
+     "bone_crown"
+    ],
+    "tris": 2152
+   }
+  },
+  "glb_bytes": 1478804,
+  "height_m": 5.5,
+  "kind": "troll",
+  "outfit": [
+   "loincloth"
+  ],
+  "shared": {
+   "budget": 8840,
+   "culled_skin": 232,
+   "src_tris": 26740,
+   "tris": 8840
+  },
+  "tris_max": 9000,
+  "used_by": [
+   "enemy.troll",
+   "enemy.troll_whelp (the whelp variant)",
+   "enemy.troll_matriarch (with the troll_matriarch gear)"
+  ],
+  "variants": {
+   "troll": {
+    "far": {
+     "node": "troll_far",
+     "tris": 299
+    },
+    "game_height_m": 5.5,
+    "game_scale": 1.0,
+    "grip_axis_l": [
+     -0.012132,
+     0.302183,
+     0.953171
+    ],
+    "grip_axis_r": [
+     0.012126,
+     0.302183,
+     0.953172
+    ],
+    "grip_local_l": [
+     0.094602,
+     0.527369,
+     -0.068801
+    ],
+    "grip_local_r": [
+     -0.094601,
+     0.527369,
+     -0.068802
+    ],
+    "height_m": 5.5,
+    "index": 0,
+    "joints": {
+     "Root": [
+      0.0,
+      0.084275,
+      0.0
+     ],
+     "ball_l": [
+      0.703072,
+      -0.683074,
+      0.010018
+     ],
+     "ball_r": [
+      -0.703073,
+      -0.683074,
+      0.010018
+     ],
+     "calf_l": [
+      0.536931,
+      -0.106245,
+      1.640947
+     ],
+     "calf_r": [
+      -0.536931,
+      -0.106245,
+      1.640947
+     ],
+     "clavicle_l": [
+      0.08645,
+      -0.586537,
+      4.67864
+     ],
+     "clavicle_r": [
+      -0.086451,
+      -0.586537,
+      4.67864
+     ],
+     "foot_l": [
+      0.689239,
+      -0.043335,
+      0.267692
+     ],
+     "foot_r": [
+      -0.68924,
+      -0.043335,
+      0.267692
+     ],
+     "hand_l": [
+      2.068202,
+      -0.48797,
+      3.161595
+     ],
+     "hand_r": [
+      -2.068203,
+      -0.48797,
+      3.161595
+     ],
+     "head": [
+      -0.0,
+      -0.836688,
+      5.058366
+     ],
+     "lowerarm_l": [
+      1.540727,
+      -0.135309,
+      3.976025
+     ],
+     "lowerarm_r": [
+      -1.540728,
+      -0.135309,
+      3.976025
+     ],
+     "neck_01": [
+      -0.0,
+      -0.651629,
+      4.877127
+     ],
+     "pelvis": [
+      -0.0,
+      -0.020665,
+      3.147703
+     ],
+     "spine_01": [
+      -0.0,
+      0.092695,
+      3.472784
+     ],
+     "spine_02": [
+      -0.0,
+      0.062987,
+      3.731519
+     ],
+     "spine_03": [
+      -0.0,
+      0.121914,
+      3.954264
+     ],
+     "thigh_l": [
+      0.40503,
+      0.016977,
+      3.10319
+     ],
+     "thigh_r": [
+      -0.40503,
+      0.016977,
+      3.10319
+     ],
+     "upperarm_l": [
+      0.882864,
+      -0.555438,
+      4.692854
+     ],
+     "upperarm_r": [
+      -0.882864,
+      -0.555438,
+      4.692854
+     ]
+    },
+    "pieces": [
+     "eyes"
+    ],
+    "reach_bands": {
+     "troll": {
+      "arm_m": 1.8,
+      "need_m": 2.695602,
+      "ok": true,
+      "pivot_m": [
+       1.42,
+       4.24,
+       0.0
+      ],
+      "pivot_to_shoulder_m": 0.895602,
+      "ratio": 1.014022,
+      "reach_m": 2.733399,
+      "scale": 1.0,
+      "shoulder_m": [
+       0.882864,
+       0.555438,
+       4.692854
+      ]
+     },
+     "troll_matriarch": {
+      "arm_m": 2.9,
+      "need_m": 4.362433,
+      "ok": true,
+      "pivot_m": [
+       2.32,
+       6.94,
+       0.0
+      ],
+      "pivot_to_shoulder_m": 1.462433,
+      "ratio": 1.025307,
+      "reach_m": 4.472835,
+      "scale": 1.636364,
+      "shoulder_m": [
+       1.444686,
+       0.908898,
+       7.679216
+      ]
+     }
+    },
+    "reach_m": 2.733399,
+    "tris": 8935,
+    "verts": 4544
+   },
+   "whelp": {
+    "far": {
+     "node": "whelp_far",
+     "tris": 297
+    },
+    "game_height_m": 3.5,
+    "game_scale": 0.595392,
+    "grip_axis_l": [
+     -0.072236,
+     0.207814,
+     0.975496
+    ],
+    "grip_axis_r": [
+     0.072232,
+     0.207815,
+     0.975497
+    ],
+    "grip_local_l": [
+     0.03686,
+     0.495985,
+     -0.014607
+    ],
+    "grip_local_r": [
+     -0.03686,
+     0.495985,
+     -0.014608
+    ],
+    "height_m": 5.878478,
+    "index": 1,
+    "joints": {
+     "Root": [
+      0.0,
+      0.084275,
+      0.0
+     ],
+     "ball_l": [
+      0.747658,
+      -0.666604,
+      0.009854
+     ],
+     "ball_r": [
+      -0.747659,
+      -0.666604,
+      0.009854
+     ],
+     "calf_l": [
+      0.542094,
+      -0.144675,
+      1.656762
+     ],
+     "calf_r": [
+      -0.542094,
+      -0.144675,
+      1.656762
+     ],
+     "clavicle_l": [
+      0.087325,
+      -0.503693,
+      4.852311
+     ],
+     "clavicle_r": [
+      -0.087326,
+      -0.503693,
+      4.852311
+     ],
+     "foot_l": [
+      0.729358,
+      -0.05653,
+      0.262398
+     ],
+     "foot_r": [
+      -0.729358,
+      -0.05653,
+      0.262398
+     ],
+     "hand_l": [
+      2.077581,
+      -0.592934,
+      3.291707
+     ],
+     "hand_r": [
+      -2.077582,
+      -0.592934,
+      3.291707
+     ],
+     "head": [
+      -0.0,
+      -0.748001,
+      5.304679
+     ],
+     "lowerarm_l": [
+      1.538744,
+      -0.131821,
+      4.063649
+     ],
+     "lowerarm_r": [
+      -1.538744,
+      -0.131821,
+      4.063649
+     ],
+     "neck_01": [
+      -0.0,
+      -0.538445,
+      5.074305
+     ],
+     "pelvis": [
+      -0.0,
+      -0.020665,
+      3.147703
+     ],
+     "spine_01": [
+      -0.0,
+      0.095658,
+      3.492271
+     ],
+     "spine_02": [
+      -0.0,
+      0.063438,
+      3.768645
+     ],
+     "spine_03": [
+      -0.0,
+      0.09383,
+      4.000511
+     ],
+     "thigh_l": [
+      0.406227,
+      0.015593,
+      3.144173
+     ],
+     "thigh_r": [
+      -0.406227,
+      0.015593,
+      3.144173
+     ],
+     "upperarm_l": [
+      0.87819,
+      -0.472002,
+      4.878836
+     ],
+     "upperarm_r": [
+      -0.87819,
+      -0.472001,
+      4.878836
+     ]
+    },
+    "pieces": [
+     "eyes"
+    ],
+    "reach_bands": {
+     "troll_whelp": {
+      "arm_m": 1.1,
+      "need_m": 1.612988,
+      "ok": true,
+      "pivot_m": [
+       0.9,
+       2.7,
+       0.0
+      ],
+      "pivot_to_shoulder_m": 0.512988,
+      "ratio": 1.012241,
+      "reach_m": 1.632733,
+      "scale": 0.595392,
+      "shoulder_m": [
+       0.522868,
+       0.281026,
+       2.904821
+      ]
+     }
+    },
+    "reach_m": 2.742281,
+    "tris": 8938,
+    "verts": 4547
+   }
+  }
+ },
+ "wolf": {
+  "atlas": {
+   "albedo_alpha": "the fur cards' strands: alpha scissor",
+   "albedo_px": 512,
+   "fur_px": 256,
+   "materials": {
+    "coat": {
+     "band": "skin",
+     "roughness": 0.75
+    },
+    "eye": {
+     "band": "cloth",
+     "roughness": 0.36
+    },
+    "fur": {
+     "band": "skin",
+     "roughness": 0.8
+    },
+    "lid": {
+     "band": "none",
+     "roughness": 0.6
+    },
+    "mark": {
+     "band": "hair",
+     "roughness": 0.75
+    },
+    "mouth": {
+     "band": "none",
+     "roughness": 0.5
+    },
+    "pad": {
+     "band": "none",
+     "roughness": 0.72
+    },
+    "tooth": {
+     "band": "none",
+     "roughness": 0.45
+    }
+   },
+   "normal_px": 256,
+   "orm_px": 256,
+   "rects": {
+    "body": [
+     0.0,
+     0.25,
+     0.75,
+     1.0
+    ],
+    "eye": [
+     0.75,
+     0.75,
+     1.0,
+     1.0
+    ],
+    "fur": [
+     0.0,
+     0.0,
+     0.75,
+     0.25
+    ],
+    "teeth": [
+     0.75,
+     0.5,
+     1.0,
+     0.75
+    ]
+   }
+  },
+  "body_closed": true,
+  "bones": [
+   "Root",
+   "pelvis",
+   "spine_01",
+   "spine_02",
+   "neck",
+   "head",
+   "jaw",
+   "tail_01",
+   "tail_02",
+   "fore_upper_l",
+   "fore_lower_l",
+   "fore_cannon_l",
+   "fore_foot_l",
+   "fore_upper_r",
+   "fore_lower_r",
+   "fore_cannon_r",
+   "fore_foot_r",
+   "hind_upper_l",
+   "hind_lower_l",
+   "hind_cannon_l",
+   "hind_foot_l",
+   "hind_upper_r",
+   "hind_lower_r",
+   "hind_cannon_r",
+   "hind_foot_r"
+  ],
+  "dense": {
+   "boundary_edges": 0,
+   "nonmanifold_edges": 0,
+   "step_m": 0.0055
+  },
+  "landmarks": {
+   "eyes": [
+    [
+     0.036,
+     0.816,
+     0.636
+    ],
+    [
+     -0.036,
+     0.816,
+     0.636
+    ]
+   ],
+   "jaw": [
+    0.0,
+    0.745,
+    0.56
+   ],
+   "nose": [
+    0.0,
+    0.772,
+    0.785
+   ],
+   "soles": {
+    "fore_l": [
+     0.072,
+     0.0,
+     0.335
+    ],
+    "fore_r": [
+     -0.072,
+     0.0,
+     0.335
+    ],
+    "hind_l": [
+     0.072,
+     0.0,
+     -0.325
+    ],
+    "hind_r": [
+     -0.072,
+     0.0,
+     -0.325
+    ]
+   }
+  },
+  "measures": {
+   "height_m": 0.974705,
+   "length_m": 1.437254,
+   "width_m": 0.290868,
+   "withers_m": 0.807383
+  },
+  "meshes": {
+   "body": "wolf",
+   "far": "wolf_far",
+   "shell": "wolf_shell"
+  },
+  "palettes": {
+   "dire_wolf": {
+    "cloth": "#f06a2c",
+    "faction": "#808080",
+    "hair": "#181514",
+    "skin": "#5a5550"
+   },
+   "wolf": {
+    "cloth": "#d9a23a",
+    "faction": "#808080",
+    "hair": "#3a3430",
+    "skin": "#8e8476"
+   }
+  },
+  "parents": {
+   "Root": "",
+   "fore_cannon_l": "fore_lower_l",
+   "fore_cannon_r": "fore_lower_r",
+   "fore_foot_l": "fore_cannon_l",
+   "fore_foot_r": "fore_cannon_r",
+   "fore_lower_l": "fore_upper_l",
+   "fore_lower_r": "fore_upper_r",
+   "fore_upper_l": "spine_02",
+   "fore_upper_r": "spine_02",
+   "head": "neck",
+   "hind_cannon_l": "hind_lower_l",
+   "hind_cannon_r": "hind_lower_r",
+   "hind_foot_l": "hind_cannon_l",
+   "hind_foot_r": "hind_cannon_r",
+   "hind_lower_l": "hind_upper_l",
+   "hind_lower_r": "hind_upper_r",
+   "hind_upper_l": "pelvis",
+   "hind_upper_r": "pelvis",
+   "jaw": "head",
+   "neck": "spine_02",
+   "pelvis": "Root",
+   "spine_01": "pelvis",
+   "spine_02": "spine_01",
+   "tail_01": "pelvis",
+   "tail_02": "tail_01"
+  },
+  "pose_order": [
+   "stand",
+   "trot_reach_left",
+   "trot_reach_right",
+   "gallop_extended",
+   "gallop_gathered",
+   "lunge",
+   "jaw_open"
+  ],
+  "poses": {
+   "gallop_extended": {
+    "lowest_m": 0.01095,
+    "soles_m": {
+     "fore_l": 0.112342,
+     "fore_r": 0.033767,
+     "hind_l": 0.025269,
+     "hind_r": 0.002496
+    },
+    "stretch_p99": {
+     "shoulder": 1.465595,
+     "stifle": 1.583428
+    },
+    "volume_ratio": 1.01673
+   },
+   "gallop_gathered": {
+    "lowest_m": 0.076144,
+    "soles_m": {
+     "fore_l": 0.185363,
+     "fore_r": 0.091389,
+     "hind_l": 0.132814,
+     "hind_r": 0.102965
+    },
+    "stretch_p99": {
+     "shoulder": 1.099697,
+     "stifle": 1.239716
+    },
+    "volume_ratio": 0.972723
+   },
+   "jaw_open": {
+    "lowest_m": 0.001187,
+    "soles_m": {
+     "fore_l": 0.0,
+     "fore_r": 0.0,
+     "hind_l": 0.0,
+     "hind_r": 0.0
+    },
+    "stretch_p99": {
+     "shoulder": 1.0,
+     "stifle": 1.0
+    },
+    "volume_ratio": 1.000383
+   },
+   "lunge": {
+    "lowest_m": 0.022422,
+    "soles_m": {
+     "fore_l": 0.102707,
+     "fore_r": 0.070646,
+     "hind_l": 0.022616,
+     "hind_r": 0.013755
+    },
+    "stretch_p99": {
+     "shoulder": 1.74589,
+     "stifle": 1.515959
+    },
+    "volume_ratio": 0.991779
+   },
+   "stand": {
+    "lowest_m": 0.001187,
+    "soles_m": {
+     "fore_l": 0.0,
+     "fore_r": 0.0,
+     "hind_l": 0.0,
+     "hind_r": 0.0
+    },
+    "stretch_p99": {
+     "shoulder": 1.0,
+     "stifle": 1.0
+    },
+    "volume_ratio": 1.0
+   },
+   "trot_reach_left": {
+    "lowest_m": -0.016581,
+    "soles_m": {
+     "fore_l": 0.059619,
+     "fore_r": 0.050245,
+     "hind_l": -0.027315,
+     "hind_r": 0.009438
+    },
+    "stretch_p99": {
+     "shoulder": 1.194638,
+     "stifle": 1.284686
+    },
+    "volume_ratio": 0.998454
+   },
+   "trot_reach_right": {
+    "lowest_m": -0.018245,
+    "soles_m": {
+     "fore_l": 0.050245,
+     "fore_r": 0.059619,
+     "hind_l": 0.009438,
+     "hind_r": -0.027315
+    },
+    "stretch_p99": {
+     "shoulder": 1.166604,
+     "stifle": 1.302266
+    },
+    "volume_ratio": 0.998922
+   }
+  },
+  "shell": {
+   "encoding": "R, G: the fur's flow in the tangent frame (0.5 + 0.5 x); B: its length over length_m",
+   "layers": {
+    "desktop": 12,
+    "low": 6
+   },
+   "length_m": 0.045,
+   "map": "wolf_fur.png",
+   "mesh": "wolf_shell"
+  },
+  "sizes": {
+   "dire_wolf": 2.0,
+   "wolf": 1.0
+  },
+  "triangles": {
+   "body": 4500,
+   "eyes": 60,
+   "fur": 32,
+   "teeth": 180,
+   "wolf": 4772,
+   "wolf_far": 150,
+   "wolf_shell": 1685
+  },
+  "vertices": {
+   "body": 2252,
+   "eyes": 42,
+   "fur": 36,
+   "teeth": 210
+  }
+ }
+}

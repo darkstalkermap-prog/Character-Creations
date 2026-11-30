@@ -1,5 +1,1023 @@
 {
   "characters": [
-    {"id":"giantborn-wanderer","name":"Giantborn · The Wanderer","model":"res://models/wanderer.glb","height":3.6576,"speed":4.0,"run_speed":7.5}
+    {
+      "id": "giantborn-wanderer",
+      "name": "Giantborn \u00b7 The Wanderer",
+      "model": "res://models/wanderer.glb",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5
+    },
+    {
+      "id": "appearance_preset.ash_raider",
+      "name": "Giant \u00b7 Ash Raider",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.ash_raider"
+    },
+    {
+      "id": "appearance_preset.berserker",
+      "name": "Giant \u00b7 The Berserker",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.berserker"
+    },
+    {
+      "id": "appearance_preset.bone_reaver",
+      "name": "Giant \u00b7 The Bone Reaver",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.bone_reaver"
+    },
+    {
+      "id": "appearance_preset.bronze_lord",
+      "name": "Giant \u00b7 The Bronze Lord",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.bronze_lord"
+    },
+    {
+      "id": "appearance_preset.far_traveller",
+      "name": "Giant \u00b7 The Far Traveller",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.far_traveller"
+    },
+    {
+      "id": "appearance_preset.highland_herdsman",
+      "name": "Giant \u00b7 The Highland Herdsman",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.highland_herdsman"
+    },
+    {
+      "id": "appearance_preset.huscarl",
+      "name": "Giant \u00b7 The Huscarl",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.huscarl"
+    },
+    {
+      "id": "appearance_preset.iron_veteran",
+      "name": "Giant \u00b7 Iron Veteran",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.iron_veteran"
+    },
+    {
+      "id": "appearance_preset.northern_chieftain",
+      "name": "Giant \u00b7 Northern Chieftain",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.northern_chieftain"
+    },
+    {
+      "id": "appearance_preset.npc_harrok",
+      "name": "Giant \u00b7 Harrok",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.npc_harrok"
+    },
+    {
+      "id": "appearance_preset.npc_rival_giant",
+      "name": "Giant \u00b7 Rival Giant",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.npc_rival_giant"
+    },
+    {
+      "id": "appearance_preset.stone_elder",
+      "name": "Giant \u00b7 Stone Elder",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.stone_elder"
+    },
+    {
+      "id": "appearance_preset.storm_herald",
+      "name": "Giant \u00b7 Storm Herald",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.storm_herald"
+    },
+    {
+      "id": "appearance_preset.wanderer",
+      "name": "Giant \u00b7 The Wanderer",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.wanderer"
+    },
+    {
+      "id": "appearance_preset.wild_hunter",
+      "name": "Giant \u00b7 Wild Hunter",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.wild_hunter"
+    },
+    {
+      "id": "appearance_preset.young_giant",
+      "name": "Giant \u00b7 Young Giant",
+      "kind": "giant",
+      "height": 3.6576,
+      "speed": 4,
+      "run_speed": 7.5,
+      "preset": "appearance_preset.young_giant"
+    },
+    {
+      "id": "variant.archer_a",
+      "name": "Human \u00b7 Archer A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.archer",
+        "variant": "archer_a"
+      }
+    },
+    {
+      "id": "variant.archer_b",
+      "name": "Human \u00b7 Archer B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.archer",
+        "variant": "archer_b"
+      }
+    },
+    {
+      "id": "variant.crew_a",
+      "name": "Human \u00b7 Crew A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.crew",
+        "variant": "crew_a"
+      }
+    },
+    {
+      "id": "variant.crew_b",
+      "name": "Human \u00b7 Crew B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.crew",
+        "variant": "crew_b"
+      }
+    },
+    {
+      "id": "variant.elder_a",
+      "name": "Human \u00b7 Elder A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_a"
+      }
+    },
+    {
+      "id": "variant.elder_b",
+      "name": "Human \u00b7 Elder B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_b"
+      }
+    },
+    {
+      "id": "variant.elder_c",
+      "name": "Human \u00b7 Elder C",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_c"
+      }
+    },
+    {
+      "id": "variant.elder_d",
+      "name": "Human \u00b7 Elder D",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_d"
+      }
+    },
+    {
+      "id": "variant.mage_a",
+      "name": "Human \u00b7 Mage A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.mage",
+        "variant": "mage_a"
+      }
+    },
+    {
+      "id": "variant.mage_b",
+      "name": "Human \u00b7 Mage B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.mage",
+        "variant": "mage_b"
+      }
+    },
+    {
+      "id": "variant.corvane",
+      "name": "Human \u00b7 Corvane",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "corvane"
+      }
+    },
+    {
+      "id": "variant.deserter",
+      "name": "Human \u00b7 Deserter",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "deserter"
+      }
+    },
+    {
+      "id": "variant.edda",
+      "name": "Human \u00b7 Edda",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "edda"
+      }
+    },
+    {
+      "id": "variant.ferrywoman",
+      "name": "Human \u00b7 Ferrywoman",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "ferrywoman"
+      }
+    },
+    {
+      "id": "variant.herald",
+      "name": "Human \u00b7 Herald",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "herald"
+      }
+    },
+    {
+      "id": "variant.reeve_tamsin",
+      "name": "Human \u00b7 Reeve Tamsin",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "reeve_tamsin"
+      }
+    },
+    {
+      "id": "variant.sedge",
+      "name": "Human \u00b7 Sedge",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "sedge"
+      }
+    },
+    {
+      "id": "variant.toll_captain",
+      "name": "Human \u00b7 Toll Captain",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "toll_captain"
+      }
+    },
+    {
+      "id": "variant.rider_a",
+      "name": "Human \u00b7 Rider A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.rider",
+        "variant": "rider_a"
+      }
+    },
+    {
+      "id": "variant.rider_b",
+      "name": "Human \u00b7 Rider B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.rider",
+        "variant": "rider_b"
+      }
+    },
+    {
+      "id": "variant.iron_guard",
+      "name": "Human \u00b7 Iron Guard",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.soldier",
+        "variant": "iron_guard"
+      }
+    },
+    {
+      "id": "variant.soldier_a",
+      "name": "Human \u00b7 Soldier A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.soldier",
+        "variant": "soldier_a"
+      }
+    },
+    {
+      "id": "variant.soldier_b",
+      "name": "Human \u00b7 Soldier B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.soldier",
+        "variant": "soldier_b"
+      }
+    },
+    {
+      "id": "variant.soldier_c",
+      "name": "Human \u00b7 Soldier C",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.soldier",
+        "variant": "soldier_c"
+      }
+    },
+    {
+      "id": "variant.villager_a",
+      "name": "Human \u00b7 Villager A",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.villager",
+        "variant": "villager_a"
+      }
+    },
+    {
+      "id": "variant.villager_b",
+      "name": "Human \u00b7 Villager B",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.villager",
+        "variant": "villager_b"
+      }
+    },
+    {
+      "id": "variant.villager_c",
+      "name": "Human \u00b7 Villager C",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.villager",
+        "variant": "villager_c"
+      }
+    },
+    {
+      "id": "variant.villager_d",
+      "name": "Human \u00b7 Villager D",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.villager",
+        "variant": "villager_d"
+      }
+    },
+    {
+      "id": "variant.villager_e",
+      "name": "Human \u00b7 Villager E",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 3,
+      "run_speed": 6,
+      "body": {
+        "role": "person_role.villager",
+        "variant": "villager_e"
+      }
+    },
+    {
+      "id": "npc.deserter",
+      "name": "Sergeant Wynn",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "deserter",
+        "palette": {
+          "skin": "#b5866a",
+          "hair": "#4a3322",
+          "cloth": "#6e695d"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.edda",
+      "name": "Marchwarden Edda",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "edda",
+        "palette": {
+          "skin": "#c49a80",
+          "hair": "#3a2a1e",
+          "cloth": "#55586a"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.elder",
+      "name": "Elder Maren",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_c",
+        "palette": {
+          "skin": "#c49a80",
+          "hair": "#b9b4ab",
+          "cloth": "#55586a"
+        },
+        "gear": [
+          "staff"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.ferrywoman",
+      "name": "Wenna the ferrywoman",
+      "kind": "person",
+      "height": 1.65,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "ferrywoman",
+        "palette": {
+          "skin": "#9c6e52",
+          "hair": "#1c1916",
+          "cloth": "#5a6470"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.herald",
+      "name": "Herald Maelis",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "herald",
+        "palette": {
+          "skin": "#cda68c",
+          "hair": "#8a6a44",
+          "cloth": "#8a7c63"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.quarryman_bram",
+      "name": "Old Bram",
+      "kind": "person",
+      "height": 1.75,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_b",
+        "palette": {
+          "skin": "#b89077",
+          "hair": "#9d9890",
+          "cloth": "#6b6152"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.reeve_tamsin",
+      "name": "Reeve Tamsin",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "reeve_tamsin",
+        "palette": {
+          "skin": "#c69a7e",
+          "hair": "#6b4a2e",
+          "cloth": "#6e6450"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.sedge",
+      "name": "Sedge",
+      "kind": "person",
+      "height": 1.6,
+      "speed": 1.1,
+      "run_speed": 2.6,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_d",
+        "palette": {
+          "skin": "#b5866a",
+          "hair": "#a7a39c",
+          "cloth": "#4f5a40"
+        },
+        "gear": [
+          "staff"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.toll_captain",
+      "name": "Captain Hask",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "toll_captain",
+        "palette": {
+          "skin": "#c69a7e",
+          "hair": "#2b2019",
+          "cloth": "#5f5547"
+        },
+        "gear": [
+          "sword"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.villager",
+      "name": "Villager",
+      "kind": "person",
+      "height": 1.7,
+      "speed": 1.2,
+      "run_speed": 3.2,
+      "body": {
+        "role": "person_role.villager"
+      },
+      "mounted": false
+    },
+    {
+      "id": "npc.woodwright_wren",
+      "name": "Wren the woodwright",
+      "kind": "person",
+      "height": 1.68,
+      "speed": 1.2,
+      "run_speed": 2.8,
+      "body": {
+        "role": "person_role.elder",
+        "variant": "elder_b",
+        "palette": {
+          "skin": "#a9825f",
+          "hair": "#5a4636",
+          "cloth": "#5e6643"
+        },
+        "gear": []
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.archer",
+      "name": "Archer",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.8,
+      "run_speed": 3.8,
+      "body": {
+        "role": "person_role.archer",
+        "gear": [
+          "bow",
+          "quiver"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.bannerman",
+      "name": "Bannerman",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.4,
+      "run_speed": 3.4,
+      "body": {
+        "role": "person_role.soldier",
+        "gear": [
+          "sword"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.cavalry",
+      "name": "Cavalry",
+      "kind": "person",
+      "height": 2.6,
+      "speed": 4.0,
+      "run_speed": 13.0,
+      "body": {
+        "role": "person_role.rider",
+        "rig": "skinned",
+        "gear": [
+          "spear"
+        ]
+      },
+      "mounted": true
+    },
+    {
+      "id": "enemy.corvane",
+      "name": "Warlord Corvane",
+      "kind": "person",
+      "height": 2.0,
+      "speed": 1.5,
+      "run_speed": 3.6,
+      "body": {
+        "role": "person_role.notable",
+        "variant": "corvane",
+        "palette": {
+          "skin": "#c69a7e",
+          "hair": "#1c1916",
+          "cloth": "#3b3a38"
+        },
+        "gear": [
+          "sword"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.dire_wolf",
+      "name": "Dire Wolf",
+      "kind": "creature",
+      "height": 1.8,
+      "speed": 3.5,
+      "run_speed": 9.0,
+      "family": "wolf",
+      "variant": "dire_wolf",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "enemy.harrok",
+      "name": "Harrok the Unbowed",
+      "kind": "giant",
+      "height": 15.0,
+      "speed": 3.2,
+      "run_speed": 7.0,
+      "preset": "appearance_preset.npc_harrok"
+    },
+    {
+      "id": "enemy.iron_guard",
+      "name": "Iron Guard",
+      "kind": "person",
+      "height": 1.9,
+      "speed": 1.3,
+      "run_speed": 3.0,
+      "body": {
+        "role": "person_role.soldier",
+        "variant": "iron_guard",
+        "gear": [
+          "sword",
+          "shield"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.mage",
+      "name": "Mage",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.6,
+      "run_speed": 3.4,
+      "body": {
+        "role": "person_role.mage",
+        "gear": [
+          "staff"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.ogre",
+      "name": "Ogre",
+      "kind": "creature",
+      "height": 3.4,
+      "speed": 2.2,
+      "run_speed": 4.5,
+      "family": "ogre",
+      "variant": "ogre",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "enemy.ogre_king",
+      "name": "Ogre King",
+      "kind": "creature",
+      "height": 8.5,
+      "speed": 2.6,
+      "run_speed": 6.0,
+      "family": "ogre_king",
+      "variant": "ogre_king",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "enemy.pikeman",
+      "name": "Pikeman",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.4,
+      "run_speed": 3.4,
+      "body": {
+        "role": "person_role.soldier",
+        "gear": [
+          "spear"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.rival_giant",
+      "name": "Rival Giant",
+      "kind": "giant",
+      "height": 10.0,
+      "speed": 3.0,
+      "run_speed": 6.5,
+      "preset": "appearance_preset.npc_rival_giant"
+    },
+    {
+      "id": "enemy.rootwarden",
+      "name": "The Rootwarden",
+      "kind": "creature",
+      "height": 21.3,
+      "speed": 3.8,
+      "run_speed": 7.6,
+      "family": "rootwarden",
+      "variant": "rootwarden",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "enemy.shieldman",
+      "name": "Shieldman",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.3,
+      "run_speed": 3.0,
+      "body": {
+        "role": "person_role.soldier",
+        "gear": [
+          "sword",
+          "shield"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.siege_crew",
+      "name": "Siege Crew",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.6,
+      "run_speed": 3.6,
+      "body": {
+        "role": "person_role.crew",
+        "gear": [
+          "hammer"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.soldier",
+      "name": "Soldier",
+      "kind": "person",
+      "height": 1.8,
+      "speed": 1.6,
+      "run_speed": 3.6,
+      "body": {
+        "role": "person_role.soldier",
+        "gear": [
+          "sword"
+        ]
+      },
+      "mounted": false
+    },
+    {
+      "id": "enemy.stoneback",
+      "name": "Stoneback",
+      "kind": "creature",
+      "height": 17.7,
+      "speed": 3.4,
+      "run_speed": 7.4,
+      "family": "stoneback",
+      "variant": "stoneback",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "enemy.troll",
+      "name": "Troll",
+      "kind": "creature",
+      "height": 5.5,
+      "speed": 2.4,
+      "run_speed": 5.0,
+      "family": "troll",
+      "variant": "troll",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "enemy.troll_matriarch",
+      "name": "The Troll Matriarch",
+      "kind": "creature",
+      "height": 9.0,
+      "speed": 2.6,
+      "run_speed": 6.0,
+      "family": "troll",
+      "variant": "troll",
+      "outfit": "troll_matriarch",
+      "palette": {
+        "skin": "#5c6b59"
+      }
+    },
+    {
+      "id": "enemy.troll_whelp",
+      "name": "Troll Whelp",
+      "kind": "creature",
+      "height": 3.5,
+      "speed": 2.6,
+      "run_speed": 5.5,
+      "family": "troll",
+      "variant": "whelp",
+      "outfit": "",
+      "palette": {
+        "skin": "#76856f"
+      }
+    },
+    {
+      "id": "enemy.wolf",
+      "name": "Wolf",
+      "kind": "creature",
+      "height": 0.9,
+      "speed": 3.0,
+      "run_speed": 8.0,
+      "family": "wolf",
+      "variant": "wolf",
+      "outfit": "",
+      "palette": {}
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "kind": "creature",
+      "height": 1.8,
+      "speed": 4.8,
+      "run_speed": 9,
+      "family": "horse",
+      "variant": "horse"
+    },
+    {
+      "id": "horse.tacked",
+      "name": "Horse \u00b7 Saddled",
+      "kind": "creature",
+      "height": 1.8,
+      "speed": 4.8,
+      "run_speed": 9,
+      "family": "horse",
+      "variant": "horse_tacked"
+    }
   ]
 }
